@@ -229,13 +229,23 @@ You don't need to name the skill. It loads when your message matches. Naming it 
 
 | When | What | Repo |
 |---|---|---|
-| Every Sunday | Weekly shifts pack | firstrepo |
+| Saturday 8pm | Grok "DFB Scout" researches the week and saves "Grok research, week of …" to Drive DFB > Inbox | Grok Bot |
+| Sunday 7:59am | Weekly shifts pack (reads newsletters, Scout's doc and the web), then the 5 shifts carousel in Canva (`dfb-carousel`), then the post pack in DFB > Ready to post > YYYY-MM-DD (slides 01…, chart-1…, "Post pack" doc) | firstrepo + dfb-data |
+| Sunday 12:00 | Grok "DFB Publisher" makes the Substack draft from the post pack, never publishes | Grok Bot |
+| Monday | Carmen publishes on Substack (title dated with the Monday) | |
 | 1st and 15th | Media kit refresh | firstrepo |
 | Around 26 Nov 2026 | Instagram API token expires. Renew a week before. | Instagram app dashboard |
 | Every decode | Brand added to `season-log.md`, palette PNG exported | firstrepo |
 | Every show tagged | `build/` rebuilt and pushed | dfb-data |
 
 ---
+
+### Grok Bot and Claude: who does what (set up 29 Nov 2026)
+
+- Google (Gmail, Drive, Calendar) is connected to the DFB account in both Claude and Grok. The personal account is no longer connected.
+- Grok gathers and posts, Claude writes. Grok's research is leads only: every number is checked against the original link before it goes in a piece.
+- One Grok assistant per job, one chat each: **DFB Scout** (research), **DFB Publisher** (all posting: a routine per recurring post, one-off posts asked in its chat). DFB Analyst (what works on Instagram and Substack, the weekly content mix) is next.
+- Still to do: Publisher posting the carousel to Instagram after the Monday Substack publish (needs a posting plugin connected to Instagram), forwarding the newsletters from the personal inbox to the DFB one.
 
 ## 4. If a session can't find a skill
 
