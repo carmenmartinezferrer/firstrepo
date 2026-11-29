@@ -120,9 +120,9 @@ I'm a fashion data analyst.
 These are the 5 shifts I'm seeing in fashion right now.
 
 Slide 2
-1. <Headline = the verdict, max 8 words, no number>
-<Body: number, mechanism, consequence, in that order, max three sentences.>
-**<Shift line: the last sentence of the Substack paragraph, the "so what" before the question.>**
+1. <Headline = what happened, with the number, so it reads on its own: "Shein's sales in Europe fell 28% after the EU parcel fee". Under about 50 characters, two lines at the template size.>
+<Body: two sentences, about 30 words, what happened and who said it. Nothing the chart already shows.>
+**<Shift line: one sentence, about 15 words, the "so what" of the Substack paragraph.>**
 Chart: <2-3 numbers for native Canva bars or tiles, with source; mark the highlight>
 
 … (slides 3-6 for shifts 2-5)
@@ -135,14 +135,16 @@ Caption
 ```
 
 Rules:
-1. **Headline = the verdict, not the count.** "Kering is rewinding, not resetting." "China isn't the problem, the price is." "Hand-drawn is now a claim you can get caught on." "The brands in the middle are one partner away from closing." "Spanish brands are winning everywhere except Spain." The number ("a third creative director in four weeks", "+35%") goes in the body or on the chart, never in the headline.
+1. **Headline = what happened, in plain words, with the number (Carmen, 29 Nov 2026).** She rejected "Black Friday happened on the phone" as "not descriptive enough, I don't understand it": a verdict only works if the reader already knows the story. Write it like a news line a stranger would repeat: who, what, the number. "Luxury brands are running secret sales, up to 60% off." "30 big fashion houses have no successor." "Shein's sales in Europe fell 28% after the EU parcel fee." "The warm October hurt Burlington, not Abercrombie." "Black Friday: US online sales +13%, store visits -4%." Under about 50 characters so it stays on two lines at 70px. The verdict moves to the shift line. Test: does the headline make sense to someone who has not read the news this week?
 2. **Every slide ends on the shift line, in bold, introduced by "The shift:".** It is the "The shift:" sentence from the Substack paragraph, and it names a change in behaviour (section 2), never a reading of one event. "The shift: a creative director no longer gets time to build." "The shift: the Chinese shopper has moved down the price ladder." "The shift: the middle has no cushion left." "The shift: the Spanish shopper is now the customer Spanish brands can most afford to lose." It must work with the number covered up.
-3. **Body = number + mechanism + consequence**, in that order, max three sentences. Cut any sentence that is none of the three.
+3. **Body = two sentences, about 30 words, plus the shift line of about 15 words (Carmen, 29 Nov 2026: "the description shorter as well, not a lot of text").** What happened and who said it, in the order it happened; no number the chart or tiles already show. The reference is @mirandadoesbrands' "signals" carousels: big plain headline, the evidence as the visual, one short paragraph, nothing else on the slide. Cut any sentence that is not what happened or the take.
 4. **Never repeat the headline's idea as a number in the body.** That space is for the shift.
 5. **List slides end on the pattern.** When a slide lists cases (closures, exits), the last bullet is "One pattern." plus the mechanism, not a fourth case. The weakest case moves to the Substack.
 6. **Name the exception** when one case doesn't fit ("Loewe makes sense: three Ghibli capsules since 2021, it would have done this AI debate or not"). It makes the pattern credible.
 7. **Chart line under every slide:** two or three numbers that can be drawn as native bars or tiles in Canva, each with its source, and the highlight marked. Only numbers that are in the Substack text or Behind the scenes.
 8. **Like against like on every chart:** same region, same measure, same period. Ralph Lauren China +35% sits next to Louis Vuitton's Chinese clients down mid-teens (drawn at -15%, starred as "mid-teens"), not next to Gucci worldwide. Worldwide figures go in the body. **Never add an unconfirmed number to complete a chart**: a single-source figure stays off the chart even if it would make the bars line up.
+
+9. **Slide order = shift order.** The template's pages are not in shift order (its page 2 held the five-bar chart, which suited shift 4 on 29 Nov), so after filling the pages reorder them with `reorder_page` and check the thumbnails page by page before saving. The 29 Nov export went to the Ready to post folder in template order the first time.
 
 **Check before handing over:** for each slide, cover the number. Can a reader still say what changed, for whom, and why it matters? If not, rewrite the headline or add the shift line.
 
