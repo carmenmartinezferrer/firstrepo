@@ -102,8 +102,8 @@ The repo also has `reels.py`, which does the same thing in batches through the C
 ## Where the Reels go (Carmen's standing request)
 
 Every time Reels are handed over, also put them in a Google Doc in Carmen's
-Drive, inside **DFB > Reels** (folder ID `1pHyLQMj2E5ihqwuuBWUsxgpN9r7wsv9h`,
-under the `DFB` folder `1YSbh78vcIXjlr5LawKhqDoVzV0Bw7P79`). Create the doc
+Drive, inside **DFB > Reels** (folder ID `1sjot5Q2JCll7oEvfgvsLn2PgNV05TwKT`,
+under the `DFB` folder `1Tr2AkNn7dcVKCC5Q9sozojkR8zsROzh4`). Create the doc
 with Drive `create_file` (`contentMimeType: text/html`, `parentId` set to the
 Reels folder), title it `DFB <season/topic> Reels: <article(s)>`, then read
 it back to check the tables and lists converted. If the folder ID stops

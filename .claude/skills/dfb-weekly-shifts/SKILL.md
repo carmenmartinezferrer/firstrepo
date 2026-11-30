@@ -162,7 +162,7 @@ Format it as a table: `Time | Voiceover | On-screen text`. Then the full read-th
 
 ## 4. Save to Google Drive
 
-- **Folder:** "DFB / Weekly Briefings", folder ID `1OmNOBqzof3F_lMj-os1yI8UD2eIeD4xv`. If that ID fails, search Drive for `title = 'Weekly Briefings' and mimeType = 'application/vnd.google-apps.folder'`.
+- **Folder:** "DFB / Weekly Briefings", folder ID `1N8fjCtDQUTO_DJkw8ZjQMANqgW7HM7YA`. If that ID fails, search Drive for `title = 'Weekly Briefings' and mimeType = 'application/vnd.google-apps.folder'`.
 - **Title:** `DFB Weekly Shifts — Week of <DD Month YYYY>`, using the run's date (the Sunday).
 - **Body:** plain text, in this order, with each heading on its own line: `SUBSTACK`, `CAROUSEL`, `REEL`, `BEHIND THE SCENES`.
 - **Call:** `create_file` with `parentId` = the folder, `contentMimeType: "text/plain"`, `textContent`, and **no** `disableConversionToGoogleType`. Drive converts plain text into a native Google Doc. Don't pass `application/vnd.google-apps.document` as the content type together with content: Drive rejects that ("requires an external mime type").
