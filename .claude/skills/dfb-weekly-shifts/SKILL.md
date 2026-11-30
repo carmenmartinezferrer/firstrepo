@@ -92,7 +92,7 @@ This Week in Fashion Data: 5 Shifts #DD/MM
 
 Subtitle: <Under 160 characters, hard limit. Name the week's biggest names or themes, then what the reader gets. Count it.>
 
-<Intro paragraph, first line of the post body: "I'm a fashion data analyst. These are the five shifts I'm seeing this week, each one with the numbers behind it. Read them and the week's headlines make sense:" then the five shifts in one sentence, in plain words.>
+<Intro paragraph, first line of the post body, Carmen's standing text from 30 Nov 2026, used word for word, no list of the five shifts after it: "I'm a data strategist working in the fashion industry, and these are the five shifts I'm seeing in fashion this week, with the numbers behind each one. Every Monday I scrape the internet for you and, through my lens, pick the five shifts from the week in fashion that are worth knowing, so you can sip it with your coffee or prepare the key topics for the weeks ahead. The perfect catch-up to start your week.">
 
 **1. <Headline sentence = the verdict, max 10 words, bold, with the number.>** <The facts as a short story, in the order they happened, with the numbers. 60-90 words.>
 
