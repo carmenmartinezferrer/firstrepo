@@ -76,10 +76,13 @@ Order the five from sharpest to softest for the Substack version. The Reel reord
 
 - **Thesis first.** The opening line is the claim, and the number comes in the first or second sentence.
 - **Direct, no hedging.** Say what it means.
+- **"The customer" or "the consumer", never "she" or "her" for the shopper.** Carmen asked for this on 23 Nov 2026. Rewrite the sentence rather than swap the pronoun.
+- **A revision is never longer than the version it replaces.** When Carmen asks for a change, apply it and cut something else so the slide or paragraph ends up the same length or shorter. She flagged this twice.
 - **End on a question or a provocation** (Substack shifts and the Reel close).
 - **Spell out why it's news.** Don't lean on context the reader may not have. Write "Hermès was the one luxury house still growing through the slowdown. Not anymore", not "Even Hermès is slowing". Carmen asked for exactly this fix.
 - **Name the measure and its scope.** A market index is not a company's sales: Acotex's figure is "fashion retail sales in Spain, the whole market", not "Inditex in Spain" or Mango's Spain sales. Write "the Spanish market". A region is not a country: "Asia excluding Japan" stays "Asia excluding Japan". Say what the number measures the first time you use it, and carry the publisher's own explanation when it gives one (Acotex blamed September 2026 on warm weather delaying autumn buying, October on uncertainty and shoppers waiting for Black Friday).
 - **Concrete, checkable claims only.** No abstract aphorisms like "control is getting more expensive than growth": Carmen rejected exactly that kind of line. Every reading points at something specific.
+- **Write like a person explaining the week, not like a slogan writer.** On 29 Nov 2026 Carmen said a pack "reads a bit AI". The tells she means: "not X, it is Y" constructions ("not strategy, inheritance"), a quotable metaphor at the end of every paragraph ("it moves where nobody can screenshot it", "the agent is in the queue"), three-beat lists for rhythm, headlines built as paradoxes, and "That is the new report by…" reveals. Instead: one fact per sentence, in the order it happened, with the plain verb ("ran a private sale", "fell 27.6%", "said it had run fewer promotions than planned"). A headline can be an ordinary sentence ("Luxury is discounting, just not in public"). One image per shift at most, and only if it is literally true. Read each paragraph aloud: if a line sounds like a caption, cut it.
 - **Hyphens with spaces** ( - ), never em dashes. No bullet points inside a shift. No URLs in the copy.
 - **Banned phrases:** "in the fashion industry", "it's important to note", "moreover", "furthermore", "additionally", "this raises questions about", "in today's landscape", "game-changer", and any meta-reference to "this article" or "this newsletter".
 - British or American spelling: follow her recent posts.
@@ -91,16 +94,23 @@ This Week in Fashion Data: 5 Shifts #DD/MM
 
 Subtitle: <Under 160 characters, hard limit. Name the week's biggest names or themes, then what the reader gets. Count it.>
 
-<Opening paragraph: one sentence naming all five shifts in plain words. This is the first line of the post body, not the subtitle.>
+<Intro paragraph, first line of the post body: "I'm a fashion data analyst. These are the five shifts I'm seeing this week, each one with the numbers behind it. Read them and the week's headlines make sense:" then the five shifts in one sentence, in plain words.>
 
-01 <Headline = the verdict, max 10 words>
-<90-120 words: what happened (the numbers), then "Why:" the mechanism in one or two sentences, then "The shift:" one sentence naming what changed and for whom, then the closing question.>
+**1. <Headline sentence = the verdict, max 10 words, bold, with the number.>** <The facts as a short story, in the order they happened, with the numbers. 60-90 words.>
 
-02 …
-(through 05)
+**Why:** <the mechanism in one or two sentences.>
+
+**The shift:** <one sentence naming what changed and for whom, then the closing question.>
+
+**2. …**
+(through 5)
 ```
 
-Each paragraph has four parts, in order: the facts, the **why** (one or two sentences starting "Why:" or "Why now:"), **"The shift:"** (one sentence, explicit, naming what changed and for whom), and the question. Carmen's readers said the old version gave the facts but not the why or the shift; the explicit "The shift:" sentence is the fix, and it is also what the carousel slide ends on. **90-120 words per shift.** Cut rather than pad. No "worth digging into" lines here: research ideas go in Behind the scenes.
+Each shift is three paragraphs, copied straight into Substack: the bold headline sentence followed by the facts in the same paragraph, then a **Why:** paragraph, then a **The shift:** paragraph (labels in bold). Carmen set this format on 23 Nov 2026 and asked for "the facts told as a clear and concise story that will lead their week", not a pile of clauses: one event per sentence, in the order it happened, nothing clever. Carmen's readers said the old version gave the facts but not the why or the shift; the explicit "The shift:" sentence is the fix, and it is also what the carousel slide ends on. **No more than about 170 words per shift, all three paragraphs together.** Cut rather than pad.
+
+**Whole numbers, no decimals (Carmen, 29 Nov 2026).** She went through the Post pack and rounded every figure: 5.9% became 6%, 27.6% became 28%, 13.4% became 13%, 8.5% became 9%, 3.8% became 4%, and in the caption 53.2% became 53%. Write whole percentages in the Substack body, the caption, the slides and the Substack charts. Keep a decimal only when the decimal is the story (a 0.3% forecast, a 1.7% that is being compared with 1.4%). Behind the scenes and the speaker notes keep the exact figures with their sources.
+
+**Say the stage of a deal exactly (Carmen, 29 Nov 2026).** "L'Oréal moved on a 15% stake in Armani, the sale Giorgio Armani set out in his will" became, in her edit, "reports that a L'Oréal-led group is in talks for the 15% of Armani that Giorgio Armani's will says must be sold". Reported talks are "reports that X is in talks for"; a bid is a bid; agreed is agreed; closed is closed. Never write a talk as a move. And say what the will, the filing or the contract actually says ("the will says must be sold"), not a paraphrase that sounds more decided than the source. No "worth digging into" lines here: research ideas go in Behind the scenes.
 
 End the Substack section with a `Tags` line: 6-8 Substack tags, comma-separated. Always include `Fashion`, `Luxury`, `Fashion Industry`, `Data`, `Retail`; then 2-3 tags for this week's biggest names or themes (a brand, a group, a market). Example: `Tags: Fashion, Luxury, Fashion Industry, Data, Retail, Kering, Dior, Inditex`.
 
@@ -116,9 +126,9 @@ I'm a fashion data analyst.
 These are the 5 shifts I'm seeing in fashion right now.
 
 Slide 2
-1. <Headline = the verdict, max 8 words, no number>
-<Body: number, mechanism, consequence, in that order, max three sentences.>
-**<Shift line: the last sentence of the Substack paragraph, the "so what" before the question.>**
+1. <Headline = what happened, with the number, so it reads on its own: "Shein's sales in Europe fell 28% after the EU parcel fee". Under about 50 characters, two lines at the template size.>
+<Body: two sentences, about 30 words, what happened and who said it. Nothing the chart already shows.>
+**<Shift line: one sentence, about 15 words, the "so what" of the Substack paragraph.>**
 Chart: <2-3 numbers for native Canva bars or tiles, with source; mark the highlight>
 
 … (slides 3-6 for shifts 2-5)
@@ -131,16 +141,30 @@ Caption
 ```
 
 Rules:
-1. **Headline = the verdict, not the count.** "Kering is rewinding, not resetting." "China isn't the problem, the price is." "Hand-drawn is now a claim you can get caught on." "The brands in the middle are one partner away from closing." "Spanish brands are winning everywhere except Spain." The number ("a third creative director in four weeks", "+35%") goes in the body or on the chart, never in the headline.
+1. **Headline = what happened, in plain words, with the number (Carmen, 29 Nov 2026).** She rejected "Black Friday happened on the phone" as "not descriptive enough, I don't understand it": a verdict only works if the reader already knows the story. Write it like a news line a stranger would repeat: who, what, the number. "Luxury brands are running secret sales, up to 60% off." "30 big fashion houses have no successor." "Shein's sales in Europe fell 28% after the EU parcel fee." "The warm October hurt Burlington, not Abercrombie." "Black Friday: US online sales +13%, store visits -4%." Under about 50 characters so it stays on two lines at 70px. The verdict moves to the shift line. Test: does the headline make sense to someone who has not read the news this week?
 2. **Every slide ends on the shift line, in bold, introduced by "The shift:".** It is the "The shift:" sentence from the Substack paragraph, and it names a change in behaviour (section 2), never a reading of one event. "The shift: a creative director no longer gets time to build." "The shift: the Chinese shopper has moved down the price ladder." "The shift: the middle has no cushion left." "The shift: the Spanish shopper is now the customer Spanish brands can most afford to lose." It must work with the number covered up.
-3. **Body = number + mechanism + consequence**, in that order, max three sentences. Cut any sentence that is none of the three.
+3. **Body = two sentences, about 30 words, plus the shift line of about 15 words (Carmen, 29 Nov 2026: "the description shorter as well, not a lot of text").** What happened and who said it, in the order it happened; no number the chart or tiles already show. The reference is @mirandadoesbrands' "signals" carousels: big plain headline, the evidence as the visual, one short paragraph, nothing else on the slide. Cut any sentence that is not what happened or the take.
 4. **Never repeat the headline's idea as a number in the body.** That space is for the shift.
 5. **List slides end on the pattern.** When a slide lists cases (closures, exits), the last bullet is "One pattern." plus the mechanism, not a fourth case. The weakest case moves to the Substack.
 6. **Name the exception** when one case doesn't fit ("Loewe makes sense: three Ghibli capsules since 2021, it would have done this AI debate or not"). It makes the pattern credible.
 7. **Chart line under every slide:** two or three numbers that can be drawn as native bars or tiles in Canva, each with its source, and the highlight marked. Only numbers that are in the Substack text or Behind the scenes.
 8. **Like against like on every chart:** same region, same measure, same period. Ralph Lauren China +35% sits next to Louis Vuitton's Chinese clients down mid-teens (drawn at -15%, starred as "mid-teens"), not next to Gucci worldwide. Worldwide figures go in the body. **Never add an unconfirmed number to complete a chart**: a single-source figure stays off the chart even if it would make the bars line up.
 
+9. **Slide order = shift order.** The template's pages are not in shift order (its page 2 held the five-bar chart, which suited shift 4 on 29 Nov), so after filling the pages reorder them with `reorder_page` and check the thumbnails page by page before saving. The 29 Nov export went to the Ready to post folder in template order the first time.
+
 **Check before handing over:** for each slide, cover the number. Can a reader still say what changed, for whom, and why it matters? If not, rewrite the headline or add the shift line.
+
+### 3.2b What the weekly task does after the carousel (29 and 30 Nov 2026, all tested)
+
+The scheduled task's own text drives these steps; this is what worked and what Carmen changed, so the run does not rediscover it.
+
+**Carousel copy, latest rules (they live in dfb-data's dfb-carousel skill, rules 15 to 20; mirrored here because dfb-data's main may lag):** headline = what happened, with the number, under about 50 characters ("Shein's sales in Europe fell 28% after the EU parcel fee"); body two sentences, about 30 words, no number the chart shows; shift line about 15 words; whole numbers everywhere; group names when a brand shares its name ("the Abercrombie group", "Gap group"); periods in months ("August to October"), the fiscal label in the footnote; no "comps", "Q3", "revenue", "converted" on a slide; pages reordered into shift order with `reorder_page` before `commit` (the template's pages are not in shift order); re-read the design before every edit because Carmen edits between saves (on 29 Nov she rounded every chart value and changed a logo font while a transaction was open).
+
+**Substack cover.** Grok saves the Pinterest pick as `cover-bg.png` or `.jpg` in DFB > Inbox; take the newest, skip if older than 3 days. Copy page 1 only of `TEMPLATE – Weekly Fashion Data Recap cover (Substack)` (`DAHcVkux650`). Upload the file with `create-upload-url` (one raw POST of the bytes to the returned www.canva.com URL, `Content-Type: application/octet-stream`; the response is `{"mediaId": ...}`), then `update_fill` on the background rect, `position_element` 0,0, `resize_element` 800 x 600, and `crop_media` so the image box covers the page: for a portrait image scale to width 800 and centre vertically (1284 x 1607 became an 800 x 1001 box at top -200). Title, byline and the 40% black overlay stay. `update_title` "DFB – Cover, <date>", commit, `move-item-to-folder` FAHZMJtvdZI, export PNG, save as `cover.png` in the week's Ready to post folder. Carmen then scatters the DFB icons (pink bars, pie, donut, line chart, a bag, shoes) around the title by hand, as on the carousel cover; after her edit re-export and replace `cover.png` (trash the old one, both are Claude's uploads). The photo is Grok's choice: if it is wrong (29 Nov, a Dalmatian's paws), say so, the fix is in Grok's instructions, not here.
+
+**Ready to post folder.** DFB > Ready to post > `YYYY-MM-DD`: `01-slide.png` to `06-slide.png` from `export-design` (download needs export-download.canva.com, allowed on the environment since 29 Nov), `chart-1.png` onwards from `scripts/substack_charts.py` in dfb-data, `cover.png`, and the Google Doc "Post pack" (title, subtitle, body with `[CHART n]` markers after the facts paragraph of each charted shift, tags, caption; upload as HTML through md_to_html.py so bold survives). Write each file once; if slides change after the export, replace the files rather than adding a second set (29 Nov ended with duplicates that had to be trashed).
+
+**Carmen's edits to the 29 Nov Post pack, now standing rules:** every figure rounded to a whole percent, and "L'Oréal moved on a 15% stake in Armani" became "reports that a L'Oréal-led group is in talks for the 15% of Armani that Giorgio Armani's will says must be sold" (see 3.1).
 
 ### 3.3 Instagram Reel (about 45 seconds): keep the numbers
 
@@ -166,9 +190,9 @@ Format it as a table: `Time | Voiceover | On-screen text`. Then the full read-th
 
 - **Folder:** "DFB / Weekly Briefings", folder ID `1OmNOBqzof3F_lMj-os1yI8UD2eIeD4xv`. If that ID fails, search Drive for `title = 'Weekly Briefings' and mimeType = 'application/vnd.google-apps.folder'`.
 - **Title:** `DFB Weekly Shifts — Week of <DD Month YYYY>`, using the run's date (the Sunday).
-- **Body:** plain text, in this order, with each heading on its own line: `SUBSTACK`, `CAROUSEL`, `REEL`, `BEHIND THE SCENES`.
-- **Call:** `create_file` with `parentId` = the folder, `contentMimeType: "text/plain"`, `textContent`, and **no** `disableConversionToGoogleType`. Drive converts plain text into a native Google Doc. Don't pass `application/vnd.google-apps.document` as the content type together with content: Drive rejects that ("requires an external mime type").
-- If that call errors, retry **once** with `disableConversionToGoogleType: true` (this saves a .txt file) and say it's a .txt fallback in the report.
+- **Body:** in this order, with each heading on its own line: `SUBSTACK`, `CAROUSEL`, `REEL`, `BEHIND THE SCENES`.
+- **Bold must survive**, because Carmen pastes the Substack section straight into the editor (bold headline sentence, bold "Why:" and "The shift:", bold shift line on each carousel slide). So the doc is uploaded as HTML, not plain text: write the pack as a scratch `.md` file (`# ` section, `## ` sub-heading, `**bold**`, `---` rule), convert it with `python3 .claude/skills/dfb-weekly-shifts/scripts/md_to_html.py pack.md pack.html` (one line per `<p>`, `**bold**` to `<b>`), get the file's sha256 with `sha256sum`, then call `create_file` with `parentId` = the folder, `contentMimeType: "text/html"`, `base64Content` as a file reference `sha256:<hex>:<absolute path>`, and **no** `disableConversionToGoogleType`. Drive converts the HTML into a native Google Doc with the bold intact (confirmed on the 22 Nov v6 doc).
+- Fallback if the HTML upload errors: `contentMimeType: "text/plain"` with `textContent` (bold is lost, say so in the report). Don't pass `application/vnd.google-apps.document` as the content type together with content: Drive rejects that ("requires an external mime type").
 - Before saving, write the full text to a scratch file, so nothing is lost if the Drive call fails.
 
 ## 5. Report
