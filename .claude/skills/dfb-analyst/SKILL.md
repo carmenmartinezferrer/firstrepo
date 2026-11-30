@@ -1,0 +1,107 @@
+---
+name: dfb-analyst
+description: DFB Analyst, The Data Fashion Brief's content data analyst for Instagram and Substack. Pulls every Instagram post's real stats (reach, follows, saves, shares, watch time) through the Instagram API, reads the Substack stats table Grok saves to Drive, labels every post by content type, and finds which formats (carousel vs Reel) and which content types win new followers, saves, shares and Substack subscribers, then turns that into a weekly carousel and Reels strategy. Use it whenever Carmen asks what's working, which posts bring followers, a content strategy, a monthly performance review, "run the analyst", "how did this month do", "should I do more Reels", "best time to post", or wants Instagram or Substack analytics explained, even if she doesn't name the skill. Not for the media kit numbers (that's dfb-media-kit).
+---
+
+# DFB Analyst
+
+Carmen wants to know, post by post, what actually grows The Data Fashion Brief: which formats and content
+types bring new followers on Instagram and new subscribers on Substack, so she can tailor her carousel and
+Reels strategy. This skill is the repeatable version of the first full analysis (30 Nov 2026).
+
+Run it in its own chat ("DFB Analyst"), not inside a writing or building chat.
+
+## Who does what
+
+| Job | Who | Why |
+|---|---|---|
+| Instagram stats, every post | **Claude** (this skill, `scripts/pull_instagram.py`) | The Instagram API gives exact numbers; the token is injected by the environment proxy for `graph.instagram.com` |
+| Substack stats, every post | **Grok** (DFB Admin or DFB Analyst routine) | Claude can't log into the Substack dashboard; Grok can |
+| Reel follows | **Grok**, from the Instagram app | The API reports no follows for Reels |
+| Analysis, strategy, report | **Claude** (this skill) | |
+
+Grok saves its tables to **DFB > Inbox** in the DFB Google Drive (folder id `1yn5hJQy6o8zgYiRneoTp3OmvFiMHhNs0`):
+- `Substack post by post` (Google Sheet): date, title, free/paid, email recipients, open rate, views,
+  new free subscribers, new paid subscribers, likes, comments, restacks, plus the raw Substack Stats CSV exports.
+- `Reels follows` (Google Sheet): date, first line, link, follows, as read from each Reel's Insights in the app.
+
+If a Grok table is missing or older than the analysis window, say so in the report and analyse what exists.
+Never invent the missing numbers.
+
+## Steps
+
+1. **Pull Instagram.** `python3 scripts/pull_instagram.py <scratchpad>/ig`. If it stops with a token error,
+   tell Carmen the token needs renewing (Meta developer app, then save it in the environment's Network secrets
+   for `graph.instagram.com` as `Bearer <token>`). Never ask her to paste a token in chat.
+2. **Label new posts.** `python3 scripts/analyse_instagram.py <scratchpad>/ig` lists every post with no content
+   type. Read each caption in full (from `media.json`), not just the first line, and add `"<media id>": "<code>"`
+   to `labels.json`. Labels are kept, so each run only labels the new posts.
+3. **Run the analysis** again for the tables (default window: since 1 Jun 2026, when the account reached scale;
+   use `--since` for a monthly review, e.g. the last 90 days).
+4. **Read Substack** from the Grok sheet in DFB > Inbox: rank posts by new subscribers and by open rate, compare
+   by the same content types, and match each Substack post to the Instagram post that promoted it (same week,
+   same topic) to see which Instagram content drives sign-ups.
+5. **Write the report** (structure below) and save it as a Google Doc in DFB > Inbox, named
+   `DFB Analyst report <date>`. Save `instagram_post_by_post.csv` there too as a Google Sheet.
+6. **Commit `labels.json`** to `main` so the next run starts from the labels already done.
+
+## Content types (codes for labels.json)
+
+| Code | Content type | Examples |
+|---|---|---|
+| `trend_index` | Season trend index, "Stop Calling Everything a Trend", season-wide verdicts | Paris Colour Index, PFW Edition, whimsymaxxing, Copenhagen "I tagged every look" |
+| `catwalk_decode` | One show or collection decoded | "Fendi catwalk decode SS27", CPHFW day decodes |
+| `colour_story` | One colour across runway and street | pink comeback, purple, green, red |
+| `weekly_shifts` | Weekly 5 shifts / industry roundup | "these are the 5 shifts I'm seeing" |
+| `brand_business` | One brand's business, results, resale, Lyst, AI in fashion | Gucci, Birkin, Vinted, Kering |
+| `personal` | Behind DFB, career, fashion week diary, intros | flops, "corporate by day", first LFW |
+| `wearable_trend` | A piece readers can buy or already own | the jean, the jacket everywhere, ballet flats |
+| `pop_culture` | Celebrity, sport, film premieres | Hunger Games premiere, World Cup, Zendaya |
+| `history` | Fashion history and explainers | Balenciaga in San Sebastián, Versace's era, what couture is |
+
+A post fits the type of its main angle. When a new kind of post doesn't fit, add a type here and in
+`NAMES` in `analyse_instagram.py`, rather than forcing it.
+
+## Rules
+
+- **Follows are the growth metric.** Rank content types by total follows and by follows per 1,000 accounts
+  reached (the conversion rate). Reach alone is not success: brand and business posts reach well but convert at
+  about 1 per 1,000.
+- **Saves and shares per 1,000 reached** measure value to existing followers.
+- **Whole numbers only**, no decimal percentages. No em or en dashes anywhere.
+- **Medians, not averages**: one viral post (Paris Colour Index, 178,266 reach) would distort any average.
+- **Leave out Reels under 300 reach** (trial Reels or re-uploads) and say how many.
+- **Small samples get flagged**: under 5 posts in a group is an early signal, not a finding.
+- **Content types are Claude's interpretation** of captions: say so, and tell Carmen she can correct the
+  `content_type` column.
+- **Separate seasonality from content.** Fashion weeks (Feb/Mar, Jun, Aug to Oct) drive the biggest growth
+  months; compare like with like before calling a format better or worse.
+- **Every post named in the report carries its Instagram or Substack link**, so Carmen can open it.
+- Every number traces to the API pull or Grok's sheet. End the report with the sources list (CLAUDE.md rule 6).
+
+## Report structure
+
+1. **Headline**: in two or three sentences, what grew the account in this period and what didn't.
+2. **Content types table** (carousels): posts, median reach, total follows, % of all follows, follows per
+   1,000 reached, saves per 1,000.
+3. **Carousels vs Reels**: median reach, saves and shares per 1,000, watch time, best Reels, plus Reel follows
+   from Grok's sheet.
+4. **Top posts**: top 10 by follows, top 10 by follow rate, worst 5 (what to stop).
+5. **Substack**: posts ranked by new subscribers, open rate, and which Instagram posts drove sign-ups.
+6. **When to post**: day and UK time band, with sample sizes.
+7. **Strategy**: the weekly mix (slot, format, why) built from the findings, mapped to Carmen's slots: new
+   followers, recurring followers, brand strategy, history, trend of the week, personal life as a fashion data
+   analyst, and fashion calendar posts. Mark what's data-backed versus Claude's suggestion.
+8. **Next tests**: two or three things to try next month and the number that will say whether they worked.
+9. **Sources**.
+
+## Baseline (first run, 30 Nov 2026, posts since 1 Jun 2026)
+
+- Season trend indexes (21 posts) and single-show decodes (53) brought 82% of all new followers: 19,637 of 23,933.
+- Brand and business carousels: about 1 follow per 1,000 reached. Personal posts: highest saves (35 per 1,000),
+  few follows.
+- Carousels: median reach 7,478. Reels: 3,402.
+- Follows by month: August 5,350, September 6,493, October 8,537, November 974. Growth is tied to the fashion
+  calendar, so the strategy needs an off-season grower.
+
+Compare each new run against this baseline and the previous report.
