@@ -2,7 +2,7 @@
 
 - **Template design ID:** `DAHWx3H429E`
 - **Link:** https://www.canva.com/design/DAHWx3H429E/3z7tLxGQryuHxAcHl4MSBg/edit
-- **Format:** 4 pages, 1080 × 1350 px (Instagram portrait carousel). The current content is the Balmain SS27 example.
+- **Format:** 6 pages (cover, palette, 2× fabrics and silhouettes, trends, codes), 1080 × 1350 px (Instagram portrait carousel). The current content is the Balmain SS27 example.
 - **No autofill fields** (`get-design-dataset` returns `{}`), so fill it with `edit-design` operations.
 
 ## Brand name, fashion week and season come from the screenshots
@@ -16,7 +16,7 @@ Every brand and week mention in the template must be replaced. Nothing from the 
 
 Before showing the preview, `read-design` the transaction's `design_content` and search it for the old brand name ("Balmain" in the master, or whatever brand the copy started from). It must return nothing.
 
-> ⚠️ **Template status (1 Oct 2026):** `DAHWx3H429E` has been deleted from Carmen's Canva. Until she shares a new master, copy her most recent saved "<Brand> SS27 catwalk decode" design instead (`search-designs`, newest first). Then clear the old brand's data: delete the donut wedge shapes and % labels on page 2, and reuse the pink bar shapes on pages 3–4 (resize and move them rather than inserting new ones). After that, fill it as below. The page layout is the same.
+> ⚠️ **Template status (30 Oct 2026):** `DAHWx3H429E` was deleted. The current master is **`DAHZS6ez0MM`, "TEMPLATE – Catwalk decode (Catwalk analysis layout)"** (Chanel SS27 example content). `copy-design` it. It has **6 pages**: 1 cover (5 photo rects + title), 2 colour palette (native wedge shapes + % labels: delete them all, then insert the `canva-donut` wedges and labels), 3–4 fabrics and silhouettes (8 photo rects each, 4 pink bar shapes each: resize and move them, don't insert new ones), **5 Trends** (6 pink % + name pairs) and **6 The codes are** (01/02/03 + "N looks decoded"). Pages 5–6 are new: fill them from the decode's trends and codes. Photos: crop the looks from the screenshots, upload each with `create-upload-url` (POST raw bytes), then `update_fill` the rects. Element IDs below are from the old master; page 1–4 IDs match the new one, read pages 5–6 from the copy.
 
 ## Never edit the master — no need to paste the template each time
 The skill duplicates the master template by its ID every time, so Carmen never has to paste it again. Only if she makes a new template (or the link changes) should this ID be updated.
@@ -74,6 +74,16 @@ These pages show **fabrics and silhouettes only, not trends.** Put the `silhouet
      - `top = round(982.6 + 41.37 * i)` for row i = 0…3 (these match the 1.4 line height of the 29.55 px text starting at y = 973.9)
   4. Check the thumbnail. Each bar should sit on the same line as its text. If the bars are off, nudge `top` and re-check.
   - If Carmen would rather keep the native chart, leave it and give her the 8 values to paste into Canva's chart data panel.
+
+### Pages 5 and 6: Trends and The codes are
+Copying the latest saved decode (e.g. Chloé `DAHWySZKYbQ`) brings these two pages along. Fill them with `replace_text`:
+- **Page 5 "Trends":** 6 rows. Pink `#D6447A` % at 72 bold (x 108) and the trend line at 32 (x 320), rows 140 px apart from y = 300. Order by %, largest first. Use the same % as the decode (equal counts, equal %).
+- **Page 6 "The codes are":** pink `01`/`02`/`03` at 72 bold and the code in italic 48, at y = 380, 620, 860. Footnote: `<N> looks decoded`.
+- The brand line on both pages: `<Brand> • <City> FW <Season>`.
+- If the copy has no pages 5–6, `add_page` twice and rebuild them with `add_text` + `format_text` to the sizes above.
+
+### Look photos
+Carmen adds runway photos to the cover and to pages 3–4 herself. When copying the previous decode, **delete the previous brand's photos** (image rects on pages 1, 3 and 4) so nothing from the old show is left, and remind her to drop in the new show's looks.
 
 ## Finish
 1. `update_title` → `<Brand> <Season> catwalk decode`.

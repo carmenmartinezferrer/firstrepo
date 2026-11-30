@@ -2,3 +2,15 @@ output/
 __pycache__/
 .venv/
 .env
+media-kit/media_kit.html
+media-kit/media_kit_preview.png
+media-kit/.substack_raw/
+
+# Invoices hold bank details and client data, and this repo is public. Never commit these.
+invoices/profile.json
+invoices/clients.json
+invoices/log.csv
+invoices/*.pdf
+invoices/draft*.json
+drafts/fw27-forecast-colour-edition-complete.html
+drafts/fw27-forecast-colour-edition.zip
