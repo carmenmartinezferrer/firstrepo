@@ -68,7 +68,7 @@ for fr in range(int(FPS * DUR)):
         x0 = P(ANN, 0)[0]; d.text((x0 - 12 * S, (B - 12) * S), "Blazy joins Chanel", font=f(SANS, 26), fill=WHITE, anchor="rd")
     # line: before Blazy dim, after bright
     pre = [P(u, v) for u, v in drawn if u <= ANN]; post = [P(u, v) for u, v in drawn if u >= ANN]
-    if len(pre) > 1: d.line(pre, fill=DIM, width=7 * S, joint="curve")
+    if len(pre) > 1: d.line(pre, fill=WHITE, width=9 * S, joint="curve")
     if len(post) > 1: d.line(post, fill=WHITE, width=9 * S, joint="curve")
     # peak dots + % vs baseline average
     for i in PEAKS:
