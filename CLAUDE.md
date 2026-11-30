@@ -280,6 +280,17 @@ axis alone (e.g. above/below the midpoint on just one variable), that
 repeats information the dot's position already shows rather than adding a
 second dimension.
 
+## Canva text style (Carmen, 30 Nov 2026, applies to every Canva design)
+
+All text Claude writes or edits in Canva: **Century Gothic, line spacing 0.97,
+letter spacing -69** (Canva's letter-spacing scale; the API reports it as
+-0.069). The Canva connector's format_text can set line height but not the
+font or letter spacing, so those two come from the template: never change a
+template element's font or spacing, and when adding new text, copy an
+existing text element from the same design instead of using add_text, so
+the style carries over. If a design's text doesn't match this style, tell
+Carmen which elements differ rather than leaving it silently.
+
 ## Donut chart build spec
 
 See `reference-articles/donut_chart_builder.py` (once added) for the full
