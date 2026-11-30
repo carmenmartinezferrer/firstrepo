@@ -33,7 +33,7 @@ def pchip(y, sub=16):
 SMOOTH = pchip(vals)
 
 S = 2; W = H = 1080
-L, R, T, B = 70, 1010, 330, 900
+L, R, T, B = 60, 1010, 470, 900
 lo, hi = 40, 100
 def xy(i, v): return (L + (R - L) * i / (len(vals) - 1), B - (B - T) * (v - lo) / (hi - lo))
 FPS, DUR, DRAW = 30, 13.0, 9.5
@@ -57,15 +57,15 @@ for fr in range(int(FPS * DUR)):
     # baseline: average of the year before Blazy, drawn across the whole chart once shown
     if t > 0.3:
         dashed(d, P(0, BASE), P(len(vals) - 1, BASE), DIM, 3 * S)
-        d.text((R * S, P(0, BASE)[1] + 16 * S), "baseline, year before Blazy", font=f(SANS, 24), fill=DIM, anchor="ra")
+        d.text((R * S, P(0, BASE)[1] + 16 * S), "baseline, year before Blazy", font=f(SANS, 28), fill=DIM, anchor="ra")
     # year labels
     for i, dt in enumerate(dates):
         if dt.endswith("-06"):
-            d.text((P(i, 0)[0], (B + 60) * S), dt[:4], font=f(SANS, 28), fill=DIM, anchor="mm")
+            d.text((P(i, 0)[0], (B + 60) * S), dt[:4], font=f(SANS, 38), fill=DIM, anchor="mm")
     # Blazy marker
     if prog >= ANN:
         x = P(ANN, 0)[0]; dashed(d, (x, (T + 40) * S), (x, B * S), WHITE, 2 * S)
-        x0 = P(ANN, 0)[0]; d.text((x0 - 12 * S, (B - 12) * S), "Blazy joins Chanel", font=f(SANS, 26), fill=WHITE, anchor="rd")
+        x0 = P(ANN, 0)[0]; d.text((x0 + 14 * S, (B - 12) * S), "Blazy joins Chanel", font=f(SANS, 36), fill=WHITE, anchor="ld")
     # line: before Blazy dim, after bright
     pre = [P(u, v) for u, v in drawn if u <= ANN]; post = [P(u, v) for u, v in drawn if u >= ANN]
     if len(pre) > 1: d.line(pre, fill=WHITE, width=9 * S, joint="curve")
@@ -77,13 +77,14 @@ for fr in range(int(FPS * DUR)):
             a = min(max((t - hit) / 0.5, 0.05), 1); x, y = P(i, vals[i]); r = 11 * S * a
             d.ellipse([x - r, y - r, x + r, y + r], fill=WHITE)
             pct = round((vals[i] / BASE - 1) * 100)
-            d.text((x, y - 26 * S), f"+{pct}%", font=f(SANS, 34), fill=(255, 255, 255, int(255 * a)), anchor="md")
+            last = i == len(vals) - 1
+            d.text((x + (12 * S if last else 0), y - 30 * S), f"+{pct}%", font=f(SANS, 50), fill=(255, 255, 255, int(255 * a)), anchor="rd" if last else "md")
     # headline
     if t > DRAW:
-        a = min((t - DRAW) / 1.2, 1); n = round(HEAD * ease(a))
-        d.text((L * S, 70 * S), f"+{n}%", font=f(SERIF, 150), fill=WHITE, anchor="la")
-        d.text((L * S, 250 * S), "Chanel searches, last 12 months vs the year before Blazy",
-               font=f(SANS, 30), fill=(255, 255, 255, int(255 * a)), anchor="la")
+        a = min((t - DRAW) / 0.6, 1); n = HEAD
+        d.text((L * S, 40 * S), f"+{n}%", font=f(SERIF, 210), fill=(255, 255, 255, int(255 * a)), anchor="la")
+        for j, line in enumerate(["Chanel searches, last 12 months", "vs the year before Blazy"]):
+            d.text((L * S, (285 + 52 * j) * S), line, font=f(SANS, 44), fill=(255, 255, 255, int(255 * a)), anchor="la")
     img.resize((W, H), Image.LANCZOS).save(f"{OUT}/frames/{fr:04d}.png")
 
 fr_in = f"{OUT}/frames/%04d.png"
