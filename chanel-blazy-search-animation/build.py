@@ -36,7 +36,7 @@ S = 2; W = H = 1080
 L, R, T, B = 70, 1010, 330, 900
 lo, hi = 40, 100
 def xy(i, v): return (L + (R - L) * i / (len(vals) - 1), B - (B - T) * (v - lo) / (hi - lo))
-FPS, DUR, DRAW = 30, 10.0, 6.5
+FPS, DUR, DRAW = 30, 13.0, 9.5
 WHITE, DIM = (255, 255, 255, 255), (255, 255, 255, 120)
 f = lambda p, s: ImageFont.truetype(p, s * S)
 os.makedirs(f"{OUT}/frames", exist_ok=True)
