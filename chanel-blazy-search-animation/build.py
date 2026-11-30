@@ -1,0 +1,87 @@
+"""Chanel search interest overlay for the Blazy Designer of the Year reel.
+White line, transparent background, 10 s, 1080x1080. Usage: python3 build.py <trends.csv> <outdir>"""
+import csv, sys, os, subprocess, math
+from PIL import Image, ImageDraw, ImageFont
+
+SRC, OUT = sys.argv[1], sys.argv[2]
+HERE = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.dirname(HERE)
+SERIF = f"{REPO}/reference-articles/DMSerifDisplay-Regular.ttf"
+SANS = f"{REPO}/carousel/creative-director-exits/fonts/Questrial.ttf"
+
+rows = [r for r in csv.reader(open(SRC)) if r and r[0][:2] == "20"]
+dates = [r[0][:7] for r in rows]
+vals = [int(r[1].replace("<1", "0")) for r in rows]
+ANN = dates.index("2024-12")                      # Blazy announced 12 Dec 2024
+base = vals[ANN - 12:ANN]                          # Dec 2023 to Nov 2024
+last = vals[-12:]                                  # Dec 2025 to Nov 2026
+BASE = sum(base) / 12
+HEAD = round((sum(last) / 12 / BASE - 1) * 100)
+base_peak = max(base)
+PEAKS = [ANN, dates.index("2025-12"), len(vals) - 1]   # Blazy era high points
+print(f"baseline avg {BASE:.1f}, last-12 avg {sum(last)/12:.1f}, headline +{HEAD}%")
+
+S = 2; W = H = 1080
+L, R, T, B = 70, 1010, 330, 900
+lo, hi = 40, 105
+def xy(i, v): return (L + (R - L) * i / (len(vals) - 1), B - (B - T) * (v - lo) / (hi - lo))
+FPS, DUR, DRAW = 30, 10.0, 6.5
+WHITE, DIM = (255, 255, 255, 255), (255, 255, 255, 120)
+f = lambda p, s: ImageFont.truetype(p, s * S)
+os.makedirs(f"{OUT}/frames", exist_ok=True)
+
+def ease(t): return 1 - (1 - t) ** 3
+def dashed(d, a, b, col, w):
+    (x0, y0), (x1, y1) = a, b; n = int(math.hypot(x1 - x0, y1 - y0) / (14 * S)) or 1
+    for k in range(0, n, 2):
+        d.line([(x0 + (x1 - x0) * k / n, y0 + (y1 - y0) * k / n),
+                (x0 + (x1 - x0) * (k + 1) / n, y0 + (y1 - y0) * (k + 1) / n)], fill=col, width=w)
+
+for fr in range(int(FPS * DUR)):
+    t = fr / FPS
+    img = Image.new("RGBA", (W * S, H * S), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
+    P = lambda i, v: tuple(c * S for c in xy(i, v))
+    prog = ease(min(t / DRAW, 1)) * (len(vals) - 1)
+    k = int(prog); fracp = prog - k
+    pts = [P(i, vals[i]) for i in range(k + 1)]
+    if k < len(vals) - 1:
+        a, b = P(k, vals[k]), P(k + 1, vals[k + 1])
+        pts.append((a[0] + (b[0] - a[0]) * fracp, a[1] + (b[1] - a[1]) * fracp))
+    # baseline: average of the year before Blazy, drawn across the whole chart once shown
+    if t > 0.3:
+        dashed(d, P(0, BASE), P(len(vals) - 1, BASE), DIM, 3 * S)
+        d.text((R * S, P(0, BASE)[1] + 16 * S), "baseline, year before Blazy", font=f(SANS, 24), fill=DIM, anchor="ra")
+    # year labels
+    for i, dt in enumerate(dates):
+        if dt.endswith("-06"):
+            d.text((P(i, 0)[0], (B + 60) * S), dt[:4], font=f(SANS, 28), fill=DIM, anchor="mm")
+    # Blazy marker
+    if prog >= ANN:
+        x = P(ANN, 0)[0]; dashed(d, (x, (T + 40) * S), (x, B * S), WHITE, 2 * S)
+        x0 = P(ANN, 0)[0]; d.text((x0 - 12 * S, (B - 12) * S), "Blazy joins Chanel", font=f(SANS, 26), fill=WHITE, anchor="rd")
+    # line: before Blazy dim, after bright
+    pre = pts[:ANN + 1]; post = pts[ANN:]
+    if len(pre) > 1: d.line(pre, fill=DIM, width=7 * S, joint="curve")
+    if len(post) > 1: d.line(post, fill=WHITE, width=9 * S, joint="curve")
+    # peak dots + % vs baseline average
+    for i in PEAKS:
+        if prog >= i - 0.01:
+            hit = DRAW * (1 - (1 - i / (len(vals) - 1)) ** (1 / 3)) if i < len(vals) - 1 else DRAW
+            a = min(max((t - hit) / 0.5, 0.05), 1); x, y = P(i, vals[i]); r = 11 * S * a
+            d.ellipse([x - r, y - r, x + r, y + r], fill=WHITE)
+            pct = round((vals[i] / BASE - 1) * 100)
+            d.text((x, y - 26 * S), f"+{pct}%", font=f(SANS, 34), fill=(255, 255, 255, int(255 * a)), anchor="md")
+    # headline
+    if t > DRAW:
+        a = min((t - DRAW) / 1.2, 1); n = round(HEAD * ease(a))
+        d.text((L * S, 70 * S), f"+{n}%", font=f(SERIF, 150), fill=WHITE, anchor="la")
+        d.text((L * S, 250 * S), "Chanel searches, last 12 months vs the year before Blazy",
+               font=f(SANS, 30), fill=(255, 255, 255, int(255 * a)), anchor="la")
+    img.resize((W, H), Image.LANCZOS).save(f"{OUT}/frames/{fr:04d}.png")
+
+fr_in = f"{OUT}/frames/%04d.png"
+run = lambda *a: subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", fr_in, *a], check=True)
+run("-c:v", "prores_ks", "-profile:v", "4444", "-pix_fmt", "yuva444p10le", f"{OUT}/chanel-blazy-search-line.mov")
+run("-c:v", "libvpx-vp9", "-pix_fmt", "yuva420p", "-b:v", "0", "-crf", "30", f"{OUT}/chanel-blazy-search-line.webm")
+run("-filter_complex", "color=black:s=1080x1080:r=30[bg];[bg][0]overlay=shortest=1", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "16", f"{OUT}/chanel-blazy-search-line-black-bg.mp4")
+run("-filter_complex", "color=0x00FF00:s=1080x1080:r=30[bg];[bg][0]overlay=shortest=1", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "16", f"{OUT}/chanel-blazy-search-line-greenscreen.mp4")
