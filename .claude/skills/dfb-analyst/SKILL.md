@@ -62,6 +62,32 @@ Never invent the missing numbers.
 A post fits the type of its main angle. When a new kind of post doesn't fit, add a type here and in
 `NAMES` in `analyse_instagram.py`, rather than forcing it.
 
+## Cover design tags (cover_tags.json)
+
+Every post's cover is tagged by eye and kept in `cover_tags.json` (`"<media id>": {"image", "text", "stat"}`),
+so each run only tags new posts. Get each cover with `/{media-id}?fields=media_url,thumbnail_url` (the image
+hosts `scontent-ord5-1.cdninstagram.com` and `scontent-ord5-2.cdninstagram.com` are allowed in the
+environment), tile the new ones into labelled contact sheets and look at them.
+
+| Field | Codes |
+|---|---|
+| `image` | `R` runway photos, `K` cutout collage, `C` Carmen on camera, `P` celebrity, sport or street photo, `G` photo collage, `W` white page with icons, `D` chart or colour palette, `O` other image or graphic |
+| `text` | `H` big headline, `S` small title, `N` no text |
+| `stat` | `Y` a statistic (%, $, growth) or chart is on the cover, `N` otherwise |
+
+The report's Cover design tab compares follows, saves, shares, likes and comments per 1,000 reached by
+each field, plus a split within trend indexes only (cover text is tangled up with content type: decodes
+use the small serif title). Baseline, 30 Nov 2026: runway, cutout and chart covers convert at 15 to 16
+follows per 1,000; white-page and photo-collage covers at 5.
+
+## Deliverable format
+
+Carmen wants the report as a **Google Sheet** in DFB > Inbox (not a Doc): a Posts tab with every post and
+every other tab as formulas over it (Summary, Content types, Formats and design, Cover design, Top posts,
+When to post, Strategy, Data Sources). Build it as .xlsx with openpyxl and upload it through the Drive
+connector with conversion to a Google Sheet; the Sheets connector can edit it in place only when it is
+signed in to the DFB Gmail.
+
 ## Rules
 
 - **Follows are the growth metric.** Rank content types by total follows and by follows per 1,000 accounts
