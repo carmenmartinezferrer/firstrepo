@@ -9,7 +9,7 @@ REPO = os.path.dirname(HERE)
 SERIF = f"{REPO}/reference-articles/DMSerifDisplay-Regular.ttf"
 SANS = f"{REPO}/carousel/creative-director-exits/fonts/Questrial.ttf"
 
-rows = [r for r in csv.reader(open(SRC)) if r and r[0][:2] == "20"]
+rows = [r for r in csv.reader(open(SRC)) if r and r[0][:2] == "20" and r[0][:7] >= "2022-01"]
 dates = [r[0][:7] for r in rows]
 vals = [int(r[1].replace("<1", "0")) for r in rows]
 ANN = dates.index("2024-12")                      # Blazy announced 12 Dec 2024
@@ -21,9 +21,20 @@ base_peak = max(base)
 PEAKS = [ANN, dates.index("2025-12"), len(vals) - 1]   # Blazy era high points
 print(f"baseline avg {BASE:.1f}, last-12 avg {sum(last)/12:.1f}, headline +{HEAD}%")
 
+def pchip(y, sub=16):
+    n = len(y); dl = [y[i + 1] - y[i] for i in range(n - 1)]
+    m = [dl[0]] + [0 if dl[i - 1] * dl[i] <= 0 else 2 / (1 / dl[i - 1] + 1 / dl[i]) for i in range(1, n - 1)] + [dl[-1]]
+    out = []
+    for i in range(n - 1):
+        for j in range(sub):
+            u = j / sub; h00 = 2*u**3 - 3*u**2 + 1; h10 = u**3 - 2*u**2 + u; h01 = -2*u**3 + 3*u**2; h11 = u**3 - u**2
+            out.append((i + u, h00 * y[i] + h10 * m[i] + h01 * y[i + 1] + h11 * m[i + 1]))
+    return out + [(n - 1, y[-1])]
+SMOOTH = pchip(vals)
+
 S = 2; W = H = 1080
 L, R, T, B = 70, 1010, 330, 900
-lo, hi = 40, 105
+lo, hi = 40, 100
 def xy(i, v): return (L + (R - L) * i / (len(vals) - 1), B - (B - T) * (v - lo) / (hi - lo))
 FPS, DUR, DRAW = 30, 10.0, 6.5
 WHITE, DIM = (255, 255, 255, 255), (255, 255, 255, 120)
@@ -42,11 +53,7 @@ for fr in range(int(FPS * DUR)):
     img = Image.new("RGBA", (W * S, H * S), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
     P = lambda i, v: tuple(c * S for c in xy(i, v))
     prog = ease(min(t / DRAW, 1)) * (len(vals) - 1)
-    k = int(prog); fracp = prog - k
-    pts = [P(i, vals[i]) for i in range(k + 1)]
-    if k < len(vals) - 1:
-        a, b = P(k, vals[k]), P(k + 1, vals[k + 1])
-        pts.append((a[0] + (b[0] - a[0]) * fracp, a[1] + (b[1] - a[1]) * fracp))
+    drawn = [(u, v) for u, v in SMOOTH if u <= prog]
     # baseline: average of the year before Blazy, drawn across the whole chart once shown
     if t > 0.3:
         dashed(d, P(0, BASE), P(len(vals) - 1, BASE), DIM, 3 * S)
@@ -60,7 +67,7 @@ for fr in range(int(FPS * DUR)):
         x = P(ANN, 0)[0]; dashed(d, (x, (T + 40) * S), (x, B * S), WHITE, 2 * S)
         x0 = P(ANN, 0)[0]; d.text((x0 - 12 * S, (B - 12) * S), "Blazy joins Chanel", font=f(SANS, 26), fill=WHITE, anchor="rd")
     # line: before Blazy dim, after bright
-    pre = pts[:ANN + 1]; post = pts[ANN:]
+    pre = [P(u, v) for u, v in drawn if u <= ANN]; post = [P(u, v) for u, v in drawn if u >= ANN]
     if len(pre) > 1: d.line(pre, fill=DIM, width=7 * S, joint="curve")
     if len(post) > 1: d.line(post, fill=WHITE, width=9 * S, joint="curve")
     # peak dots + % vs baseline average
