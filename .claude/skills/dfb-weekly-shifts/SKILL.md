@@ -147,15 +147,19 @@ Every Monday, I scrape the Internet and pick, through my strategist lens, the 5 
 comment "News" for the long free format article
 
 Caption
-<The Instagram caption, about 120 words, in this order (Carmen, 30 Nov 2026, "it has to open with I'm a fashion data strategist"):
-Line 1, word for word: "I'm a fashion data strategist, and every Monday I scrape the internet and pick, through my lens, the most important things happening in fashion, why they happened and what they mean."
-Line 2: "The shift this week:" followed by the week's lead fact in one sentence.
-Three lines starting with an arrow, one whole number each.
-"My take:" in two sentences.
-A question ending with the pointing-down emoji.
-Then, word for word: "I wrote the long free format article on Substack. Comment NEWS and I'll send you the link."
-Then "Data: <sources, period>" and six to nine hashtags ending #FashionData #TheDataFashionBrief.
-The opening line is not optional and does not move down the caption: on 30 Nov a version that opened with the lead fact and kept the "Every Monday" line near the end was rejected twice. The Substack intro paragraph (3.1) is a different, longer text; do not swap one for the other.>
+<The Instagram caption, Carmen's own format from 30 Nov 2026, used as written. Lines 1, 3 and 4 are word for word; only the shifts block and the week-specific hashtag change:
+
+I'm a fashion data analyst, and every Monday I scrape the internet and pick, through my lens, the most important things happening in fashion, why they happened and what they mean.
+
+<the five shifts, very briefly, one short line each, whole numbers, no arrows needed>
+
+I wrote a long free format article on @substack where it's explained better. Comment NEWS and I'll send you the link.
+
+Which ones are you seeing too??? Am I missing something?
+
+#fashionbusiness #fashionnews #dataanalysis #<one hashtag for the week's biggest story, e.g. #blackfriday> #fashiondata
+
+Nothing else: no "My take", no "Data:" line, no extra hashtags. Lowercase hashtags, five of them. The opening line is not optional and does not move: on 30 Nov two versions that opened with the lead fact were rejected. The Substack intro paragraph (3.1) is a different, longer text; do not swap one for the other.>
 ```
 
 Rules:
