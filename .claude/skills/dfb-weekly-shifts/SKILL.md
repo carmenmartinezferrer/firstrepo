@@ -147,7 +147,15 @@ Every Monday, I scrape the Internet and pick, through my strategist lens, the 5 
 comment "News" for the long free format article
 
 Caption
-<The Instagram caption follows the dfb-carousel skill (120 to 200 words): hook, the week in one or two sentences, two to four lines starting with an arrow and a whole number each, "My take:" in two sentences, a question ending with the pointing-down emoji, then Carmen's standing caption line word for word: "Every Monday I break down the five biggest shifts in fashion, with the data behind each one." (her short version for Instagram; the long "scrape the internet" paragraph is for the Substack intro only) then "Comment NEWS and I'll send you the link to the full article." then "Data: <sources, period>" and six to nine hashtags ending #FashionData #TheDataFashionBrief. Carmen wrote the Every Monday line herself on 30 Nov 2026 and asked for the whole caption to be shorter: aim for about 120 words, three arrow lines, a two-sentence take.>
+<The Instagram caption, about 120 words, in this order (Carmen, 30 Nov 2026, "it has to open with I'm a fashion data strategist"):
+Line 1, word for word: "I'm a fashion data strategist, and every Monday I scrape the internet and pick, through my lens, the most important things happening in fashion, why they happened and what they mean."
+Line 2: "The shift this week:" followed by the week's lead fact in one sentence.
+Three lines starting with an arrow, one whole number each.
+"My take:" in two sentences.
+A question ending with the pointing-down emoji.
+Then, word for word: "I wrote the long free format article on Substack. Comment NEWS and I'll send you the link."
+Then "Data: <sources, period>" and six to nine hashtags ending #FashionData #TheDataFashionBrief.
+The opening line is not optional and does not move down the caption: on 30 Nov a version that opened with the lead fact and kept the "Every Monday" line near the end was rejected twice. The Substack intro paragraph (3.1) is a different, longer text; do not swap one for the other.>
 ```
 
 Rules:
