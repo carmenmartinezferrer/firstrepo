@@ -142,8 +142,9 @@ Chart: <2-3 numbers for native Canva bars or tiles, with source; mark the highli
 
 … (slides 3-6 for shifts 2-5)
 
-Slide 7
-<A short close in her voice, e.g. "Which one are you seeing too?"> Full breakdown on my Substack - link in bio.
+Slide 7 (Carmen's standing close from 30 Nov 2026, used word for word)
+Every Monday, I scrape the Internet and pick, through my strategist lens, the 5 most important shifts in fashion
+comment "News" for the long free format article
 
 Caption
 <The Instagram caption follows the dfb-carousel skill (120 to 200 words): hook, the week in one or two sentences, two to four lines starting with an arrow and a whole number each, "My take:" in two sentences, a question ending with the pointing-down emoji, then Carmen's standing caption line word for word: "Every Monday I break down the five biggest shifts in fashion, with the data behind each one." (her short version for Instagram; the long "scrape the internet" paragraph is for the Substack intro only) then "Comment NEWS and I'll send you the link to the full article." then "Data: <sources, period>" and six to nine hashtags ending #FashionData #TheDataFashionBrief. Carmen wrote the Every Monday line herself on 30 Nov 2026 and asked for the whole caption to be shorter: aim for about 120 words, three arrow lines, a two-sentence take.>
@@ -160,6 +161,7 @@ Rules:
 8. **Like against like on every chart:** same region, same measure, same period. Ralph Lauren China +35% sits next to Louis Vuitton's Chinese clients down mid-teens (drawn at -15%, starred as "mid-teens"), not next to Gucci worldwide. Worldwide figures go in the body. **Never add an unconfirmed number to complete a chart**: a single-source figure stays off the chart even if it would make the bars line up.
 
 9. **Slide order = shift order.** The template's pages are not in shift order (its page 2 held the five-bar chart, which suited shift 4 on 29 Nov), so after filling the pages reorder them with `reorder_page` and check the thumbnails page by page before saving. The 29 Nov export went to the Ready to post folder in template order the first time.
+10. **The carousel ends on Carmen's close slide.** Added by her on 30 Nov 2026 as page 7 of the 29 Nov design: the Every Monday line and the "News" keyword call, white page, DFB logo. Since the weekly build copies last week's design, the close comes along; keep it as the last page, keep its text word for word, and export it as the last slide file.
 
 **Check before handing over:** for each slide, cover the number. Can a reader still say what changed, for whom, and why it matters? If not, rewrite the headline or add the shift line.
 
