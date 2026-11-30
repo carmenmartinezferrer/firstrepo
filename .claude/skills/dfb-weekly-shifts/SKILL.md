@@ -146,7 +146,7 @@ Slide 7
 <A short close in her voice, e.g. "Which one are you seeing too?"> Full breakdown on my Substack - link in bio.
 
 Caption
-<2-4 short lines, first person, chatty, with one number and a soft pointer to the Substack. No hashtag block unless she asks for one.>
+<The Instagram caption follows the dfb-carousel skill (120 to 200 words): hook, the week in one or two sentences, two to four lines starting with an arrow and a whole number each, "My take:" in two sentences, a question ending with the pointing-down emoji, then Carmen's standing paragraph word for word: "Every Monday I scrape the internet for you and, through my lens, pick the five shifts from the week in fashion that are worth knowing, so you can sip them with your coffee or prepare the key topics for the weeks ahead." then "Comment NEWS and I'll send you the link to the full article." then "Data: <sources, period>" and six to nine hashtags ending #FashionData #TheDataFashionBrief. Carmen asked for the Every Monday paragraph in the caption on 30 Nov 2026; it sits right before the NEWS line.>
 ```
 
 Rules:
