@@ -4,15 +4,16 @@ Carousel for Matthieu Blazy's Designer of the Year win at The Fashion Awards (30
 
 **Canva:** design `DAHcd7G0Kyc`, "DFB – Blazy made us dream with fashion again", https://www.canva.com/d/tXYmakiTlfz-_IM (built from a copy of the denim carousel `DAHZTLIsG00`, pages 1, 4 and 7). Backgrounds are still the denim placeholders; each page's speaker notes say which photo goes there.
 
-| # | On-slide text | Visual |
-|---|---|---|
-| Cover | **Blazy made us dream with fashion again, and that's not a trend, it's strategy** | Award photo |
-| 1 | **Two years, one designer, and Chanel is the house everyone wants again.** Sales are up about 16% (reported), searches are up 13%, and he just won Designer of the Year. | `slide1-stats-search.png` |
-| 2 | **Where Chanel was.** Sales fell 4% in 2024 and profit dropped by around 30%, and then in December Chanel named Matthieu Blazy. | `slide2-revenue.png` |
-| 3 | **The strategy: make us want the classics again.** He crushed the 2.55, frayed the tweed and put it all on muses we could relate to, like Bhavitha Mandava, scouted on the New York subway. | Carmen's photos |
-| 4 | **Did it work? Yes it did.** We queued for hours for his first collection, and sales went from -4% in 2024 to about +16% in the first half of 2026 (reported). | Queue photo + `slide4-growth.png` |
-| 5 | **My take.** This is a masterclass in reading your customer. Blazy didn't erase the codes, he made them desirable again, and in a slowing luxury market that's what brought people back to the stores. Thank you, Matthieu!! | Carmen's photo |
-| 6 | **Would you queue for the new Chanel?** Full story on my Substack, link in bio. | End slide |
+| # | Title | Text | Visual |
+|---|---|---|---|
+| Cover | Blazy made us dream with fashion again, and that's not a trend, it's strategy | | Award photo |
+| 2 | Two years, one designer, and Chanel is the house everyone wants again | In December 2024 Chanel named Matthieu Blazy, and two years later the numbers have caught up with the hype. | `slide1-bubbles.png`: +16% sales H1 2026 (reported), +13% searches, #1 Lyst Index Q1 and Q2 2026, Designer of the Year |
+| 3 | Before Matthieu Blazy, Chanel had stopped making us dream | Critics called Viard's collections safe and uninspired, while prices kept going up and the Medium Classic Flap passed $10,000, which younger customers openly questioned. In 2024 sales fell 4% and profit dropped by around 30%. Viard left in June, and in December Chanel named Matthieu Blazy. | `slide2-revenue.png` |
+| 4 | The strategy: make us want the classics again | He kept the codes and made them feel new, crushing the 2.55 and fraying the tweed. Then he cast muses we could relate to: Bhavitha Mandava, an NYU student scouted on the New York subway, opened his subway show, and Rachel Ojuromi, who recreated his looks on the streets of Lagos, got his "Everything" on Instagram and walked his SS27 show. Chanel became a story we were part of. | Carmen's photos |
+| 5 | Did it work? Yes, we queued for it | People queued for hours when his first collection reached stores in March 2026, in a year when the rest of luxury was slowing down. Sales went from -4% in 2024 to about +16% in the first half of 2026 (reported), and the US was up more than 25%. | `slide4-growth.png` |
+| 6 | My take | This is a masterclass in reading your customer. Blazy didn't erase the codes, he made them desirable again. In a slowing luxury market, that's what brought people back to the stores. Thank you, Matthieu!! Would you queue for the new Chanel? | Carmen's photo |
+
+Searches: +13% is used everywhere (Carmen's Google Trends, last 12 months vs the year before Blazy). Trendalytics TrendPulse gave +20% for Aug to Oct 2026 vs 2025, a different window and measure, not used. TrendPulse has no sentiment score (it says so itself); its TikTok views -23% YoY is the caveat for the caption.
 
 ## Caption (my take, long version)
 
@@ -25,6 +26,13 @@ My take: this is a masterclass in how an ultra luxury house reads the signs. Cha
 - +13% searches: average of Dec 2025 to Nov 2026 vs Dec 2023 to Nov 2024, from Carmen's Google Trends export.
 
 ## Sources
+
+- Lyst Index Q1 2026: https://lyst.com/the-lyst-index/q1-26/
+- FashionUnited, Lyst Q2 2026: https://fashionunited.com/news/fashion/chanel-maintains-lead-in-lyst-index-massimo-dutti-is-biggest-climber-of-quarter/2026080573936
+- Forbes, Viard criticism: https://www.forbes.com/sites/pamdanziger/2024/06/08/chanel-to-change-creative-direction-are-luxury-consumers-ready-for-it/
+- Models.com, Bhavitha Mandava: https://models.com/mdx/bhavitha-mandava-went-from-subway-platform-to-chanel-runway/
+- BellaNaija, Rachel Ojuromi: https://www.bellanaija.com/2026/10/rachael-ojuromi-chanel-spring-summer-2027-debut/
+- Trendalytics TrendPulse AI, Chanel, 1 Dec 2026 (Carmen's upload, no public link)
 
 - Carmen's Google Trends export, "Chanel", worldwide, Dec 2021 to Nov 2026 (no public link)
 - WWD, Designer of the Year: https://wwd.com/eye/parties/chanel-matthieu-blazy-fashion-awards-london-designer-winner-1239469862/
