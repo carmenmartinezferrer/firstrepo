@@ -4,15 +4,17 @@ Carousel for Matthieu Blazy's Designer of the Year win at The Fashion Awards (30
 
 **Canva:** design `DAHcd7G0Kyc`, "DFB – Blazy made us dream with fashion again", https://www.canva.com/d/tXYmakiTlfz-_IM (built from a copy of the denim carousel `DAHZTLIsG00`, pages 1, 4 and 7). Backgrounds are still the denim placeholders; each page's speaker notes say which photo goes there.
 
-Story order (Carmen, 1 Dec): curiosity cover, the problem, the strategy, the proof, the take. Each body ends on a line that pulls to the next slide.
+Story order (Carmen, 1 Dec): news plus question on the cover, the problem, the strategy, the proof, the take. Copy below is the saved Canva text after Carmen's own edits and the data/grammar pass.
 
 | # | Label | Title | Text | Visual |
 |---|---|---|---|---|
-| Cover | | Two years ago Chanel had lost its spark, *so how did it become the house everyone wants?* | | Award photo; italic part in pink (Carmen's edit) |
-| 2 | Where Chanel was | Two years ago, Chanel had stopped making us dream | Critics called Viard's collections safe and uninspired, while prices kept going up and the Medium Classic Flap passed $10,000, which younger customers openly questioned. In 2024 sales fell 4% and profit dropped by around 30%. So Chanel made a bet. | `slide2-revenue.png` |
-| 3 | The strategy | Then came Matthieu Blazy, with one plan: make us want the classics again | He didn't reinvent Chanel, he crushed the 2.55, frayed the tweed and cast muses we could relate to. Bhavitha Mandava, an NYU student scouted on the New York subway, opened his subway show, and Rachel Ojuromi, who recreated his looks on the streets of Lagos, got his "Everything" on Instagram and walked his SS27 show. But did any of it sell? | Carmen's photos |
-| 4 | The proof | Did it work? Yes, we queued for it | People queued for hours when his first collection reached stores in March 2026, while the rest of luxury was slowing down. Sales went from -4% in 2024 to about +16% (reported), searches rose 13% and Lyst named Chanel the world's most-wanted brand, and last night the industry made it official. | `slide1-bubbles.png` |
-| 5 | | My take | This is a masterclass in reading your customer. Blazy didn't erase the codes, he made them desirable again. In a slowing luxury market, that's what brought people back to the stores. Thank you, Matthieu!! Would you queue for the new Chanel? | Carmen's photo |
+| Cover | | Matthieu Blazy just won Designer of the Year, *but how did he turn Chanel around in only two years?* | | Blazy photo; italic in pink |
+| 2 | Where Chanel was before Matthieu Blazy | Chanel had stopped making us dream | Critics called Virginie Viard's (Blazy's predecessor) collections uninspired and lacking novelty, while prices kept rising and the Medium Classic Flap passed $10k, a move younger customers openly questioned. In 2024 sales fell 4% and operating profit dropped by around 30%, so Chanel needed a bet. | `slide2-revenue.png` |
+| 3 | The strategy | Then came Matthieu Blazy, with one plan: make us want the classics again | He took over in 2024 and didn't reinvent Chanel; he made the 2.55 slouchy and unclasped, frayed the tweed and cast muses we could relate to. Bhavitha Mandava, an NYU student scouted on the New York subway, opened his subway show, and Rachel Ojuromi, who recreated his looks on the streets of Lagos for Instagram, walked his SS27 show, amongst others! But did any of it sell? | Carmen's photo and video collage |
+| 4 | The proof | Did it work? Yes, we queued for it, and it made us want to be part of its universe | People queued for an ultra-luxury brand when Blazy's first collection hit stores in March 2026, while the rest of luxury slowed. Sales went from -4% in 2024 to about +16% in the first half of 2026 (reported), Google searches rose 13%, the Lyst Index ranked Chanel the world's hottest brand twice this year, and last night the industry made it official. | `slide1-bubbles.png` |
+| 5 | | My take | (unchanged) | |
+
+Note: "last night" on slide 4 is only true if posted on 1 Dec 2026.
 
 `slide4-growth.png` (sales growth bars) is no longer on a slide; kept for the Substack piece.
 
