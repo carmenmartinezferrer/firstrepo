@@ -2,6 +2,8 @@
 
 Carousel for Matthieu Blazy's Designer of the Year win at The Fashion Awards (30 Nov 2026). Denim-post template: Carmen's photos full-bleed, white text, pink #D6447A for the highlighted phrase. Charts are white on transparent PNG (`build_charts.py`), to drop over the photos.
 
+**Canva:** design `DAHcd7G0Kyc`, "DFB – Blazy made us dream with fashion again", https://www.canva.com/d/tXYmakiTlfz-_IM (built from a copy of the denim carousel `DAHZTLIsG00`, pages 1, 4 and 7). Backgrounds are still the denim placeholders; each page's speaker notes say which photo goes there.
+
 | # | On-slide text | Visual |
 |---|---|---|
 | Cover | **Blazy made us dream with fashion again, and that's not a trend, it's strategy** | Award photo |
