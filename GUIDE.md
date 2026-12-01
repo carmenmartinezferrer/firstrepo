@@ -1,6 +1,6 @@
 # DFB skills guide: which repo, what to say
 
-Last updated: 23 November 2026, after merging every branch into `main` again. A scheduled task now does this every Sunday evening.
+Last updated: 1 December 2026 (Reel Brain added). Every branch is merged into `main` by a scheduled task each Sunday evening.
 
 ---
 
@@ -26,6 +26,7 @@ Which repo:
 |---|---|---|---|
 | Decode a runway show for Instagram | firstrepo | `dfb-catwalk-decode` | "Decode Balmain SS27" + screenshots |
 | Turn a Substack post into Reels | firstrepo | `dfb-reels` | "Make Reels from this post" + link or text |
+| See what the best educational Reels are doing, update the Reel Brain | Grok Bot (DFB Reels Scout) then firstrepo `dfb-reels` | `dfb-reels` | "Update the brain from this week's Reels research" |
 | Write or edit a Substack post, or a Behind DFB edition | firstrepo | `dfb-substack` | "Write a Substack post about…" + notes |
 | The Sunday "5 shifts" pack | firstrepo | `dfb-weekly-shifts` | "Weekly shifts for this week" |
 | A Runway Colour Combos carousel (cut-outs, hex swatches) | firstrepo | `runway-colour-combos` | "Colour combinations for these looks" + screenshots |
@@ -74,6 +75,11 @@ You don't need to name the skill. It loads when your message matches. Naming it 
 - **You get:** 2 Master "Shift I'm Seeing" Reels + 1 Comparison Reveal as beat tables (act, time, voiceover, on-screen text, visual, attention peak), read-through, sentence breakdown, caption, data check with `[NEEDS DATA]` flags, filming notes.
 - **Formats (from 18 Nov):** Master "Shift I'm Seeing" and Comparison Reveal as before, plus the **Story Reel** for news, campaigns, launches or backlashes, ideally two brands doing the same thing with opposite outcomes (verdict hook, news peg, paradox, "should have… and yet" twist, values question; 150 to 220 words for 45 to 75 seconds). Every Reel comes with one or two alternative hooks built from the storytelling devices (verdict hook, paradox, signposting, antithesis pairs). Accusations are attributed ("has been accused of"), never stated as fact.
 - **Reference script:** the formula file keeps Carmen's best-performing talking-head Reel ("The jean you'll keep seeing next year", Nov 2026) as the model for the withheld-answer trend Reel. Say "like the jean Reel" to get that shape.
+- **Reel Brain (from 1 Dec):** `dfb-reels` now reads what Grok's **DFB Reels Scout** saved to DFB > Inbox (the sheet `Reel swipe file` and the doc `Reels research, week of …`: the best educational Reels from @blomjemima, @mirandoesbrands, @databutmakeitfashion and anyone you approve later, with the hook, the structure and why it worked) and DFB's own results from the Analyst, then picks the pattern for each Reel and says why in a **Brain note**. It borrows structures, never wording, and every number still comes from your article. Its playbook, fit filter and ledger of your own Reels are in `.claude/skills/dfb-reels/references/reel-brain.md`.
+  - "Update the brain from this week's Reels research" = Claude reads Grok's doc and sheet and adds the patterns that show up in two or more Reels to the playbook.
+  - "The Reel about [topic] did well / did badly, here are the numbers" = Claude adds it to the ledger so the next set leans on what works for DFB.
+  - "Brain check: here's my script" = a review against the fit filter, no rewrite.
+  - If Scout's research is more than 14 days old, Claude says so and writes from the formula alone.
 - **Batch option:** `python reels.py --latest 3 https://thedatafashionbrief.substack.com` on your computer (needs an Anthropic API key).
 
 ### 2.3 `dfb-substack` (regular Substack posts)
@@ -242,6 +248,7 @@ You don't need to name the skill. It loads when your message matches. Naming it 
 | When | What | Repo |
 |---|---|---|
 | Saturday 8pm | Grok "DFB Scout" researches the week and saves "Grok research, week of …" to Drive DFB > Inbox | Grok Bot |
+| Friday 8pm | Grok "DFB Reels Scout" logs the best educational Reels from the watchlist to the sheet `Reel swipe file` and saves `Reels research, week of …` to DFB > Inbox | Grok Bot |
 | Sunday 7:59am | Weekly shifts pack (reads newsletters, Scout's doc and the web), then the 5 shifts carousel in Canva (`dfb-carousel`), then the post pack in DFB > Ready to post > YYYY-MM-DD (slides 01…, chart-1…, "Post pack" doc) | firstrepo + dfb-data |
 | Sunday 12:00 | Grok "DFB Publisher" makes the Substack draft from the post pack, never publishes | Grok Bot |
 | Monday | Carmen publishes on Substack (title dated with the Monday) | |
@@ -252,11 +259,18 @@ You don't need to name the skill. It loads when your message matches. Naming it 
 
 ---
 
+### Reel Brain: set-up checklist (1 Dec 2026)
+
+1. In Grok, create the assistant **DFB Reels Scout**, paste in the instructions from `prompts/grok-dfb-reels-scout.md` (everything under the line), connect it to the DFB Google account, and add a routine for Friday 8pm.
+2. Run it once by hand: "Run the first scout: check the three handles, log the best Reels from the last 14 days." Check the doc's "Not reached" section: if Grok cannot watch Reels (only read captions), the sheet marks it and the structure column is thin. In that case send Grok the links of 5 to 10 Reels you rate, or screen-record them, so the first playbook rows are built on Reels it actually watched.
+3. In a firstrepo chat on `main`: "Update the brain from this week's Reels research." After that, every `dfb-reels` run uses it.
+4. Files Grok creates are read-only for Claude's Drive connector (and the reverse), so Grok owns the swipe file and doc, and Claude keeps its conclusions in the repo. Don't edit Grok's sheet by hand mid-week, it appends to it.
+
 ### Grok Bot and Claude: who does what (set up 29 Nov 2026)
 
 - Google (Gmail, Drive, Calendar) is connected to the DFB account in both Claude and Grok. The personal account is no longer connected.
 - Grok gathers and posts, Claude writes. Grok's research is leads only: every number is checked against the original link before it goes in a piece.
-- One Grok assistant per job, one chat each: **DFB Scout** (research), **DFB Publisher** (all posting: a routine per recurring post, one-off posts asked in its chat). DFB Analyst (what works on Instagram and Substack, the weekly content mix) is next.
+- One Grok assistant per job, one chat each: **DFB Scout** (research), **DFB Reels Scout** (other creators' best Reels, instructions in `prompts/grok-dfb-reels-scout.md`), **DFB Publisher** (all posting: a routine per recurring post, one-off posts asked in its chat). DFB Analyst (what works on Instagram and Substack, the weekly content mix) is next.
 - Still to do: Publisher posting the carousel to Instagram after the Monday Substack publish (needs a posting plugin connected to Instagram), forwarding the newsletters from the personal inbox to the DFB one.
 
 ## 4. If a session can't find a skill

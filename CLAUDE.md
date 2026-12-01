@@ -63,6 +63,10 @@ listicle or a trend report.
 
 7. Reels scripts also go into a Google Doc in Carmen's Drive, always in
    the **DFB > Reels** folder (see `.claude/skills/dfb-reels`).
+   Reels are written with the Reel Brain (`.claude/skills/dfb-reels/references/reel-brain.md`):
+   Grok's Reels Scout research on other creators' best educational Reels, plus DFB's own
+   results. It supplies structures only, never wording, and every number in a Reel still
+   traces to a named source.
 
 ## Voice notes
 

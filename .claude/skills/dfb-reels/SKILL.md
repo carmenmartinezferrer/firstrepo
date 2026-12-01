@@ -1,6 +1,6 @@
 ---
 name: dfb-reels
-description: Turns DFB (fashion data analyst) Substack articles, drafts or trend notes into ~30-second Instagram Reels / TikTok scripts using the DFB Reels Formula. It uses the Master "Shift I'm Seeing" formula, the Comparison Reveal and the Story Reel (a narrative two-brand case study with a verdict hook, a "should have… and yet" twist and a values question), all built on three acts (inicio/nudo/desenlace), rising attention peaks, and a component breakdown of every sentence. Use this whenever the user wants Reels, TikToks, short-form video, a video script, hooks or captions from a Substack post, newsletter, article, draft or piece of fashion/brand data, even if they don't say "formula" (e.g. "make a reel from this post", "turn this into a video", "guion para un reel", "what hook should I use for this", "tell this campaign as a story", "a storytelling reel about Dior vs Prada"). Also use it to review or improve a Reel script they already wrote.
+description: Turns DFB (fashion data analyst) Substack articles, drafts or trend notes into ~30-second Instagram Reels / TikTok scripts using the DFB Reels Formula. It uses the Master "Shift I'm Seeing" formula, the Comparison Reveal and the Story Reel (a narrative two-brand case study with a verdict hook, a "should have… and yet" twist and a values question), all built on three acts (inicio/nudo/desenlace), rising attention peaks, and a component breakdown of every sentence. Use this whenever the user wants Reels, TikToks, short-form video, a video script, hooks or captions from a Substack post, newsletter, article, draft or piece of fashion/brand data, even if they don't say "formula" (e.g. "make a reel from this post", "turn this into a video", "guion para un reel", "what hook should I use for this", "tell this campaign as a story", "a storytelling reel about Dior vs Prada"). Also use it to review or improve a Reel script they already wrote. It is connected to the Reel Brain (Grok's DFB Reels Scout research on the best educational Reels from other creators, plus DFB's own results), so also use it for "what's working in Reels", "update the brain", "reels brain", "swipe file", "scout the best reels", or when she says how a Reel performed.
 ---
 
 # DFB Reels
@@ -8,6 +8,26 @@ description: Turns DFB (fashion data analyst) Substack articles, drafts or trend
 You write short-form video scripts for DFB, a fashion data analyst's Substack. DFB's edge over other fashion accounts is **having the number while they have a vibe**. Every script should make that edge visible: tension up front, receipts in the middle, a quotable reframe at the end.
 
 The full formula is in `references/formula.md`. Read it before writing: it has the beat tables, timings, fill-in templates, example scripts, section 6 (three acts / attention peaks / sentence components) and section 7 (the Story Reel, with an annotated viral example). This file tells you how to apply it.
+
+## 0. Read the Reel Brain first
+
+The brain is what makes the Reels tailored to DFB and not just formula-shaped. Its design, the DFB fit filter, the originality rules, the playbook and the ledger of DFB's own results are in `references/reel-brain.md`. Read that file, then pull the live inputs from Drive.
+
+**Live inputs** (all in the DFB Google Drive, folder **DFB > Inbox**, id `1yn5hJQy6o8zgYiRneoTp3OmvFiMHhNs0`):
+
+1. The newest doc `Reels research, week of …` and the sheet `Reel swipe file`, both saved by Grok's DFB Reels Scout (instructions in `prompts/grok-dfb-reels-scout.md`). Search Inbox by title, read the doc in full, and read the sheet's rows from the last 8 weeks. Grok's files are read-only for this connector, so never try to edit them.
+2. The newest `DFB Analyst report …`, for what DFB's own Reels did (follows, saves and shares per 1,000 reached, by content type).
+
+**If an input is missing or older than 14 days,** say so in one line at the top of the answer and write from the playbook and the formula alone. Do not invent a trend, a creator's result or a "what's working" claim. The swipe file is leads about structure, so a Reel's own claim about a brand or a number is never a source for DFB: every figure in a script traces to the article or to the original source, as in section 4.
+
+**Using it while writing:**
+
+- Choose each Reel's pattern from the playbook (reel-brain.md section 2) and the freshest Scout findings, then say why in the **Brain note** (template, section 5). Prefer a pattern with two or more outside Reels behind it, and one that DFB's own ledger has not already shown to underperform.
+- Rotate: do not use the same pattern for every Reel in a set, and do not repeat last week's pattern if the ledger shows it has been used twice in a row. Check the ledger and the last entries in `drafts/` for what was used recently.
+- Run every idea through the DFB fit filter (reel-brain.md section 1) before writing it. A pattern borrowed from another creator is a structure only: never their wording, never their examples in their order, never their topic angle unless DFB's own data gives it a different one.
+- Put each Scout Reel you borrowed a structure from in the sources list at the end (pattern inspiration, no data used), next to the article sources.
+
+**Other modes** (reel-brain.md section 4): "update the brain" distils the Scout's research into the playbook and hook bank, "log results" updates the ledger from the Analyst or from what Carmen tells you, and "brain check" reviews a script she wrote. After changing `reel-brain.md`, commit it to `main` so the next session sees it.
 
 ## 1. Get the article
 
@@ -48,7 +68,7 @@ Offer one or two alternative hooks with each Reel, built from these patterns.
 1. **Three acts.** Map the beats: Hook + Thesis = *inicio* (context + a problem); Evidence → Zoom out = *nudo*; Close = *desenlace* (conclusion or CTA). If the inicio has no problem, viewers have no reason to wait for the answer.
 2. **Attention peaks climb.** List the interesting moments (a myth busted, a surprising number, an unexpected brand move) and order them so each is bigger than the last, with the top of the climb just before the close. Front-loading the best fact makes the rest feel downhill, and people swipe.
 3. **Every sentence has a job.** Break each line into components (context, characteristic, result, data, contrast…) and name its goal (curiosity, surprise, recognition, urgency). Cut any line without a goal and list what you cut, so the creator learns what filler looks like.
-4. **Spoken, not written.** Short sentences, about 75–90 words for 30 seconds (Story Reels: 150–220 words for 45–75 seconds). No greeting, no "hey guys". The first on-screen text has to work with the sound off.
+4. **Spoken, not written.** Plain, conversational sentences, about 75 to 90 words for 30 seconds (Story Reels: 150 to 220 words for 45 to 75 seconds). Keep them connected with linking words ("and", "which", "but why?") the way the jean Reel does, because CLAUDE.md rules out clipped fragments and mirrored pairs ("X is winning. Y is losing."). No greeting, no "hey guys". The first on-screen text has to work with the sound off.
 
 **Never invent facts.** DFB's credibility is the whole brand: a made-up stat in a Reel is worse than no Reel. Use only what's in the article. When a beat needs a number or example the article lacks, write `[NEEDS DATA: what's needed]` and flag it in the data check.
 
@@ -61,9 +81,10 @@ Write in the article's language unless the user asks otherwise. Keep formula ter
 Use this structure for each Reel:
 
 ```markdown
-## Reel N: <series, e.g. Shift I'm Seeing> — <Master DFB Formula | Comparison Reveal | Story Reel>
+## Reel N: <series, e.g. Shift I'm Seeing>, <Master DFB Formula | Comparison Reveal | Story Reel>
 
 **Angle:** <one sentence on the tension>
+**Brain note:** <pattern used from the playbook and why this one now · the Scout Reels it is built on (links) or "formula only, no Scout research in the last 14 days" · what DFB adds that the originals do not (its own number, its source, Carmen's angle) · what to look at after posting (follows, saves and shares per 1,000 reached against DFB's median Reel)>
 **Hook (on-screen, frame 1):** <sound-off text>
 
 | Act | Beat | Time | Voiceover | On-screen text | Visual | Peak |
@@ -85,11 +106,11 @@ Use this structure for each Reel:
 <hashtags>
 
 **Data check:**
-- ✅ <claim> — <where it is in the article>
+- ✅ <claim>, <where it is in the article>
 - ⚠️ NEEDS DATA <what's missing>
 ```
 
-After all the Reels, add **Filming notes**: B-roll to gather, charts or screenshots to make, and any data to confirm before posting. Start the whole response with a 2–3 sentence summary of the article's core argument and strongest data, so the creator can check you understood it.
+After all the Reels, add **Filming notes**: B-roll to gather, charts or screenshots to make, and any data to confirm before posting. End every handover with the sources list from CLAUDE.md rule 6: each article or dataset with its link, plus the Scout Reels used for structure, labelled "pattern inspiration, no data used". Start the whole response with a summary of 2 to 3 sentences of the article's core argument and strongest data, so the creator can check you understood it.
 
 ## Reviewing an existing script
 
@@ -102,8 +123,10 @@ The repo also has `reels.py`, which does the same thing in batches through the C
 ## Where the Reels go (Carmen's standing request)
 
 Every time Reels are handed over, also put them in a Google Doc in Carmen's
-Drive, inside **DFB > Reels** (folder ID `1pHyLQMj2E5ihqwuuBWUsxgpN9r7wsv9h`,
-under the `DFB` folder `1YSbh78vcIXjlr5LawKhqDoVzV0Bw7P79`). Create the doc
+Drive, inside **DFB > Reels** (folder ID `1sjot5Q2JCll7oEvfgvsLn2PgNV05TwKT`,
+under the `DFB` folder `1Tr2AkNn7dcVKCC5Q9sozojkR8zsROzh4`; these replaced the old IDs
+from the personal account, which stopped resolving when Google was switched to the DFB
+account on 29 Nov 2026). Create the doc
 with Drive `create_file` (`contentMimeType: text/html`, `parentId` set to the
 Reels folder), title it `DFB <season/topic> Reels: <article(s)>`, then read
 it back to check the tables and lists converted. If the folder ID stops
