@@ -33,15 +33,23 @@ def bars(d, items, x0, x1, top, base_y, fmt, bw, vsize=56, lsize=32, notes=True)
         if note: d.text(((a + b) / 2 * S, (base_y + 26 + lsize + 10) * S), note, font=F(BOOK, 24), fill=SOFT, anchor="ma")
     d.line([x0 * S, zero * S, x1 * S, zero * S], fill=SOFT, width=2 * S)
 
-def bar_chart(name, items, unit, fmt):
+PINK = (214, 68, 122, 255)
+def bar_chart(name, items, unit, fmt, note=None):
     w, h = 1080, 760; im, d = canvas(w, h)
-    d.text((60 * S, 30 * S), unit, font=F(BOOK, 34), fill=SOFT, anchor="la")
-    bars(d, items, 60, w - 60, 170, h - 120, fmt, 170, vsize=60, lsize=38)
+    d.text((60 * S, 20 * S), unit, font=F(BOLD, 48), fill=W, anchor="la")
+    top0 = 240 if note else 170
+    bars(d, items, 60, w - 60, top0, h - 120, fmt, 170, vsize=60, lsize=38)
+    if note:  # change label above one bar: (bar index, big text, small line)
+        k, big, small = note; n = len(items); gap = (w - 120 - n * 170) / (n - 1)
+        cx = 60 + k * (170 + gap) + 85
+        hi = max(v for _, v, _ in items); top = h - 120 - (h - 120 - top0) * items[k][1] / hi
+        d.text((cx * S, (top - 84) * S), big, font=F(BOLD, 56), fill=PINK, anchor="md")
+        d.text((cx * S, (top - 146) * S), small, font=F(BOOK, 24), fill=W, anchor="md")
     save(im, name, w, h)
 
 bar_chart("slide2-revenue.png",
           [("2021", 15.6, ""), ("2022", 17.2, ""), ("2023", 19.7, ""), ("2024", 18.7, "")],
-          "Chanel revenue, in $ billions", lambda v: f"${v}bn")
+          "Chanel revenue, in $ billions", lambda v: f"${v}bn", note=(3, "-4%", "like for like"))
 bar_chart("slide4-growth.png",
           [("2024", -4, ""), ("2025", 2, ""), ("H1 2026", 16, "reported")],
           "Chanel sales growth, % vs the year before", lambda v: f"{v:+d}%")
