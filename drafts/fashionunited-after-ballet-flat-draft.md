@@ -74,3 +74,20 @@ Metadescription: The ballet flat is not being replaced, it is changing shape. Ru
 - After the barrel jean, denim settles into the relaxed straight leg, FashionUnited, 13 October 2026 (linked in the text). https://fashionunited.com/news/fashion/after-the-barrel-jean-denim-settles-into-the-relaxed-straight-leg/2026101375097
 - The Data Fashion Brief, Paris Fashion Week SS27 footwear tagging, 16 houses, 997 looks, no public link.
 - Trendalytics and Google Trends pulls via Grok, [to add], no public link.
+
+## Image list for Launchmetrics (for Carmen, not for the editor)
+
+All runway images from Launchmetrics, credit `©Launchmetrics/spotlight`. No red carpet or celebrity photos (standing rule 15). Look numbers are from DFB's Paris SS27 tagging; check each on Launchmetrics before choosing, since numbering can differ between sources.
+
+1. **Homepage collage**, three looks side by side:
+   - Chloé SS27, a wedge look (one of 12, 16, 17, 18 or 36, once confirmed as wedges)
+   - Tom Ford SS27, look 01 (pinstripe double-breasted suit with loafers)
+   - Miu Miu SS27, a heeled pump look (02, 13 or 16)
+   Caption: Chloé, Tom Ford and Miu Miu SS27, Ready to Wear
+2. **"The wedge is back"**: Chloé SS27, the clearest wedge of looks 12, 16, 17, 18, 36, ideally a full-length look where the shoe is visible. If Launchmetrics has them, one sculptural wedge from Elie Saab or Victoria Beckham SS27 as a pair.
+   Caption: Chloé SS27, Ready to Wear (or "Chloé and Victoria Beckham SS27, Ready to Wear")
+3. **"The flat gets a lift"** (optional, the piece works without it): Chanel SS27, a slingback or low heel look (slingbacks on 12, 15, 16, 18; heels on 10, 11, 13, 14).
+   Caption: Chanel SS27, Ready to Wear
+4. **"The loafer holds the runway"**: Valentino SS27, look 19 or 23 (loafers with pleated trousers), or Tom Ford look 03.
+   Caption: Valentino SS27, Ready to Wear
+5. **Loafer chart** (DFB, built after text approval): share of each house's looks styled with loafers. Credits: The Data Fashion Brief
