@@ -329,6 +329,14 @@ CLAUDE.md.
    schedule another check, and after 24 hours tell Carmen the routine
    may not be running. First request: 2 Dec 2026, after the ballet
    flat (`1dGDFP3Q91zLYNW3tfMuKh8VcNnz-cm4fyZpg9oooJhQ`).
+   Once a draft exists, add to the request doc (Claude owns it, so it
+   can append) a numbered list of the draft's claims Claude couldn't
+   open itself, for Grok to mark Confirmed or Not confirmed with a
+   screenshot, and the chart data wanted as CSVs in DFB > Inbox
+   (Google Trends weekly, all terms in one comparison so they share a
+   scale; Trendalytics as one table: item, search volume, year-on-year
+   change, lifecycle label, date, screenshot name). Charts are built
+   from those CSVs only after Carmen approves the text.
 1. Find the doc: Drive search for titles containing
    `Grok research, FashionUnited` in DFB > Inbox, newest first, and
    confirm the topic matches. Also look in DFB > Inbox for Carmen's own
