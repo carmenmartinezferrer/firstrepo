@@ -12,6 +12,35 @@ lives, answer from `GUIDE.md` and keep it up to date when a skill is added or
 moved. All skills live on the `main` branch of this repo, except the research
 dataset and the two Canva carousel skills, which live in the `dfb-data` repo.
 
+## Notion documentation, every task, every chat (Carmen, 2 Dec 2026)
+
+Carmen wants the whole DFB system (Grok assistants + Claude chats, skills, scheduled
+tasks) documented end to end in Notion, so it can be handed over. This applies to
+every chat in this repo and in `dfb-data`: the weekly task, the DFB Analyst chat,
+Reels, carousels, any new one.
+
+Before finishing any turn that **creates or changes** a skill, a script, a scheduled
+task, a Grok prompt or routine, a Drive folder, a connector or token, or how a task
+runs (who does what, when, inputs, outputs):
+
+1. Update the task's page in Notion, under **DFB Automation System: Grok + Claude**
+   (page `4280faaa81078189ab02fcdcf5fe3379`), **Automations** database
+   (`collection://4280faaa-8107-81ff-840d-000ba9156f56`): Status, Tool, Assistant,
+   Where it runs, Inputs, Outputs, Schedule, the step-by-step "how to run it" written
+   for someone else, and a dated line in its **Change log** section. A new task gets
+   a new page in that database with the same sections. Fetch the page first and
+   change only what changed.
+2. Add one line to the **DFB change log** Google Doc in DFB > Inbox
+   (`1_bkISY9slPeHNrPQPpsJGLObEzd5u9i4RAlXEVufhVo`):
+   `date | Claude (<chat name>) | task | what changed | why | IN NOTION`.
+3. Tell Carmen in one line what you documented, with the Notion link.
+
+If Notion isn't connected in that chat, still write the change log line without
+"IN NOTION", and say so: the Sunday sync in the main chat moves it into Notion.
+Never paste tokens or keys into Notion or the change log. Content work that changes
+nothing about how the system runs (drafting a piece, building one carousel) doesn't
+need an entry.
+
 ## Who this is for
 
 Carmen Martínez Ferrer, founder of The Data Fashion Brief (DFB) on Substack
