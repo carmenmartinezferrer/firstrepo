@@ -155,7 +155,9 @@ You don't need to name the skill. It loads when your message matches. Naming it 
 ### 2.8 `fashionunited-article` (trade article)
 
 - **Attach:** the finished DFB piece the data comes from, and any editor feedback.
+- **Research first (when the piece needs outside data):** paste `prompts/grok-fashionunited-research.md` into Grok's DFB Scout with the topic. It saves "Grok research, FashionUnited, <topic>, <date>" to DFB > Inbox, then ask Claude to write from it.
 - **Prompts:**
+  - "Write the FashionUnited piece from Grok's research on the shoe after the ballet flat."
   - "FashionUnited version of the maximalism piece, about 600 words, four image slots."
   - "The editor sent this feedback on the denim draft, revise it."
   - "Pitch for FashionUnited from the Paris colour index."

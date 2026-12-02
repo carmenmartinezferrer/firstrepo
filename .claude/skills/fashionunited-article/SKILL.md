@@ -291,6 +291,14 @@ CLAUDE.md.
 
 1. Get the source: the finished DFB piece and its data, plus any editor
    feedback or brief for this specific article.
+   When the piece needs outside research (press, forecasts, demand data,
+   Trendalytics), Carmen first sends the brief in
+   `prompts/grok-fashionunited-research.md` to Grok's DFB Scout, which
+   saves `Grok research, FashionUnited, <topic>, <date>` to DFB > Inbox.
+   Read that doc with the Drive connector and treat it as leads only:
+   open every link before a number goes in, and leave out or flag what
+   can't be verified. Grok researches, Claude writes the piece and the
+   titles. DFB's own runway numbers still come from `dfb-data`.
 2. Confirm the single angle with Carmen before drafting if the source
    supports more than one, the editor's first note is exactly this.
 3. Draft **text only**, in the structure above, with bracketed image
