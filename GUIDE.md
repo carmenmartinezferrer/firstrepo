@@ -37,6 +37,7 @@ Which repo:
 | A personal essay, no charts | firstrepo | `dfb-personal-essay` | "Something more personal about…" |
 | Refresh the media kit (1st and 15th) | firstrepo | `dfb-media-kit` | "Refresh the media kit" |
 | See which posts bring followers, content strategy | firstrepo (own "DFB Analyst" chat) | `dfb-analyst` | "Run the DFB Analyst for the last 90 days" |
+| Write the week's Substack Notes (4 a day, for approval) | firstrepo | `dfb-notes` | "Notes for next week" / "Career Notes about my tools" |
 | Put a deadline or meeting in Notion / Google Calendar | firstrepo | `calendar-assistant` | "FashionUnited wants the piece by Friday" |
 | Make an invoice, or see what I've invoiced | firstrepo | `dfb-invoice` | "Invoice FashionUnited 600 euros for the maximalism piece" |
 | Tag a show into the dataset | dfb-data | `dfb-dataset` | "Dior SS27" + screenshots, one house per message |
@@ -187,6 +188,14 @@ You don't need to name the skill. It loads when your message matches. Naming it 
 - **Say**: "Run the DFB Analyst" / "Run the DFB Analyst for November" / "Which posts brought the most followers?"
 - **Gives**: a post-by-post sheet with links, content types, follows/saves/shares per 1,000 reached, carousels vs
   Reels, best day and time, Substack sign-ups, and a weekly carousel and Reels strategy, saved to DFB > Inbox.
+
+### 2.10c `dfb-notes` (Substack Notes, 4 a day)
+
+- **Where**: any firstrepo chat on `main`; the Sunday "DFB weekly growth run" task uses it automatically.
+- **Needs**: nothing. It reads Grok's "Substack Notes history" sheet for her latest style and the facts bank in the skill.
+- **Say**: "Notes for next week" / "A Note about the Fendi decode" / "Career Notes about how I juggle DFB".
+- **Gives**: 4 Notes a day (08:00, 12:30, 17:30, 20:00) in the DFB Growth Plan sheet, tab Notes queue, each with
+  its source. Mark Approve = Yes and Grok posts it at that time. Grok never posts a row that isn't Yes.
 
 ### 2.11 `calendar-assistant`
 

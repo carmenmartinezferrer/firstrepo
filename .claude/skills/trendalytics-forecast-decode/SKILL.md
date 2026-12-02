@@ -271,3 +271,12 @@ All text in Canva is **Century Gothic, line spacing 0.97, letter spacing -69** (
 - For new text, duplicate an existing text element of the same design and change its words, rather than `add_text`, so the font and spacing carry over.
 - After editing, check each text element's `formatting` in the returned document. If any has a line height other than 0.97 or a letter spacing other than -0.069, list those elements for Carmen in the report instead of leaving them silently.
 - Designs Carmen made herself are not restyled unless she asks; this rule covers text Claude writes or rewrites.
+
+## Reference patterns (from the Reference library)
+
+Grok's Reference library sheet (DFB > Inbox, `1G8uB6nOw67G3SV6p0rM3SJI6119CSB-AOMYkI3AcXQU`) collects
+best-selling Substack posts in this genre. When a row is marked "Carmen likes it? Yes", summarise its
+structure and visual notes here (never its wording), with the date and the link, and mark the row's
+"Used in skill" column.
+
+- (none yet)

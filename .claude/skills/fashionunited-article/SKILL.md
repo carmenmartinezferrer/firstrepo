@@ -264,3 +264,12 @@ CLAUDE.md.
 - Doesn't add shopping or affiliate links.
 - Doesn't invent quotes, brand statements or press coverage to fill a
   section.
+
+## Reference patterns (from the Reference library)
+
+Grok's Reference library sheet (DFB > Inbox, `1G8uB6nOw67G3SV6p0rM3SJI6119CSB-AOMYkI3AcXQU`) collects
+best-selling Substack posts in this genre. When a row is marked "Carmen likes it? Yes", summarise its
+structure and visual notes here (never its wording), with the date and the link, and mark the row's
+"Used in skill" column.
+
+- (none yet)

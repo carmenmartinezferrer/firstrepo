@@ -72,3 +72,12 @@ Inspired by personal "advice + recommendations" carousels (e.g. @databutmakeitfa
 Visual style: her own photos (desk, laptop, London, runway screenshots, outfits) with white Century Gothic overlay text, DFB pink #D6447A for highlights, "THE DATA FASHION BRIEF" small at the bottom of every slide. Painted DFB illustrations (white background, black and pink) for diagram slides. Caption: first person, chatty, ending with a question.
 
 Give the carousel as a slide-by-slide table (slide, on-slide text, visual), then the caption.
+
+## Reference patterns (from the Reference library)
+
+Grok's Reference library sheet (DFB > Inbox, `1G8uB6nOw67G3SV6p0rM3SJI6119CSB-AOMYkI3AcXQU`) collects
+best-selling Substack posts in this genre. When a row is marked "Carmen likes it? Yes", summarise its
+structure and visual notes here (never its wording), with the date and the link, and mark the row's
+"Used in skill" column.
+
+- (none yet)
