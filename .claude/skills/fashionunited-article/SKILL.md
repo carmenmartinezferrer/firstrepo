@@ -291,14 +291,11 @@ CLAUDE.md.
 
 1. Get the source: the finished DFB piece and its data, plus any editor
    feedback or brief for this specific article.
-   When the piece needs outside research (press, forecasts, demand data,
-   Trendalytics), Carmen first sends the brief in
-   `prompts/grok-fashionunited-research.md` to Grok's DFB Scout, which
-   saves `Grok research, FashionUnited, <topic>, <date>` to DFB > Inbox.
-   Read that doc with the Drive connector and treat it as leads only:
-   open every link before a number goes in, and leave out or flag what
-   can't be verified. Grok researches, Claude writes the piece and the
-   titles. DFB's own runway numbers still come from `dfb-data`.
+   When the piece needs outside research (press, forecasts, demand
+   data, Trendalytics), it comes from Grok's **DFB Article Scout**
+   (set-up and standing instructions in
+   `prompts/grok-fashionunited-research.md`). See "Working from Grok's
+   research" below.
 2. Confirm the single angle with Carmen before drafting if the source
    supports more than one, the editor's first note is exactly this.
 3. Draft **text only**, in the structure above, with bracketed image
@@ -314,6 +311,34 @@ CLAUDE.md.
    "we", no exclamation points, no em or en dashes, no "%", no decimals
    unless Carmen approved them, no publication names in the body, every image credited with a licensed
    source, title matches the actual scope of the piece.
+
+## Working from Grok's research
+
+1. Find the doc: Drive search for titles containing
+   `Grok research, FashionUnited` in DFB > Inbox, newest first, and
+   confirm the topic matches. Also look in DFB > Inbox for Carmen's own
+   Google Trends CSVs and Trendalytics exports for the same topic.
+2. Read "Not found" and "Trendalytics" first, so the gaps are known
+   before drafting.
+3. Treat every number as a lead. Open the link and confirm the figure,
+   what it measures, the period and the region before it goes in. If
+   the page won't open, it doesn't go in the body: list it in the
+   delivery notes as unverified. Blog and affiliate numbers stay out
+   even when Grok saved them.
+4. DFB's own runway numbers come from `dfb-data` (Paris SS27 tags
+   footwear, accessories and garments per look), never from Grok.
+   Say plainly where the taxonomy can't answer (e.g. heel height,
+   straps), per CLAUDE.md's vagueness rule.
+5. Pick the angle from the evidence, not from Grok's summary. If the
+   research supports more than one angle, ask Carmen before drafting
+   (standing rule 1).
+6. Claude writes the piece, the title options, standfirst, tags and
+   metadescription. Grok never does.
+7. Use the FashionUnited links Grok found for in-body hyperlinks
+   (standing rule 14), and build "Other references" from the verified
+   sources only (standing rule 13).
+8. Grok's files are read-only for Claude's Drive connector. Never edit
+   Grok's doc; keep notes in the draft in `drafts/`.
 
 ## What Claude doesn't do here
 
