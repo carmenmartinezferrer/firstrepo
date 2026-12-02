@@ -28,6 +28,10 @@ visuals) still applies here without exception. What changes is the
 
 Reference implementation: Carmen's published quiet luxury to colour
 piece, saved at `reference-articles/fashionunited-quiet-luxury-colour-published.md`.
+The newest published reference is the cummerbund piece (November
+2026, standing rule 12), which supersedes the quiet luxury piece on
+layout: dateline, homepage collage, "The text continues below the
+photo", tags and metadescription.
 Read it before drafting. It's the ground truth for register, section
 shape, how DFB is referred to, the methodology note and the credit
 lines. The data underneath usually comes from a finished DFB piece built
@@ -135,6 +139,53 @@ notes:
    uploaded files are listed too, named plainly, with "no public link"
    where there isn't one. Never drop the list because a source was
    already cited in an earlier turn.
+
+12. **The published layout (cummerbund piece, November 2026, the latest
+    reference).** Every draft now carries, in this order: title,
+    standfirst, a homepage image (a collage of two or three runway looks,
+    one caption naming every house and season, `©Launchmetrics/spotlight`),
+    then the body opening with the dateline `DATA ANALYSIS - ` in front of
+    the first paragraph. After every image slot inside the body add the
+    line "The text continues below the photo". The methodology note sits
+    straight after the first DFB runway paragraph, small and italic. After
+    the body: `Tags:` (comma list, always including "the data fashion
+    brief") and `Metadescription:` (one or two sentences, news-led). The
+    published cummerbund text is in the "Cummerbund" tab of Carmen's
+    articles doc ("Carmen MF - Scripts",
+    `1CgDEP7ZYGTWHjZTz30Pr5IJCONYpnPx5T5xc7NP4MrI`), where every
+    FashionUnited piece lives as its own tab; read the newest tab before
+    drafting the next piece.
+
+13. **Sources are written out, and kept short.** The editor asked for a
+    short list ("ideally we make this list as short as possible") with
+    each source written out rather than as a bare URL, under the heading
+    "Other references": title, outlet, by author, date, then the link.
+    Her example used a dash between title and outlet; write a comma
+    instead (CLAUDE.md's no-dash rule). Outlets can be named here even
+    though they can't be named in the body (rule 6).
+
+14. **Link FashionUnited's own articles in the body.** The editor wants
+    hyperlinks to FashionUnited's own coverage in the text ("good to have
+    the hyperlinks and our own content"), e.g. the barrel jean piece
+    linked where the relaxed-fit argument comes up. A DFB piece linked in
+    the body is then removed from the "Previously from The Data Fashion
+    Brief" promo list, the editor maintains that list herself.
+
+15. **No red carpet or celebrity images.** FashionUnited has no rights to
+    them. A celebrity or red carpet mention can stay in the text when it
+    is verified and a good cue (the editor kept Juliette Binoche and
+    Sarah Paulson in the cummerbund piece), but never as an image slot.
+
+16. **One currency, written out.** FashionUnited writes "dollars" or
+    "euros" in words, never symbols, and keeps one currency throughout a
+    piece, adding an approximate conversion in brackets where a source
+    reports in another.
+
+17. **The B2B close is the trade-down customer.** The cummerbund and
+    denim pieces both closed on why the item suits a shopper trading
+    down (Bain's luxury study, McKinsey's State of the Consumer, results
+    from Burberry, Coach and Tapestry). Reuse that frame when it fits the
+    item, with fresh, dated results, never the old figures recycled.
 
 ## How it differs from the DFB version
 
