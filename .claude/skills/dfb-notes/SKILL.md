@@ -36,6 +36,18 @@ What the data says (Grok's Notes history, Carmen's Notes since 1 Jun 2026):
 
 Always re-read her latest Notes (Grok's sheet) before writing a week, and match how she writes now.
 
+## Keep it current (Carmen, 2 Dec 2026)
+
+Growth Notes talk about **what's happening now**, not old decodes. Where the topics come from, in this order:
+1. This week's or last week's **5 shifts** (the latest Post pack in DFB > Ready to post).
+2. Her **recent Substack posts** and **recent Notes** (last two or three weeks).
+3. **What's trending in the press this week** (BoF, Vogue Business, WWD, Glossy, Grok's Scout doc): check the
+   original article for every number, and name the source in the source column.
+4. A runway decode only when it's in the news now (fashion week, a designer change, an award, a red carpet).
+
+No decode or post older than about a month as a growth Note, unless the news brings it back. Example of what
+not to do: the Fendi SS27 decode (September) queued for December.
+
 ## Templates
 
 **Decode (the Miu Miu Note).** Open with the season's standout number ("Fendi SS27 was 42% black, the highest
