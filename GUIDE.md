@@ -155,7 +155,7 @@ You don't need to name the skill. It loads when your message matches. Naming it 
 ### 2.8 `fashionunited-article` (trade article)
 
 - **Attach:** the finished DFB piece the data comes from, and any editor feedback.
-- **Research first (when the piece needs outside data):** in Grok's **DFB Article Scout** chat, send the per-article message from `prompts/grok-fashionunited-research.md` with the topic. It saves "Grok research, FashionUnited, <topic>, <date>" to DFB > Inbox. Add your Google Trends CSVs and Trendalytics exports to the same folder, then ask Claude to write from it.
+- **Research (automatic):** Claude writes a request doc for Grok's **DFB Article Scout** in DFB > Inbox, Grok's routine saves "Grok research, FashionUnited, <topic>, <date>", and Claude's scheduled check writes the draft from it. You just ask for the piece.
 - **Prompts:**
   - "Write the FashionUnited piece from Grok's research on the shoe after the ballet flat."
   - "FashionUnited version of the maximalism piece, about 600 words, four image slots."
@@ -279,16 +279,17 @@ You don't need to name the skill. It loads when your message matches. Naming it 
 
 ### DFB Article Scout: set-up checklist (2 Dec 2026)
 
-1. In Grok, create the assistant **DFB Article Scout**, paste in the "Standing instructions" from `prompts/grok-fashionunited-research.md`, connect it to the DFB Google account. No routine, it runs per article.
-2. Send it the "Per-article message" (the shoe piece is already filled in). Check the doc's "Trendalytics" and "Not found" sections.
-3. Fill the gaps: Google Trends CSVs and Trendalytics exports into DFB > Inbox.
-4. In a firstrepo chat: "Write the FashionUnited piece from Grok's research on <topic>."
+Claude talks to Grok through Drive: it writes "Request for Grok, FashionUnited, …" in DFB > Inbox, Grok's routine answers with "Grok research, FashionUnited, …", Claude's scheduled check picks it up and writes the draft. Carmen's part is only this one-off set-up:
+
+1. In Grok, create the assistant **DFB Article Scout**, paste in the "Standing instructions" from `prompts/grok-fashionunited-research.md`, connect it to the DFB Google account.
+2. Stay logged in to Trendalytics in the browser Grok uses.
+3. Add a routine: every 2 hours, 8am to 10pm Europe/London, message "Check DFB > Inbox for new requests."
 
 ### Grok Bot and Claude: who does what (set up 29 Nov 2026)
 
 - Google (Gmail, Drive, Calendar) is connected to the DFB account in both Claude and Grok. The personal account is no longer connected.
 - Grok gathers and posts, Claude writes. Grok's research is leads only: every number is checked against the original link before it goes in a piece.
-- One Grok assistant per job, one chat each: **DFB Scout** (research), **DFB Article Scout** (research for one FashionUnited piece at a time, on request, instructions in `prompts/grok-fashionunited-research.md`), **DFB Reels Scout** (other creators' best Reels, instructions in `prompts/grok-dfb-reels-scout.md`), **DFB Publisher** (all posting: a routine per recurring post, one-off posts asked in its chat). DFB Analyst (what works on Instagram and Substack, the weekly content mix) is next.
+- One Grok assistant per job, one chat each: **DFB Scout** (research), **DFB Article Scout** (research for FashionUnited pieces, picks up Claude's request docs in DFB > Inbox on a routine, instructions in `prompts/grok-fashionunited-research.md`), **DFB Reels Scout** (other creators' best Reels, instructions in `prompts/grok-dfb-reels-scout.md`), **DFB Publisher** (all posting: a routine per recurring post, one-off posts asked in its chat). DFB Analyst (what works on Instagram and Substack, the weekly content mix) is next.
 - Still to do: Publisher posting the carousel to Instagram after the Monday Substack publish (needs a posting plugin connected to Instagram), forwarding the newsletters from the personal inbox to the DFB one.
 
 ## 4. If a session can't find a skill

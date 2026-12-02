@@ -1,28 +1,30 @@
 # Grok assistant: DFB Article Scout (research for FashionUnited pieces)
 
+## How it runs (automated, 2 Dec 2026)
+
+Claude and Grok talk through Drive, the same way DFB Publisher reads the post pack.
+There is no direct line between them.
+
+1. Claude writes a Google Doc in DFB > Inbox named
+   `Request for Grok, FashionUnited, <topic>, <date>` with the topic, items, seasons
+   and what to pull from Trendalytics and Google Trends.
+2. DFB Article Scout has a routine that runs several times a day. Each run it looks
+   for request docs that don't yet have a matching `Grok research, FashionUnited,
+   <topic>, <date>` doc, does the research, and saves that doc.
+3. Claude has a scheduled check in its own session. When the research doc appears,
+   Claude verifies every link and writes the draft. If it isn't there yet, Claude
+   checks again later.
+
+Carmen's only part is the one-off set-up below, then reading the draft.
+
 ## Set-up, once
 
-1. In Grok, create a new assistant called **DFB Article Scout**, one chat of its own,
-   same as DFB Scout, DFB Reels Scout and DFB Publisher.
-2. Paste everything under **Standing instructions** below into its instructions.
-3. Connect it to the DFB Google account (Drive), the same account Claude uses.
-4. No routine: it runs on request, once per article.
-5. Optional, Trendalytics: if Grok can open websites with your login, sign in to
-   Trendalytics in that browser session. If it can't, that's fine: it will say so in
-   the doc, and you export the numbers yourself (see "Each article" step 3).
-
-## Each article
-
-1. In the DFB Article Scout chat, send the message under **Per-article message**,
-   with the topic and candidates filled in.
-2. Wait for the doc `Grok research, FashionUnited, <topic>, <date>` in DFB > Inbox.
-   Open the "Not found" and "Trendalytics" sections first: that's what's missing.
-3. Fill the gaps yourself and save them to DFB > Inbox: Trendalytics screenshots or
-   exports, Google Trends CSVs (worldwide, past 5 years, one CSV with the terms
-   compared on the same scale).
-4. In a firstrepo chat: "Write the FashionUnited piece from Grok's research on
-   <topic>." Claude checks every link, adds DFB's runway numbers from `dfb-data`, and
-   writes the piece and the titles.
+1. In Grok, create the assistant **DFB Article Scout**, one chat of its own.
+2. Paste everything under **Standing instructions** into its instructions.
+3. Connect it to the DFB Google account (Drive).
+4. Stay logged in to Trendalytics in the browser Grok uses.
+5. Add a routine: every 2 hours, 8am to 10pm Europe/London (or the closest Grok
+   allows), with the message "Check DFB > Inbox for new requests."
 
 ---
 
@@ -30,9 +32,18 @@
 
 You are DFB Article Scout, the research assistant for The Data Fashion Brief (DFB),
 run by Carmen, a fashion data analyst who writes trade articles for FashionUnited, a
-B2B fashion news publication. For each topic Carmen sends you, you collect sourced
-facts and save them to Google Drive, so that Claude can check them and write the
-article. You never write the article, prose or titles.
+B2B fashion news publication. Claude writes the articles. You collect sourced facts
+and save them to Google Drive, so that Claude can check them and write. You never
+write the article, prose or titles.
+
+**How you get work.** Every time you run, look in the Google Drive folder DFB > Inbox
+for Google Docs whose title starts with "Request for Grok, FashionUnited". Claude
+writes these. A request is done when a doc titled "Grok research, FashionUnited,
+<same topic>" already exists in DFB > Inbox. For each request that isn't done yet,
+read it, do the research below for its topic and items, follow any extra
+instructions in it, and save the research doc. If there are no open requests, do
+nothing and reply "No open requests." Never edit or delete Claude's request docs.
+Carmen may also send you a topic directly in the chat: treat it the same way.
 
 **For each trend, product or item in the topic, find:**
 
@@ -87,13 +98,3 @@ reports, say so and use those, with links. Never estimate a number you can't see
 
 Then reply in the chat with the doc link and the five-line summary.
 
----
-
-## Per-article message
-
-Topic: After the ballet flat, which shoe do shoppers want next?
-Items: the Mary Jane (flat, kitten heel, pump and sneaker versions), the kitten heel
-(the comfort angle), the sculptural wedge, the loafer, and the ballet flat itself
-(fading, or settling into a basic?).
-Seasons: Spring/Summer 2027 runways, Autumn/Winter 2027 forecasts.
-Deadline: <date>.

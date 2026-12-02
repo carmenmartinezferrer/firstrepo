@@ -314,6 +314,21 @@ CLAUDE.md.
 
 ## Working from Grok's research
 
+0. **Ask Grok, automatically.** Carmen doesn't relay messages to Grok.
+   Claude creates a Google Doc in DFB > Inbox
+   (`1yn5hJQy6o8zgYiRneoTp3OmvFiMHhNs0`) titled
+   `Request for Grok, FashionUnited, <short topic>, <D Month YYYY>`
+   with: topic, short topic for the file name, items, seasons, what to
+   record from Trendalytics (search volume, year-on-year change,
+   lifecycle label, date looked), the Google Trends comparison wanted
+   (terms on one chart, worldwide, past 5 years, January to November
+   averages), what DFB already covers, and the exact name to save as.
+   Grok's DFB Article Scout routine picks it up within a couple of
+   hours. Then schedule a check in this session (`send_later`, about
+   3 hours) that reads Drive for the research doc; if it isn't there,
+   schedule another check, and after 24 hours tell Carmen the routine
+   may not be running. First request: 2 Dec 2026, after the ballet
+   flat (`1dGDFP3Q91zLYNW3tfMuKh8VcNnz-cm4fyZpg9oooJhQ`).
 1. Find the doc: Drive search for titles containing
    `Grok research, FashionUnited` in DFB > Inbox, newest first, and
    confirm the topic matches. Also look in DFB > Inbox for Carmen's own
