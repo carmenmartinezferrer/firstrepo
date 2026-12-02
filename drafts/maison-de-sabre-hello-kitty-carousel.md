@@ -17,6 +17,17 @@ Note on "cutemaxxing": I could not find the term in any press coverage. The clos
 is "whimsy-maxxing" (PureWow). If you want "cutemaxxing", use it as your own coinage ("what I'm
 calling cutemaxxing") rather than as an established trend name.
 
+## Cute Studies framing (Zoë Nobileau, @zoenobileau)
+
+Zoë Nobileau writes *acute* on Substack ("where cuteness, pink and everything dismissed as girly
+gets taken seriously") and makes cute studies videos on Instagram. Her line that fits this carousel:
+"Cute is often taken seriously when it makes money and dismissed when it brings joy."
+VERIFY: I could only read this line in a search excerpt, the page itself was blocked from here, so
+check the exact wording on her post before quoting her, and tag her if you use it.
+
+Proposed use: open slide 2 with her line as a pull quote, then the numbers, so the carousel argues
+that the money side and the joy side are both real, and the money side is what makes brands listen.
+
 ## Slides
 
 **Slide 1, cover**
@@ -25,6 +36,8 @@ Why Grown Women Are Buying Hello Kitty Again
 Image: the Apple Charm close-up from the press assets.
 
 **Slide 2, cute is an adult spending category now**
+Pull quote: "Cute is often taken seriously when it makes money and dismissed when it brings joy."
+Zoë Nobileau, @zoenobileau
 Adults now buy 30% of all toys sold in the US, spending up 12% in a year, and Pop Mart's revenue
 grew 185% in 2025 on the back of Labubu, while Sanrio just posted record sales, up 34%. Nostalgia
 stopped being a kids' aisle a while ago, it's a line in our budgets now (mine included).
@@ -101,4 +114,8 @@ the CSV and I'll plot it (pink Hello Kitty, black Labubu).
 - Spielwarenmesse Kidults report (Circana data): https://www.spielwarenmesse.de/fileadmin/SWM_Dateien/Bilder/Seitenillustrationen/Kidults/PDF_Kidults.pdf
 - JOOR, bag charm trend: https://www.joor.com/insights/how-to-capitalize-on-fashions-bag-charm-trend
 - Who What Wear, bag charm trends 2026: https://www.whowhatwear.com/fashion/best-bag-charm-trends
+- Zoë Nobileau, why I'm taking cuteness seriously (acute): https://zoenobileau.substack.com/p/why-im-taking-cuteness-seriously
+- Zoë Nobileau, Cute Studies reading list: https://cute-studies-reading-list.replit.app/
+- Christine R. Yano, Pink Globalization: Hello Kitty's Trek Across the Pacific (Duke University Press): https://www.dukeupress.edu/pink-globalization
+- Joshua Paul Dale, Irresistible (Profile Books): https://profilebooks.com/contributor/joshua-paul-dale
 - PureWow, whimsy-maxxing: https://www.purewow.com/fashion/whimsy-maxxing-trend
