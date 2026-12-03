@@ -1,66 +1,84 @@
-# MAISON de SABRÉ x Hello Kitty, sponsored carousel (TEXT DRAFT v2, structure for Carmen's OK)
+# MAISON de SABRÉ x Hello Kitty, sponsored carousel (TEXT DRAFT v4, full copy for Carmen's OK)
 
-Status: title and structure only, full slide copy after Carmen approves. No Canva build yet.
+Status: full slide copy, no Canva build until Carmen approves.
 Partnership: gifted (Hannah, HHPR). Launch: 3 December 2026, maisondesabre.com.
 Disclosure: paid partnership / gifted label on Instagram, plus "#gifted" in the caption.
 
-## Title
+## Slide 1, cover
 
-Grown-Ups Are Buying Toys Again
-(And Luxury Brands Are Cashing In)
+**Grown-Ups Are Buying Toys Again**
+**(And Luxury Brands Are Cashing In)**
 
-## Structure, 6 slides
+Image: the Apple Charm photo.
 
-1. **Cover.** Title over the Apple Charm photo.
+## Slide 2, the trend
 
-2. **The kidult trend.** What it is: adults buying toys and comfort objects for themselves and
-   making room for play. One Circana number on adults' share of toy sales (wording to be checked
-   against the original source before posting).
+**Kidulting Is Officially a Thing**
 
-3. **Brands are catching on, here's the proof.** MAISON de SABRÉ's first Hello Kitty collab in 2024
-   made more than $1 million in its first 24 hours and sold out globally in under three days
-   (the brand's figures).
+Kidults are adults buying toys and comfort objects for themselves and making room for play again,
+and it's not niche anymore, because shoppers aged 16 and over buying for teens and adults now make
+up 30% of US toy sales, with their spending up 12% in a year (Circana). Plushies on the desk, charms
+on the bag, and honestly, I'm not judging anyone.
 
-4. **And now the second one, in three colours.** Hello Kitty Loves Apples, out today: the Apple
-   Charm ($89), Hello Kitty peeking out of a padded leather apple, and the Sunglasses Sling Case
-   ($158), in Poppy Red, Daisy Yellow and Grasshopper Green.
-   Colour point, from DFB's own data: green was the biggest real colour in Paris SS27 (8% of the
-   season's colour, at 15 of the 16 houses), and for next autumn marigold is the second most
-   searched of the twelve forecast colours with searches up 30%, while WGSN and Coloro picked
-   Maize and Deep Green as key colours. So the yellow and the green have data behind them. Red is
-   the outlier, 2% of Paris, keep it as the fun one rather than claim it's trending.
-   Honesty line: colour is growing rather than taking over, 56% of Paris was still neutral.
+## Slide 3, the news
 
-5. **Why it works: crafted and childlike is the opposite of optimised.** Carmen's own point, in her
-   own words: things made for kids aren't optimised for anything, they're just meant to be fun, and
-   now that so much of what we see is generated and automated, that unoptimised, made-by-hand
-   feeling is what looks valuable. Backed by DFB's own work: the FW27 forecast reads shoppers
-   tired of generic AI imagery turning to tactile, clashing, effortful clothes a machine can't
-   replicate, and 31% of the Paris SS27 looks Carmen tagged carried embellishment, at all 16
-   houses. Craft details from the press release: padded bombé faces, inlaid leather (marquetry),
-   a hand-knotted strap, charms made from leather offcuts. Say "crafted", not "handmade" (the press
-   release doesn't say fully handmade).
+**And Now Luxury Wants In**
 
-6. **Verdict.** The collabs that will win from now on are the playful, crafted ones, plus Carmen's
-   "I swore I was done with charms" line and "Which colour are you taking, red, yellow or green?"
+We're seeing it in luxury too, with brands like MAISON de SABRÉ launching their second Hello Kitty
+collaboration today, which tells you cute isn't a one-off novelty for them anymore, it's something
+they keep coming back to.
 
-## Background reference only, NOT mentioned in the carousel
+## Slide 4, the campaign
 
-Zoë Nobileau (@zoenobileau) and another creator's reel on childlike aesthetics vs AI are background
-for Claude only. None of their examples (Jolene's logo, Chanel's 2015 Mother's Day campaign,
-Pierre-Emmanuel Tissard's "Draw Me a Face"), their quotes, or Zoë's neurodivergent angle and the
-Rose and Lupton report go in the carousel. "Spending more than double since 2020" has no source
-found and stays out.
+**Meet Hello Kitty Loves Apples**
+
+The collection is built around Hello Kitty's love of apples, with six limited-edition pieces across
+two designs, each in Poppy Red, Daisy Yellow and Grasshopper Green. The Apple Charm ($89) has her
+peeking out of a padded leather apple like she's wearing a costume, with a different face in each
+colour, and the Sunglasses Sling Case ($158) recreates her face in inlaid leather, with a bow and a
+hand-knotted strap you can wear around your neck or clip onto your bag.
+
+## Slide 5, why it works
+
+**Why Cute and Crafted Works Right Now**
+
+Things made for kids aren't optimised for anything, they're just meant to make you happy, and now
+that so much of what we scroll is generated and automated, the things that clearly took human hands
+and time are what feel valuable. And it sells, because the brand says its first Hello Kitty collab
+in 2024 made more than $1 million in its first 24 hours and sold out globally in under three days,
+while its Pokémon drop also made more than $1 million in a day after a waitlist of more than 20,000
+people.
+
+## Slide 6, verdict
+
+**My Verdict**
+
+I swore I was done with bag charms, and then they put Hello Kitty inside a leather apple, so here we
+are! I think the collabs that win from now on are the playful ones that are actually crafted, rather
+than a character printed on a bag, and this one gets that. Now tell me, red, yellow or green?
+
+## Caption
+
+Kidulting has gone luxury, and I'm not even mad about it. MAISON de SABRÉ's second Hello Kitty
+collab, Hello Kitty Loves Apples, is out today on maisondesabre.com, and the playful, crafted side
+of fashion is exactly where I think things are heading. Which colour would you pick?
+#gifted #MAISONdeSABRE #HelloKitty #kidult
 
 ## Things to check before posting
 
-- The $1M in 24 hours and "sold out in under three days" are MAISON de SABRÉ's own figures; the
-  only independent coverage (Inside Retail) repeats the $1M from the CEO. Label as the brand's.
-- Circana's "kidult" share: the 30% US figure counts buyers 16+ buying for anyone 12+, so it can't
-  be worded as adults buying for themselves. Original PDF still to be opened (blocked from here).
-- Colour figures are family matches (marigold and maize as the yellow family, Paris green as a
-  family), not the exact Daisy Yellow or Grasshopper Green shades, and Paris SS27 is spring while
-  the forecast is autumn 2027.
+- Slide 5 figures ($1M in 24 hours, sold out in under three days, Pokémon $1M and 20,000 waitlist)
+  are MAISON de SABRÉ's own; the only independent coverage (Inside Retail) repeats the $1M from the
+  CEO. The copy says "the brand says".
+- Slide 2: the 30% and 12% are Circana US data (buyers 16+ buying for anyone 12+, October 2024 to
+  September 2025), read via the Spielwarenmesse report; the original PDF is blocked from here, so
+  check it once before posting. Safer fallback: "people aged 15 and over now buy nearly 1 in 5 toys
+  sold worldwide" (Circana via eMarketer).
+- "Crafted", not "handmade": the press release doesn't say fully handmade.
+
+## Background reference only, NOT mentioned in the carousel
+
+Zoë Nobileau and another creator's reel on childlike aesthetics vs AI are background for Claude
+only, none of their examples, quotes or angles are used.
 
 ## Sources
 
@@ -70,6 +88,3 @@ found and stays out.
 - Inside Retail, interview with Omar Sabré: https://insideretail.com.au/ir-pro/ceo-omar-sabre-disrupting-the-affordable-luxury-market-with-pop-ups-and-ip-202502
 - Spielwarenmesse Kidults report (Circana data): https://www.spielwarenmesse.de/fileadmin/SWM_Dateien/Bilder/Seitenillustrationen/Kidults/PDF_Kidults.pdf
 - eMarketer, Kidults push the global toy market to $123 billion (Circana data): https://www.emarketer.com/content/toy-industry-growth-kidults-collectibles-licensing
-- DFB, Paris SS27 Colour Index (Carmen's own tagging, 16 houses, 997 looks), draft in this repo, no public link
-- DFB, Stop Calling Everything a Trend, Forecast Edition FW27 colour piece (Trendalytics Womenswear Forecast FW27 and Carmen's own search pulls), draft in this repo, no public link
-- FashionUnited, WGSN and Coloro key colours for Autumn/Winter 2027/28: https://fashionunited.uk/news/fashion/wgsn-and-coloro-key-colours-for-autumn-winter-2027-28/2025091783967
