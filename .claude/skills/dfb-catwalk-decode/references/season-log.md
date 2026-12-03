@@ -135,7 +135,7 @@ Update this file after every decode: brand line, trackers, pending list.
 - **The codes are:** tweed as the base, the tie as the uniform, fur, feathers and petals as the craft.
 - Tweed is 27% of the fabric here, against 47% at Chanel SS27 and 21% at Resort 2027 (same method, three collections).
 - Runway order reconstructed from partial rows in four blocks split by ad banners plus the 3-look finale; block order and rows hidden by ads can't be checked. "Tweed skirt suit" and "Non-tweed jacket + skirt set" carry `keep: true` so Canva shows the formula next to the fabric.
-- Decode in `examples/chanel-mda-2027.json`, look log in `exports/mda27/chanel-mda-2027-decode.md`.
+- Decode in `examples/chanel-mda-2027.json`, look log in `exports/mda27/chanel-mda-2027-decode.md`. Canva `DAHcqj-u8_E` (edits staged, not yet committed).
 
 #### ⚠️ Dior SS27: two versions exist. Reconcile before posting.
 - **Set A** (the charts were built on this):
