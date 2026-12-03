@@ -105,6 +105,30 @@ signed in to the DFB Gmail.
 - **Every post named in the report carries its Instagram or Substack link**, so Carmen can open it.
 - Every number traces to the API pull or Grok's sheet. End the report with the sources list (CLAUDE.md rule 6).
 
+## Niche benchmark (what the commentators DFB studies do, against DFB's own results)
+
+Carmen's ask (Dec 2026): a strategist view of the 10 fashion commentators the Grok **DFB Reels Scout** watches
+(prompt: `prompts/grok-dfb-reels-scout.md`), giving the top topics, the hook structures that work best and the
+content gaps DFB could fill. Run it when she asks ("niche benchmark", "what are the others doing", "content gaps")
+and as section 7b of the monthly report.
+
+1. **Read** Grok's `Reel swipe file` sheet and the latest `Reels research, week of …` docs in DFB > Inbox (read
+   only; files Grok made can't be edited by Claude). Use the `Niche accounts` sheet for the watchlist.
+2. **Top topics**: group the logged Reels and carousels by topic, count how many cleared 2x their creator's median,
+   and list the topics that over-perform for more than one creator.
+3. **Hook structures**: count hook types and structures among the over-performers. A structure needs two or more
+   posts from different creators to count as a pattern (same rule as the Reel Brain playbook).
+4. **Check against DFB**: for every topic and hook type, look up DFB's own result in this skill's tables (follows
+   per 1,000 reached by content type, the Reel ledger in `dfb-reels/references/reel-brain.md`). Say plainly
+   when something works for them and not for DFB, or the reverse. DFB's own follows decide, not their views.
+5. **Content gaps**: topics the commentators cover well that DFB hasn't posted, and topics DFB has the data for
+   (runway dataset, Google Trends, results) that none of them cover. The second kind is the stronger gap.
+6. **Honesty**: say how many posts the benchmark rests on and how many Grok actually watched with sound
+   (Evidence quality column). Grok's "why it worked" is a hypothesis, keep it labelled as one. Never copy a
+   creator's wording into a DFB idea, borrow structure only (Reel Brain originality rules).
+7. New patterns that pass step 3 also go into the Reel Brain playbook (section 2b and the hook bank), so
+   `dfb-reels` uses them.
+
 ## Report structure
 
 1. **Headline**: in two or three sentences, what grew the account in this period and what didn't.
@@ -118,6 +142,8 @@ signed in to the DFB Gmail.
 7. **Strategy**: the weekly mix (slot, format, why) built from the findings, mapped to Carmen's slots: new
    followers, recurring followers, brand strategy, history, trend of the week, personal life as a fashion data
    analyst, and fashion calendar posts. Mark what's data-backed versus Claude's suggestion.
+7b. **Niche benchmark**: top topics, hook structures and content gaps from the section above, when the
+   Scout's sheet has data.
 8. **Next tests**: two or three things to try next month and the number that will say whether they worked.
 9. **Sources**.
 
