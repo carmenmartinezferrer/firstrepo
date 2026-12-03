@@ -11,10 +11,10 @@ key number or phrase in DFB pink (#D6447A), "THE DATA FASHION BRIEF" small at th
 |---|---|---|
 | 1 | **Why grown women started buying Hello Kitty again** | Apple Charm close-up from the press assets. |
 | 2 | **Kidulting is officially a thing.** Adults are buying toys for themselves again, and households without kids bought **55% of all US toys** in the first half of 2026 (Circana). | Simple bar, 55% adults-only households vs 45% households with kids, "55%" in pink. |
-| 3 | **And luxury noticed.** In 2024 MAISON de SABRÉ turned Hello Kitty into leather bag charms, and the brand says they made **$1 million in 24 hours** and sold out in under three days. | Press image of the charms. "$1 million in 24 hours" in pink. |
-| 4 | **So they did it again.** Hello Kitty Loves Apples is out today, with Hello Kitty peeking out of a leather apple (**$89**) and a matching sunglasses case ($158), in red, yellow and green. | The three apple charms side by side. |
-| 5 | **Why it works.** Hello Kitty is pure nostalgia and comfort, and in a feed full of AI, something playful that clearly took real craft is the thing you **actually want to hold**. | Close-up of the bombé face or the sling case on a bag. |
-| 6 | **So yes, I caved.** I swore I was done with bag charms, and then they put Hello Kitty inside an apple! Red, yellow or green? | Carmen's own photo with the charm on her bag. |
+| 3 | **And now luxury brands are joining in.** MAISON de SABRÉ just launched its **second Hello Kitty collaboration**, and this time she comes as a leather bag charm. | Press image of the charms. |
+| 4 | **Meet Hello Kitty Loves Apples.** Hello Kitty peeks out of a padded leather apple (**$89**), and there's a matching sunglasses case ($158), both in red, yellow and green. | The three apple charms side by side. |
+| 5 | **Why it works.** Cute things aren't trying to be optimised, they're just meant to make you happy, and when so much of your feed looks AI-made, that feels special. The brand says its first Hello Kitty collab made **$1 million in 24 hours**. | Close-up of the padded face or the sling case on a bag. |
+| 6 | **My verdict.** I swore I was done with bag charms, and then they put Hello Kitty inside an apple, so here we are! Red, yellow or green? | Carmen's own photo with the charm on her bag. |
 
 ## Caption
 
