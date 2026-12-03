@@ -1,4 +1,4 @@
-# MAISON de SABRÉ x Hello Kitty, sponsored carousel (TEXT DRAFT v4, full copy for Carmen's OK)
+# MAISON de SABRÉ x Hello Kitty, sponsored carousel (TEXT DRAFT v5, short copy for Carmen's OK)
 
 Status: full slide copy, no Canva build until Carmen approves.
 Partnership: gifted (Hannah, HHPR). Launch: 3 December 2026, maisondesabre.com.
@@ -15,53 +15,41 @@ Image: the Apple Charm photo.
 
 **Kidulting Is Officially a Thing**
 
-Kidults are adults buying toys and comfort objects for themselves and making room for play again,
-and it's not niche anymore, because shoppers aged 16 and over buying for teens and adults now make
-up 30% of US toy sales, with their spending up 12% in a year (Circana). Plushies on the desk, charms
-on the bag, and honestly, I'm not judging anyone.
+Adults are buying toys for themselves again, and shoppers aged 16 and over now make up 30% of US
+toy sales (Circana).
 
 ## Slide 3, the news
 
 **And Now Luxury Wants In**
 
-We're seeing it in luxury too, with brands like MAISON de SABRÉ launching their second Hello Kitty
-collaboration today, which tells you cute isn't a one-off novelty for them anymore, it's something
-they keep coming back to.
+MAISON de SABRÉ just launched its second Hello Kitty collab, which tells you cute isn't a one-off
+for them anymore.
 
 ## Slide 4, the campaign
 
 **Meet Hello Kitty Loves Apples**
 
-The collection is built around Hello Kitty's love of apples, with six limited-edition pieces across
-two designs, each in Poppy Red, Daisy Yellow and Grasshopper Green. The Apple Charm ($89) has her
-peeking out of a padded leather apple like she's wearing a costume, with a different face in each
-colour, and the Sunglasses Sling Case ($158) recreates her face in inlaid leather, with a bow and a
-hand-knotted strap you can wear around your neck or clip onto your bag.
+Hello Kitty peeking out of a leather apple charm ($89) and a matching sunglasses case ($158), in
+red, yellow and green.
 
 ## Slide 5, why it works
 
-**Why Cute and Crafted Works Right Now**
+**Why Cute and Crafted Works**
 
-Things made for kids aren't optimised for anything, they're just meant to make you happy, and now
-that so much of what we scroll is generated and automated, the things that clearly took human hands
-and time are what feel valuable. And it sells, because the brand says its first Hello Kitty collab
-in 2024 made more than $1 million in its first 24 hours and sold out globally in under three days,
-while its Pokémon drop also made more than $1 million in a day after a waitlist of more than 20,000
-people.
+In a feed full of AI, things that feel playful and made with care stand out, and the brand says its
+first Hello Kitty drop made $1 million in 24 hours.
 
 ## Slide 6, verdict
 
 **My Verdict**
 
-I swore I was done with bag charms, and then they put Hello Kitty inside a leather apple, so here we
-are! I think the collabs that win from now on are the playful ones that are actually crafted, rather
-than a character printed on a bag, and this one gets that. Now tell me, red, yellow or green?
+I swore I was done with bag charms, and then they put Hello Kitty in an apple, so here we are! Red,
+yellow or green?
 
 ## Caption
 
-Kidulting has gone luxury, and I'm not even mad about it. MAISON de SABRÉ's second Hello Kitty
-collab, Hello Kitty Loves Apples, is out today on maisondesabre.com, and the playful, crafted side
-of fashion is exactly where I think things are heading. Which colour would you pick?
+Kidulting has gone luxury, and I'm not even mad about it. MAISON de SABRÉ x Hello Kitty Loves
+Apples is out now, which colour would you pick?
 #gifted #MAISONdeSABRE #HelloKitty #kidult
 
 ## Things to check before posting
