@@ -10,11 +10,12 @@ key number or phrase in DFB pink (#D6447A), "THE DATA FASHION BRIEF" small at th
 | # | On-slide text | Visual |
 |---|---|---|
 | 1 | **Why grown women started buying Hello Kitty again** | Apple Charm close-up from the press assets. |
-| 2 | **Kidulting is officially a thing.** Adults are buying toys for themselves again, and households without kids bought **55% of all US toys** in the first half of 2026 (Circana). | Simple bar, 55% adults-only households vs 45% households with kids, "55%" in pink. |
-| 3 | **And now luxury brands are joining in.** MAISON de SABRÉ just launched its **second Hello Kitty collaboration**, and this time she comes as a leather bag charm. | Press image of the charms. |
-| 4 | **Meet Hello Kitty Loves Apples.** Hello Kitty peeks out of a padded leather apple (**$89**), and there's a matching sunglasses case ($158), both in red, yellow and green. | The three apple charms side by side. |
-| 5 | **Why it works.** Cute things aren't trying to be optimised, they're just meant to make you happy, and when so much of your feed looks AI-made, that feels special. The brand says its first Hello Kitty collab made **$1 million in 24 hours**. | Close-up of the padded face or the sling case on a bag. |
-| 6 | **My verdict.** I swore I was done with bag charms, and then they put Hello Kitty inside an apple, so here we are! Red, yellow or green? | Carmen's own photo with the charm on her bag. |
+| 2 | **Adults are buying toys for themselves again, and it even has a name: kidulting.** Households without kids bought **55% of all US toys** in the first half of 2026, which is more than families with children. | Simple bar, 55% households without kids vs 45% with kids, "55%" in pink. |
+| 3 | **And it's mostly us.** Women drove **more than half** of the growth in US toy sales at the start of this year, so the plushie on your desk and the charm on your bag are very much part of the data. | Photo of charms on a bag. "more than half" in pink. |
+| 4 | **Luxury brands got the memo.** MAISON de SABRÉ just launched its **second Hello Kitty collaboration**, and this time she comes as a leather bag charm. | Press image of the charms. |
+| 5 | **Meet Hello Kitty Loves Apples.** Hello Kitty peeks out of a padded leather apple (**$89**), and there's a matching sunglasses case ($158), both in red, yellow and green. | The three apple charms side by side. |
+| 6 | **Why it works.** Cute things aren't trying to be optimised, they're just meant to make you happy, and when so much of your feed looks AI-made, that feels special. The brand says its first Hello Kitty collab made **$1 million in 24 hours**. | Close-up of the padded face or the sling case on a bag. |
+| 7 | **So no, you're not too old for Hello Kitty.** I swore I was done with bag charms, and then they put her inside an apple, so here we are! Which one are you taking, red, yellow or green? | Carmen's own photo with the charm on her bag. |
 
 ## Caption
 
@@ -27,6 +28,8 @@ out today on maisondesabre.com. Which one are you taking, red, yellow or green?
 
 ## Things to check before posting
 
+- Slide 3: "women drove more than half of the growth" covers January to April 2026 only, and was
+  read in Retail Dive's coverage of Circana, not in Circana's own report.
 - Slide 2: 55% (adult-only households, US, January to June 2026) and "women drove more than half of
   the growth" (January to April 2026) are Circana figures read via eMarketer and Retail Dive; the
   Circana release pages are blocked from here, check them once before posting.
