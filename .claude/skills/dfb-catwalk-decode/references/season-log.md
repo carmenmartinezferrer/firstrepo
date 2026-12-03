@@ -126,6 +126,17 @@ Update this file after every decode: brand line, trackers, pending list.
 - Looks 10 to 12 were only visible head to thigh in the first screenshot (grid scrolled exactly one screen). Fabric and silhouette read from thumbnails.
 - Decode in `examples/chanel-resort-2027.json`, look log in `exports/resort27/chanel-resort-2027-decode.md`. Canva `DAHaCD5xFbE` (edits staged, not yet committed).
 
+#### Chanel Métiers d'Art 2027 (Matthieu Blazy, Rome): house-formula lock, Métiers d'Art craft show, 75 looks
+- Vogue Runway app labels it Pre-Fall 2027. City from the look 56 sweater (CHANEL MDA ROMA). Separate collection from Chanel SS27 (83 looks) and Resort 2027 (73 looks). Don't merge.
+- **Palette:** black 28, white/cream 12, brown/camel/beige 12, print & graphic 9, grey/silver 9, red/burgundy 9, gold 7, pink/lilac 5, yellow 4, green/mint 3, purple 2 (counts 21, 9, 9, 7, 7, 7, 5, 4, 3, 2, 1). Neutrals 61% (46/75).
+- **Silhouette:** tweed skirt suit 16, non-tweed jacket + skirt set 12, evening gown or petal cape 11, sheath or shift dress 11, jacket + contrast skirt 9, shirt + tie with trouser or skirt 9, slip or lace dress layered 8, coat as the whole look 7, jacket + flounce skirt 7, knit or cami + pencil skirt 5, shorts 5.
+- **Material:** tweed & bouclé 27, wool & crepe tailoring 21, silk/satin/chiffon 12, brocade & jacquard 10, knit & jersey 8, lace/crochet/guipure 7, sequins/beads/lamé 5, leather & skins 5, petals/fringe/feathers 5.
+- **Other:** hat, hood or petal headpiece 19% (14), fur or feathers 16% (12), shirt + tie 16% (12), flounce hem 9% (7), metallic tweed/lamé/sequins 9% (7), trousers 8% (6), football knits 3% (2).
+- **The codes are:** tweed as the base, the tie as the uniform, fur, feathers and petals as the craft.
+- Tweed is 27% of the fabric here, against 47% at Chanel SS27 and 21% at Resort 2027 (same method, three collections).
+- Runway order reconstructed from partial rows in four blocks split by ad banners plus the 3-look finale; block order and rows hidden by ads can't be checked. "Tweed skirt suit" and "Non-tweed jacket + skirt set" carry `keep: true` so Canva shows the formula next to the fabric.
+- Decode in `examples/chanel-mda-2027.json`, look log in `exports/mda27/chanel-mda-2027-decode.md`.
+
 #### ⚠️ Dior SS27: two versions exist. Reconcile before posting.
 - **Set A** (the charts were built on this):
   - Silhouette: jacket + mini 25, dress 24, jacket + trouser 16, blouse + full skirt 13, long coat 11, jacket + long skirt 6, blouse + trouser 5.
@@ -164,7 +175,7 @@ Prada 82 · Gucci 28 · Valentino 25 · Jil Sander 18 · Fendi 16 · Moschino 15
 - Open question: Saint Laurent (~60%) and Chanel (52%) are knee-to-midi pencil skirts, not true midis. Carmen decides whether it counts. Until she does, chart it separately or footnote it.
 
 ### Single tonal family (% of looks in one colour family)
-Saint Laurent 79 (metallic: gold + bronze) · Ferragamo 50 (brown) · Fendi 42 (black) · Balenciaga 37 (black) · Chloé 37 (white) · Isabel Marant 34 (white) · Celine 38 (black) · Mugler 39 (black) · Chanel Resort 2027 29 (black)
+Saint Laurent 79 (metallic: gold + bronze) · Ferragamo 50 (brown) · Fendi 42 (black) · Balenciaga 37 (black) · Chloé 37 (white) · Isabel Marant 34 (white) · Celine 38 (black) · Mugler 39 (black) · Chanel Resort 2027 29 (black) · Chanel Métiers d'Art 2027 28 (black)
 
 ## Pending
 - **Balmain:** needs screenshots. The Canva template shows Balmain numbers, but the handover lists Balmain as pending. Ask Carmen whether those numbers are real before using them anywhere.

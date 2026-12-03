@@ -1,0 +1,274 @@
+{
+  "brand": "Chanel",
+  "season": "Métiers d'Art 2027",
+  "season_app_label": "Pre-Fall 2027",
+  "fashion_week": "Rome Métiers d'Art 2027",
+  "fashion_week_short": "Rome",
+  "show_type": "house-formula lock (Métiers d'Art craft show)",
+  "looks": 75,
+  "palette": [
+    {
+      "label": "Black",
+      "pct": 28,
+      "count": 21,
+      "hex": "#111111"
+    },
+    {
+      "label": "White/cream",
+      "pct": 12,
+      "count": 9,
+      "hex": "#F4F1EA"
+    },
+    {
+      "label": "Brown/camel/beige",
+      "pct": 12,
+      "count": 9,
+      "hex": "#9A6B45"
+    },
+    {
+      "label": "Print & graphic",
+      "pct": 9,
+      "count": 7,
+      "hex": "#6E4A5A"
+    },
+    {
+      "label": "Grey/silver",
+      "pct": 9,
+      "count": 7,
+      "hex": "#8E9096"
+    },
+    {
+      "label": "Red/burgundy",
+      "pct": 9,
+      "count": 7,
+      "hex": "#B3202A"
+    },
+    {
+      "label": "Gold",
+      "pct": 7,
+      "count": 5,
+      "hex": "#C9A24A"
+    },
+    {
+      "label": "Pink/lilac",
+      "pct": 5,
+      "count": 4,
+      "hex": "#E3A9BF"
+    },
+    {
+      "label": "Yellow",
+      "pct": 4,
+      "count": 3,
+      "hex": "#EED66A"
+    },
+    {
+      "label": "Green/mint",
+      "pct": 3,
+      "count": 2,
+      "hex": "#8FCBB0"
+    },
+    {
+      "label": "Purple",
+      "pct": 2,
+      "count": 1,
+      "hex": "#7B1F6A"
+    }
+  ],
+  "silhouette": [
+    {
+      "label": "Tweed skirt suit",
+      "pct": 16,
+      "count": 12,
+      "keep": true
+    },
+    {
+      "label": "Non-tweed jacket + skirt set",
+      "pct": 12,
+      "count": 9,
+      "keep": true
+    },
+    {
+      "label": "Evening gown or petal cape",
+      "pct": 11,
+      "count": 8
+    },
+    {
+      "label": "Sheath or shift dress",
+      "pct": 11,
+      "count": 8
+    },
+    {
+      "label": "Jacket + contrast skirt",
+      "pct": 9,
+      "count": 7
+    },
+    {
+      "label": "Shirt + tie, trouser or skirt",
+      "pct": 9,
+      "count": 7
+    },
+    {
+      "label": "Slip or lace dress, layered",
+      "pct": 8,
+      "count": 6
+    },
+    {
+      "label": "Coat as the whole look",
+      "pct": 7,
+      "count": 5
+    },
+    {
+      "label": "Jacket + flounce skirt",
+      "pct": 7,
+      "count": 5
+    },
+    {
+      "label": "Knit or cami + pencil skirt",
+      "pct": 5,
+      "count": 4
+    },
+    {
+      "label": "Shorts, football or tailored",
+      "pct": 5,
+      "count": 4
+    }
+  ],
+  "material": [
+    {
+      "label": "Tweed & bouclé",
+      "pct": 27,
+      "count": 20
+    },
+    {
+      "label": "Wool & crepe tailoring",
+      "pct": 21,
+      "count": 16
+    },
+    {
+      "label": "Silk, satin & chiffon",
+      "pct": 12,
+      "count": 9
+    },
+    {
+      "label": "Brocade & jacquard",
+      "pct": 10,
+      "count": 7
+    },
+    {
+      "label": "Knit & jersey",
+      "pct": 8,
+      "count": 6
+    },
+    {
+      "label": "Lace, crochet & guipure",
+      "pct": 7,
+      "count": 5
+    },
+    {
+      "label": "Sequins, beads & lamé",
+      "pct": 5,
+      "count": 4
+    },
+    {
+      "label": "Leather & skins",
+      "pct": 5,
+      "count": 4
+    },
+    {
+      "label": "Petals, fringe & feathers",
+      "pct": 5,
+      "count": 4
+    }
+  ],
+  "other": [
+    {
+      "label": "Hat, hood or petal headpiece",
+      "pct": 19,
+      "count": 14
+    },
+    {
+      "label": "Fur or feathers (trim, stole or hat)",
+      "pct": 16,
+      "count": 12
+    },
+    {
+      "label": "Shirt + tie",
+      "pct": 16,
+      "count": 12
+    },
+    {
+      "label": "Flounce or ruffle hem",
+      "pct": 9,
+      "count": 7
+    },
+    {
+      "label": "Metallic tweed, lamé or sequins",
+      "pct": 9,
+      "count": 7
+    },
+    {
+      "label": "Trousers",
+      "pct": 8,
+      "count": 6
+    },
+    {
+      "label": "Bare midriff under a jacket",
+      "pct": 4,
+      "count": 3
+    },
+    {
+      "label": "Football knits (CHANEL ROMA)",
+      "pct": 3,
+      "count": 2
+    },
+    {
+      "label": "Neutrals (black, white, brown, grey)",
+      "pct": 61,
+      "count": 46
+    }
+  ],
+  "trends": [
+    {
+      "label": "Tweed as the main fabric",
+      "pct": 27,
+      "count": 20,
+      "reading": "the house fabric, in a third of the looks"
+    },
+    {
+      "label": "Hats, hoods and headpieces",
+      "pct": 19,
+      "count": 14,
+      "reading": "almost one look in five is topped off"
+    },
+    {
+      "label": "Fur or feathers",
+      "pct": 16,
+      "count": 12,
+      "reading": "the trims carry the craft"
+    },
+    {
+      "label": "Shirt + tie",
+      "pct": 16,
+      "count": 12,
+      "reading": "the schoolboy uniform, Roman edition"
+    },
+    {
+      "label": "Flounce hems",
+      "pct": 9,
+      "count": 7,
+      "reading": "the skirt kicks out below the knee"
+    },
+    {
+      "label": "Metallic tweed and lamé",
+      "pct": 9,
+      "count": 7,
+      "reading": "gold and silver, worked into the tweed"
+    }
+  ],
+  "codes": [
+    "tweed as the base",
+    "the tie as the uniform",
+    "fur, feathers and petals as the craft"
+  ],
+  "notes": "75 looks from 9 unique Vogue Runway app screenshots (IMG_0453 and IMG_0454 are the same rows). City from the look 56 sweater (CHANEL MDA ROMA); the app labels the show Pre-Fall 2027. Runway order is reconstructed from overlapping partial rows in four blocks split by ad banners plus the finale; the order of the blocks and whether an ad banner hid a row can't be checked. Colour, formula and fabric are one dominant read per look from thumbnails."
+}
