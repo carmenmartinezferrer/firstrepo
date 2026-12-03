@@ -19,5 +19,5 @@ Rebuild: `python3 build.py && node ../creative-director-exits/render.js src .`
 - The "© 2026 SANRIO CO., LTD." line on the press images is cropped out on slides 3 to 5 and dimmed on
   the cover, so put the credit in the caption and ask Hannah if it has to stay on the image.
 - 55% and "women drove more than half of the growth" were read in press coverage of Circana, confirm
-  in Circana's release; the 45% is 100 minus 55.
+  in Circana's release. The second bar carries no number, Circana publishes none.
 - The $1 million is the brand's own figure.

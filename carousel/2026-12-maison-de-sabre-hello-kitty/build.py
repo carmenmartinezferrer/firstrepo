@@ -32,10 +32,10 @@ slides[2]=f'''<div class="txt" style="top:120px;bottom:auto"><div style="width:1
 <div style="font-size:26px;margin-bottom:18px;color:#222">% of US toy sales, January to June 2026 (Circana)</div>
 <div style="display:flex;height:150px;font-family:Serif;font-size:68px">
 <div style="width:55%;background:{PINK};color:#fff;display:flex;align-items:center;padding-left:28px">55%</div>
-<div style="width:45%;background:#222;color:#fff;display:flex;align-items:center;padding-left:28px">45%</div></div>
-<div style="display:flex;font-size:27px;margin-top:16px;color:#222"><div style="width:55%">Households without kids</div><div style="width:45%">Households with kids</div></div>
+<div style="width:45%;background:#222;color:#fff;display:flex;align-items:center;padding-left:28px"></div></div>
+<div style="display:flex;font-size:27px;margin-top:16px;color:#222"><div style="width:55%">Adult-only households</div><div style="width:45%">All other households</div></div>
 </div>
-<div class="txt" style="bottom:130px"><p>Households without kids bought <b>55% of all US toys</b> in the first half of 2026, more than families with children, and women drove more than half of the growth at the start of the year.</p></div>
+<div class="txt" style="bottom:130px"><p>Adult-only households bought <b>55% of all US toys</b> in the first half of 2026, and women drove more than half of the growth at the start of the year.</p></div>
 <div class="foot">THE DATA FASHION BRIEF</div><div class="n">2 / 5</div>'''
 slides[3]=split('7.jpg',760,21,'Luxury brands got the memo.','MAISON de SABRÉ just launched its <b>second Hello Kitty collaboration</b>, Hello Kitty Loves Apples, where she peeks out of a padded leather apple charm (<b>$89</b>) and comes with a matching sunglasses case ($158), both in red, yellow and green.','3 / 5')
 slides[4]=split('3.jpg',690,54,'Why it works: childlike is the <b>opposite of AI.</b>','Kids create with no optimisation, no commercial goal and no sense of "good taste", a freedom that feels rare now that algorithms and AI shape what we see. A crafted Hello Kitty charm taps into it, and the brand says the first collab made <b>$1 million in 24 hours</b>.','4 / 5')
