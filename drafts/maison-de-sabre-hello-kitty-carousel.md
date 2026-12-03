@@ -1,56 +1,29 @@
-# MAISON de SABRÉ x Hello Kitty, sponsored carousel (TEXT DRAFT v6, scroll story for Carmen's OK)
+# MAISON de SABRÉ x Hello Kitty, sponsored carousel (TEXT DRAFT v7, barrel jean style for Carmen's OK)
 
 Status: full slide copy, no Canva build until Carmen approves.
 Partnership: gifted (Hannah, HHPR). Launch: 3 December 2026, maisondesabre.com.
 Disclosure: paid partnership / gifted label on Instagram, plus "#gifted" in the caption.
 
-## Slide 1, cover
+Style: same as the barrel jean carousel, bold headline per slide with one or two lines under it,
+key number or phrase in DFB pink (#D6447A), "THE DATA FASHION BRIEF" small at the bottom.
 
-**Why Grown Women Are Buying Hello Kitty Again**
-**(And Luxury Brands Are Cashing In)**
-
-Image: the Apple Charm photo.
-
-## Slide 2, the trend
-
-**Adults Now Outspend Parents on Toys**
-
-Households without kids bought 55% of all toys sold in the US in the first half of this year, and
-women drove more than half of the growth (Circana).
-
-## Slide 3, the story
-
-**Then a Luxury Brand Put Hello Kitty on a Bag Charm**
-
-In 2024 MAISON de SABRÉ made Hello Kitty leather charms, and the brand says they made $1 million in
-24 hours and sold out in under three days, so guess what they did next.
-
-## Slide 4, the campaign
-
-**They Just Did It Again**
-
-Hello Kitty Loves Apples is out now, with Hello Kitty peeking out of a leather apple charm ($89) and
-a matching sunglasses case ($158), in red, yellow and green.
-
-## Slide 5, why it works
-
-**Why We Can't Resist Her**
-
-She's pure nostalgia and comfort for a lot of us, and in a feed full of AI, something playful that
-clearly took real craft feels like a little treat you can actually hold.
-
-## Slide 6, verdict
-
-**My Verdict**
-
-I swore I was done with bag charms, and then they put Hello Kitty in an apple, so here we are! Red,
-yellow or green?
+| # | On-slide text | Visual |
+|---|---|---|
+| 1 | **Your next luxury it-item is probably already in your childhood bedroom.** | Apple Charm close-up from the press assets. |
+| 2 | **Who's actually buying toys now?** Households without kids bought **55% of all US toys** in the first half of 2026, and women drove more than half of the growth. | Simple bar, 55% adults-only households vs 45% households with kids, "55%" in pink. |
+| 3 | **And luxury noticed.** In 2024 MAISON de SABRÉ turned Hello Kitty into leather bag charms, and the brand says they made **$1 million in 24 hours** and sold out in under three days. | Press image of the charms. "$1 million in 24 hours" in pink. |
+| 4 | **So they did it again.** Hello Kitty Loves Apples is out today, with Hello Kitty peeking out of a leather apple (**$89**) and a matching sunglasses case ($158), in red, yellow and green. | The three apple charms side by side. |
+| 5 | **Why it works.** Hello Kitty is pure nostalgia and comfort, and in a feed full of AI, something playful that clearly took real craft is the thing you **actually want to hold**. | Close-up of the bombé face or the sling case on a bag. |
+| 6 | **So yes, I caved.** I swore I was done with bag charms, and then they put Hello Kitty inside an apple! Red, yellow or green? | Carmen's own photo with the charm on her bag. |
 
 ## Caption
 
-Kidulting has gone luxury, and I'm not even mad about it. MAISON de SABRÉ x Hello Kitty Loves
-Apples is out now, which colour would you pick?
-#gifted #MAISONdeSABRE #HelloKitty #kidult
+I wanted to know why grown women are buying Hello Kitty again, so I looked at who's actually buying
+toys, and it's us, households without kids bought 55% of all US toys in the first half of this year.
+Luxury noticed too, and MAISON de SABRÉ's second Hello Kitty collab, Hello Kitty Loves Apples, is
+out today on maisondesabre.com. Which one are you taking, red, yellow or green?
+
+#gifted #MAISONdeSABRE #HelloKitty #kidult #thedatafashionbrief
 
 ## Things to check before posting
 
