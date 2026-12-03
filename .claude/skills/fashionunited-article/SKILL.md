@@ -30,8 +30,9 @@ Reference implementation: Carmen's published quiet luxury to colour
 piece, saved at `reference-articles/fashionunited-quiet-luxury-colour-published.md`.
 The newest published reference is the cummerbund piece (November
 2026, standing rule 12), which supersedes the quiet luxury piece on
-layout: dateline, homepage collage, "The text continues below the
-photo", tags and metadescription.
+layout. The editor adds the dateline, image credits, "The text continues
+below the photo", tags and metadescription herself (rule 21), so drafts
+leave them out.
 Read it before drafting. It's the ground truth for register, section
 shape, how DFB is referred to, the methodology note and the credit
 lines. The data underneath usually comes from a finished DFB piece built
@@ -140,21 +141,18 @@ notes:
    where there isn't one. Never drop the list because a source was
    already cited in an earlier turn.
 
-12. **The published layout (cummerbund piece, November 2026, the latest
-    reference).** Every draft now carries, in this order: title,
-    standfirst, a homepage image (a collage of two or three runway looks,
-    one caption naming every house and season, `©Launchmetrics/spotlight`),
-    then the body opening with the dateline `DATA ANALYSIS - ` in front of
-    the first paragraph. After every image slot inside the body add the
-    line "The text continues below the photo". The methodology note sits
-    straight after the first DFB runway paragraph, small and italic. After
-    the body: `Tags:` (comma list, always including "the data fashion
-    brief") and `Metadescription:` (one or two sentences, news-led). The
-    published cummerbund text is in the "Cummerbund" tab of Carmen's
-    articles doc ("Carmen MF - Scripts",
-    `1CgDEP7ZYGTWHjZTz30Pr5IJCONYpnPx5T5xc7NP4MrI`), where every
-    FashionUnited piece lives as its own tab; read the newest tab before
-    drafting the next piece.
+12. **The layout Carmen hands over (updated 3 Dec 2026).** Title
+    options with standfirsts, then the body, then "Other references"
+    (rule 13). The methodology note sits straight after the first DFB
+    data paragraph, small and italic. Chart slots stay in, with
+    "Credits: The Data Fashion Brief", since the charts are DFB's own.
+    Image slots only where Carmen asks for one, written her way, which
+    can be a question to the editor ("Image: Givenchy SS27, sculptural
+    wedge?"). Everything else in the published page is the editor's job,
+    see rule 21. Every FashionUnited piece lives as its own tab in
+    Carmen's articles doc ("Carmen MF - Scripts",
+    `1CgDEP7ZYGTWHjZTz30Pr5IJCONYpnPx5T5xc7NP4MrI`); read the newest tab
+    before drafting the next piece.
 
 13. **"Other references" is links only, kept short** (Carmen, ballet
     flat piece, 3 Dec 2026, replacing the written-out format). One bare
@@ -204,6 +202,15 @@ notes:
 20. **No season-analysis label in titles or standfirsts.** "SS27 analysis"
     reads old to Carmen by the time the piece runs. The season can stay
     in the body and captions, just not in the title or standfirst.
+
+21. **Leave the editor's parts to the editor** (Carmen, 3 Dec 2026). The
+    editor (Esmee) adds the `DATA ANALYSIS - ` dateline, the homepage
+    image and every photo, the Launchmetrics/AFP credit lines, "The text
+    continues below the photo", tags and metadescription. Claude never
+    writes any of these into the draft or the tab: Carmen doesn't know
+    which pictures the editor will choose. Notes or questions Carmen
+    writes for the editor in the tab ("sculptural wedge?") are meant for
+    the editor to read, so leave them exactly as written.
 
 ## How it differs from the DFB version
 
@@ -273,23 +280,18 @@ used, add one sentence naming Google Trends and the period.
 
 ## Image and chart slots
 
-In the draft, mark every visual as a bracketed slot with its caption and
-credit line in the exact published format:
+Chart slots only, in this format:
 
 ```
 [Chart: <what it shows>]
 Credits: The Data Fashion Brief
-
-[Image: <house> SS27 ready to wear, look(s) showing <the point>]
-<Caption, e.g. Jacquemus SS27, Ready to Wear>
-Credits: ©Launchmetrics/spotlight
 ```
 
-For brand-supplied images, write `Credits: <house>` and flag that Carmen
-needs to request them from the press office and confirm the exact credit
-line they want. Captions follow the same no-dash rule as body copy (the
-reference's "Jacquemus SS27 - Ready to Wear" hyphen is better as a
-comma). Chart titles and subtitles still carry no house counts, per
+No photo slots, captions or photo credits: the editor picks and credits
+the images (rule 21). If Carmen adds an image line or a question for the
+editor herself, keep it as she wrote it. Licensed images only still
+applies to anything Carmen supplies (PR, AFP, Launchmetrics).
+Chart titles and subtitles still carry no house counts, per
 CLAUDE.md.
 
 ## Numbers
@@ -373,8 +375,8 @@ CLAUDE.md.
 5. Pick the angle from the evidence, not from Grok's summary. If the
    research supports more than one angle, ask Carmen before drafting
    (standing rule 1).
-6. Claude writes the piece, the title options, standfirst, tags and
-   metadescription. Grok never does.
+6. Claude writes the piece, the title options and standfirsts. Grok never
+   does. Tags and metadescription are the editor's (rule 21).
 7. Use the FashionUnited links Grok found for in-body hyperlinks
    (standing rule 14), and build "Other references" from the verified
    sources only (standing rule 13).

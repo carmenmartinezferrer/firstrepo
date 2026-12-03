@@ -1,4 +1,4 @@
-# FashionUnited: after the ballet flat (draft 5, text only, synced from the Ballet flats tab in Carmen MF - Scripts, 3 Dec 2026)
+# FashionUnited: after the ballet flat (draft 6, text only, synced from the Ballet flats tab in Carmen MF - Scripts, 3 Dec 2026)
 
 Title options
 
@@ -10,10 +10,6 @@ Standfirst: Runway reviews and search data point in two directions, and the spac
 
 The ballet flat grows up: why the wedge leads on the runway and the kitten heel leads in search
 Standfirst: The next shoe is not a replacement for the flat but a lifted version of it, and the data shows which lift shoppers are ready for.
-
-[Image, homepage: collage of three SS27 looks, a wedge, a kitten heel, a loafer]
-Givenchy, Jil Sander and Tom Ford SS27, Ready to Wear
-Credits: ©Launchmetrics/spotlight
 
 The ballet flat isn't fading, even as winter starts. Worldwide searches for "ballet flats" in the first eleven months of 2026 ran at more than double their 2025 level, according to The Data Fashion Brief's analysis of Google Trends data. Ballerinas also posted double-digit dollar growth in the US in the first half of the year while fashion footwear as a whole was flat, according to Circana, and Chanel's ballet flat was among the ten hottest products in Lyst's Q3 2026 Index. So no, the ballet flat is not going anywhere, but customers are now going for other variations of the same shoe. For footwear buyers, the question is what grows out of it, and Spring/Summer 2027 gave two different answers: the runway's, which is the wedge, and the shopper's, which so far is the ballet shape on a kitten heel. Around them, the Mary Jane is moving from flat to heel too, and the loafer is holding its place as the flat's steadiest alternative.
 
@@ -30,12 +26,8 @@ Search data tells a more cautious story. Interest in "wedge heels" rose about 60
 
 Methodology: The Data Fashion Brief compared worldwide Google Trends data for "ballet flats", "kitten heels", "mary jane shoes", "loafers women" and "wedge heels" on one shared scale, weekly from November 2021 to November 2026, averaging January to November of each year. Weekly search volumes, year-on-year change and growth trajectory for each style were analysed using the Trendalytics platform, and the Autumn/Winter 2027 forecast reading comes from Trendalytics' Womenswear Forecast. Runway figures come from The Data Fashion Brief's tagging of every look in 16 Paris Fashion Week SS27 collections (Balenciaga, Balmain, Celine, Chanel, Chloé, Dior, Dries Van Noten, Isabel Marant, Lacoste, Lanvin, Loewe, Maison Margiela, Miu Miu, Stella McCartney, Tom Ford and Valentino, 997 looks), which records the type of shoe but does not separate wedges or heel heights.
 
-[Image: Givenchy SS27, wedge]
+Image: Givenchy SS27, sculptural wedge?
 Givenchy SS27, Ready to Wear
-Credits: ©Launchmetrics/spotlight
-
-The text continues below the photo
-
 The kitten heel is the favourite variation
 
 Shoppers are choosing a smaller step up from the flat than the wedge. Searches for "kitten heels" rose about 50 percent between 2025 and 2026 on Google Trends, where they are searched nearly five times as often as wedge heels, and The Data Fashion Brief's analysis of weekly search volumes records the same 50 percent rise with growth still accelerating, while ballet flat searches, though up more, have started to slow. The runway backed it too, with kitten heels at Jil Sander in Milan and at Loewe and Dior in Paris. Within the Mary Jane, shoppers are making the same move from flat to low heel, with searches for Mary Jane heels up 20 percent and accelerating, against 5 percent for Mary Jane flats, and Dr. Martens singled out the Mary Jane shoe as a strong performer in a half year when its boot sales fell 20 percent.
@@ -47,9 +39,6 @@ The loafer is the most established of the flats' neighbours. Based on The Data F
 What this means for brands and retailers
 
 For brands, the ballet flat is the base the next shoes are built on rather than a trend to exit, and the safest additions are the smallest steps away from it, a kitten heel, a strap or a loafer, which ask a comfort-first customer to change very little, the same logic that carried denim from the skinny jean to [the relaxed straight leg](https://fashionunited.com/news/fashion/after-the-barrel-jean-denim-settles-into-the-relaxed-straight-leg/2026101375097). The wedge is the bigger bet, with the strongest runway support of the season and a search curve that is rising from a low base. Whether shoppers follow will show in spring 2027 sell-through, and again when the Autumn/Winter 2027 collections are shown in February and March.
-
-Tags: fashion, footwear, ballet flat, wedge, kitten heel, Mary Jane, loafer, the data fashion brief
-Metadescription: The runway is betting on the wedge, but search and sales data show the ballet flat still growing and the kitten heel as the shoe shoppers want next.
 
 Other references
 
@@ -66,7 +55,7 @@ Other references
 - https://www.vogue.de/artikel/warum-geschwungene-pumps-spatestens-2027-der-perfekte-schuhtrend-fur-minimalistinnen-sein-werden
 - https://fashionunited.com/news/fashion/after-the-barrel-jean-denim-settles-into-the-relaxed-straight-leg/2026101375097
 
-## Image list for Launchmetrics (for Carmen, not for the editor)
+## Image ideas (for Carmen only, never in the tab: the editor picks the pictures)
 
 All runway images from Launchmetrics, credit `©Launchmetrics/spotlight`. No red carpet or celebrity photos (standing rule 15). Look numbers are from DFB's Paris SS27 tagging; check each on Launchmetrics before choosing, since numbering can differ between sources.
 
