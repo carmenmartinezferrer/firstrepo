@@ -156,13 +156,16 @@ notes:
     FashionUnited piece lives as its own tab; read the newest tab before
     drafting the next piece.
 
-13. **Sources are written out, and kept short.** The editor asked for a
-    short list ("ideally we make this list as short as possible") with
-    each source written out rather than as a bare URL, under the heading
-    "Other references": title, outlet, by author, date, then the link.
-    Her example used a dash between title and outlet; write a comma
-    instead (CLAUDE.md's no-dash rule). Outlets can be named here even
-    though they can't be named in the body (rule 6).
+13. **"Other references" is links only, kept short** (Carmen, ballet
+    flat piece, 3 Dec 2026, replacing the written-out format). One bare
+    link per line, each starting with "- ", including FashionUnited's
+    own articles linked in the body. Sources without a public link
+    (Trendalytics, Google Trends pulls, DFB tagging) stay in the
+    methodology note, not in this list. The editor earlier asked for a
+    short list ("ideally we make this list as short as possible"); if
+    she asks again for titles and authors, go back to "title, outlet, by
+    author, date, link" with commas, never a dash. Keep the full
+    written-out list in the repo draft and in the source list for Carmen.
 
 14. **Link FashionUnited's own articles in the body.** The editor wants
     hyperlinks to FashionUnited's own coverage in the text ("good to have
@@ -191,8 +194,7 @@ notes:
     ballet flat piece, 3 Dec 2026). In the text, write "The Data Fashion
     Brief's analysis of weekly search volumes" (or "of the Autumn/Winter
     2027 forecasts"), never "Trendalytics shows". Name Trendalytics only
-    in the methodology note and in Other references, as the platform DFB
-    used. This supersedes any earlier habit of naming it in the body.
+    in the methodology note, as the platform DFB used. This supersedes any earlier habit of naming it in the body.
 19. **A raw search volume needs a comparison.** "154,000 weekly searches"
     means nothing alone. Express it against another item (growth vs the
     ballet flat's growth, "nearly five times as often as wedge heels"),
