@@ -187,6 +187,22 @@ notes:
     from Burberry, Coach and Tapestry). Reuse that frame when it fits the
     item, with fresh, dated results, never the old figures recycled.
 
+18. **Trendalytics is DFB's tool, not a source in the body** (Carmen,
+    ballet flat piece, 3 Dec 2026). In the text, write "The Data Fashion
+    Brief's analysis of weekly search volumes" (or "of the Autumn/Winter
+    2027 forecasts"), never "Trendalytics shows". Name Trendalytics only
+    in the methodology note and in Other references, as the platform DFB
+    used. This supersedes any earlier habit of naming it in the body.
+19. **A raw search volume needs a comparison.** "154,000 weekly searches"
+    means nothing alone. Express it against another item (growth vs the
+    ballet flat's growth, "nearly five times as often as wedge heels"),
+    or use the trajectory label (accelerating vs slowing). Take volume
+    ratios from one source only: Google Trends and Trendalytics volumes
+    disagree on ranking, so never mix the two in one comparison.
+20. **No season-analysis label in titles or standfirsts.** "SS27 analysis"
+    reads old to Carmen by the time the piece runs. The season can stay
+    in the body and captions, just not in the title or standfirst.
+
 ## How it differs from the DFB version
 
 | | DFB Substack | FashionUnited |
