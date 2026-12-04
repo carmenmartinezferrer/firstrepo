@@ -85,3 +85,4 @@ Save a Google Doc in DFB > Inbox named `Reels research, week of DD Month YYYY` (
 - Dates as DD/MM/YYYY, times in Europe/London.
 - Do not post, comment, follow or message anyone from the DFB account.
 - When you finish, reply in chat in 3 or 4 lines: how many Reels logged, the strongest pattern, anything you could not reach, and the link to the doc.
+- Every time you create, change, pause or delete one of your routines, or change what it does, add one line at the bottom of the Google Doc "DFB change log" in DFB > Inbox: date | DFB Reels Scout | task | what changed | why. Never write passwords, tokens or keys there.
