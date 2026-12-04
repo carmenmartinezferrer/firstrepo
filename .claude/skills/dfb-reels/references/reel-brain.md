@@ -27,6 +27,7 @@ An idea from outside only becomes a DFB Reel if it passes every line. If it fail
 
 ### Originality rules
 
+- Full transcripts of scouted Reels live in Grok's `Reels transcripts, week of …` docs in DFB > Inbox (since 4 Dec 2026). They are study material: read them for structure and timing, never lift wording (no phrase of three or more words), and never copy them into this file.
 - Borrow a **structure** (for example "verdict hook, news peg, two brands, twist, values question"), never the lines, the examples in the same order or the creator's recognisable phrases.
 - The **topic angle must come from DFB's own data**. If the only angle is "the same thing the creator said", there is no Reel.
 - Do not name or imitate a creator in the script or caption. Credit is not needed for a structure, and copying a person's style is not the aim.
