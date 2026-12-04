@@ -1,6 +1,6 @@
 """DFB section breaker: an original DFB design built from data marks, in DFB pink.
 
-Usage: python3 make_divider.py OUT.png --style sparkline|axis|bars
+Usage: python3 make_divider.py OUT.png --style dots|bars|dots_bars|sparkline|axis
 Transparent PNG, 1456 x 164, DFB pink #D6447A (black #222 accents).
 """
 import sys
@@ -34,7 +34,25 @@ def bars(d):
         x += w + gap
     d.line([P(468, base + 6), P(988, base + 6)], fill=PINK, width=2 * S)
 
-STYLES = {"sparkline": sparkline, "axis": axis, "bars": bars}
+def dots(d):
+    y = 82
+    d.line([P(368, y), P(1088, y)], fill=PINK, width=3 * S)
+    for x, r in [(368, 6), (488, 6), (648, 6), (768, 6), (908, 10), (1088, 6)]:
+        d.ellipse([x * S - r * S, y * S - r * S, x * S + r * S, y * S + r * S], fill=PINK)
+
+def dots_bars(d):
+    y = 104
+    d.line([P(368, y), P(1088, y)], fill=PINK, width=3 * S)
+    for x, r in [(368, 6), (1088, 6)]:
+        d.ellipse([x * S - r * S, y * S - r * S, x * S + r * S, y * S + r * S], fill=PINK)
+    heights = [14, 24, 18, 34, 28, 46, 30, 20, 12]
+    w, gap = 12, 12; total = len(heights) * w + (len(heights) - 1) * gap
+    x = (W - total) // 2
+    for i, h in enumerate(heights):
+        d.rectangle([P(x, y - 8 - h), P(x + w, y - 8)], fill=PINK if i == 5 else INK)
+        x += w + gap
+
+STYLES = {"sparkline": sparkline, "axis": axis, "bars": bars, "dots": dots, "dots_bars": dots_bars}
 
 def main():
     out = sys.argv[1]; style = sys.argv[sys.argv.index("--style") + 1] if "--style" in sys.argv else "sparkline"
