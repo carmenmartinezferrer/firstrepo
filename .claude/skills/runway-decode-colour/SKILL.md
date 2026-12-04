@@ -207,6 +207,9 @@ All text in Canva is **Century Gothic, line spacing 0.97, letter spacing -69** (
 
 ## Reference patterns (from the Reference library)
 
+**Titles, subtitles, openings, endings and tags follow `.claude/skills/dfb-substack/references/writers-patterns.md`**
+(patterns from the writers Carmen likes, 4 Dec 2026). Borrow structure, never wording.
+
 Grok's Reference library sheet (DFB > Inbox, `1G8uB6nOw67G3SV6p0rM3SJI6119CSB-AOMYkI3AcXQU`) collects
 best-selling Substack posts in this genre. When a row is marked "Carmen likes it? Yes", summarise its
 structure and visual notes here (never its wording), with the date and the link, and mark the row's
