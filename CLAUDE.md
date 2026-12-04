@@ -33,6 +33,8 @@ runs (who does what, when, inputs, outputs):
 2. Add one line to the **DFB change log** Google Doc in DFB > Inbox
    (`1_bkISY9slPeHNrPQPpsJGLObEzd5u9i4RAlXEVufhVo`):
    `date | Claude (<chat name>) | task | what changed | why | IN NOTION`.
+   Start the inserted text with a line break, since the last line often has none, or two
+   lines run together.
 3. Tell Carmen in one line what you documented, with the Notion link.
 
 If Notion isn't connected in that chat, still write the change log line without
