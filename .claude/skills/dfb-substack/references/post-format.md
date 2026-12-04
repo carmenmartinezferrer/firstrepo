@@ -28,7 +28,7 @@ Use these markers in the post pack body, each on its own line:
 | Marker | What DFB Publisher does in Substack |
 |---|---|
 | `[SUBSCRIBE BUTTON: line]` | Inserts a subscribe button with that line above it |
-| `[BREAKER: section name]` | Inserts the section's breaker image (a DFB card from Canva: section name on the pink and black DFB style, or a collage of the looks or the chart), before the heading |
+| `[BREAKER: section name]` | Inserts `breaker-<n>.png` from the post's folder before the heading |
 | `[DIVIDER]` | Inserts a horizontal divider |
 | `[IMAGE n: description]` / `[CHART n]` | As before: sourced picture with its credit as caption, or the chart file |
 
@@ -43,6 +43,16 @@ Layout of every DFB post:
    2 to 4 sentences, chart or image, the takeaway), and `[DIVIDER]` between items.
 6. Optional quick-list at the end of a section: "Also on my radar", short bold one-liners.
 7. **The DFB ending** (see below), then `[SUBSCRIBE BUTTON: …]` and the sources list.
+
+## Breaker cards (draft design, 4 Dec 2026, awaiting Carmen's pick)
+
+Claude makes them when it saves the post pack:
+`node .claude/skills/dfb-substack/scripts/make_breakers.js sections.json <post folder> --style dark|light`
+writes `breaker-1.png`, `breaker-2.png` … (1456 x 560). Each card has a pink top bar, a small pink uppercase
+label ("Part 1", "Shift 3"), the heading in DM Serif Display with the emphasis line in pink italic, and "The
+Data Fashion Brief" at the foot, on black or off-white. A licensed picture or a chart can go on the right
+(`"image"`, and `"fit": "contain"` for charts). Charts always use the light style. Upload the PNGs to the
+post's Drive folder next to the post pack for DFB Publisher.
 
 ## The DFB ending
 
