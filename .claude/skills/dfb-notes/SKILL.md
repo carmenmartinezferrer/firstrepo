@@ -14,6 +14,9 @@ to approve. Claude writes, Grok posts, Carmen approves. Grok never posts a Note 
 - **DFB Growth Plan** sheet (DFB > Inbox, `1pqSBhwn...`), tab **Notes queue**, one row per Note:
   Approve (No by default) | date | time | slot | Note text | audience | link | source | posted | Note link.
 - Times: **08:00, 12:30, 17:30, 20:00** UK, 4 a day.
+- **Find rows by date and time, never by row number.** Read the whole tab right before writing: rows get
+  inserted (on 3 Dec four Wednesday rows pushed everything down and edits landed a day early). Never change
+  the text of a row marked Yes or already Posted without telling Carmen; extra Notes go in new rows at the end.
 - A Note that promotes a post not yet live says "approve only once the post is published" in the source column.
 - The Sunday growth run (scheduled task "DFB weekly growth run") writes the next 7 days, every Sunday.
 
