@@ -3,7 +3,8 @@
 Source: Grok DFB Scout, "Writers I learn from" (DFB > Inbox, doc `1Ume4ypeEr4eC5HUSR32fFdUBkxfi-jWppyzbvx924Bg`),
 13 fashion and business Substacks, top 3 posts each by likes, Sep to Dec 2026. Carmen's picks are
 **it's critical.** (Emilee Russell, itscritical.substack.com, "Make It Critical") and **Most things fashion**
-(Elie, elliertl.substack.com, "Ellie"); both still marked "to confirm" in the doc.
+(Elie, elliertl.substack.com, "Ellie"), both confirmed by Carmen on 4 Dec 2026. Style Scholars is not
+one of her picks. Weight these two above the other 11 when patterns conflict.
 
 Borrow **structure, titles, subtitles, tags and endings, never wording**. Carmen's voice and the CLAUDE.md
 non-negotiables (no fragments, no dashes, sourced numbers) still win over any pattern here.
