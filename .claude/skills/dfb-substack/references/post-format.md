@@ -12,7 +12,8 @@ Publisher (Grok) can build the same layout in the Substack editor.
 - **Housekeeping**: "What makes this special?" bullets, bold lead phrase then the explanation, plus a
   colour legend (what orange and blue prices mean).
 - **A subscribe button right after the intro**, with a playful line, and another at the very end.
-- **A breaker image before every section**: a collage card for that section, with alt text describing it.
+- **A breaker before every section**: a thin orange graphic of two offset lines with dots.
+- **Grey boxes** (a Substack block) for housekeeping and legends, with coloured bold lead phrases.
 - **Sections (H2) with funny, named headings** ("The Bauhaus Bitch"), one line of intro, then items.
 - **The same mini-template for every item**: bold name and price, an image, 2 or 3 sentences, then a
   horizontal divider before the next item.
@@ -28,31 +29,28 @@ Use these markers in the post pack body, each on its own line:
 | Marker | What DFB Publisher does in Substack |
 |---|---|
 | `[SUBSCRIBE BUTTON: line]` | Inserts a subscribe button with that line above it |
-| `[BREAKER: section name]` | Inserts `breaker-<n>.png` from the post's folder before the heading |
+| `[BREAKER]` | Inserts the DFB divider image (`dfb-divider.png`, pink lines and dots) before the section heading |
+| `[BOX] … [/BOX]` | Puts everything between the two markers in a grey box block in the Substack editor, keeping bold and colours |
 | `[DIVIDER]` | Inserts a horizontal divider |
 | `[IMAGE n: description]` / `[CHART n]` | As before: sourced picture with its credit as caption, or the chart file |
 
 Layout of every DFB post:
 1. Bold opening line, then Carmen's greeting or scene (hers, never invented).
 2. **"This one is for you if:"**, 4 to 6 bullets with bold key phrases.
-3. Optional housekeeping: what's in it, where the data comes from, a legend if numbers are colour-coded
-   (e.g. pink = DFB's own data).
+3. Optional housekeeping in a `[BOX]`: what's in it, where the data comes from, a legend if numbers are
+   colour-coded (e.g. pink = DFB's own data).
 4. `[SUBSCRIBE BUTTON: …]`
-5. For each section (each shift, trend, brand, chapter): `[BREAKER: …]`, an H2 with a playful named
+5. For each section (each shift, trend, brand, chapter): `[BREAKER]`, an H2 with a playful named
    heading (no AI-coded labels), then the same mini-template every time (bold lead line with the number,
    2 to 4 sentences, chart or image, the takeaway), and `[DIVIDER]` between items.
 6. Optional quick-list at the end of a section: "Also on my radar", short bold one-liners.
 7. **The DFB ending** (see below), then `[SUBSCRIBE BUTTON: …]` and the sources list.
 
-## Breaker cards (draft design, 4 Dec 2026, awaiting Carmen's pick)
+## The breaker
 
-Claude makes them when it saves the post pack:
-`node .claude/skills/dfb-substack/scripts/make_breakers.js sections.json <post folder> --style dark|light`
-writes `breaker-1.png`, `breaker-2.png` … (1456 x 560). Each card has a pink top bar, a small pink uppercase
-label ("Part 1", "Shift 3"), the heading in DM Serif Display with the emphasis line in pink italic, and "The
-Data Fashion Brief" at the foot, on black or off-white. A licensed picture or a chart can go on the right
-(`"image"`, and `"fit": "contain"` for charts). Charts always use the light style. Upload the PNGs to the
-post's Drive folder next to the post pack for DFB Publisher.
+`assets/dfb-divider.png` (1456 x 164, transparent, DFB pink #D6447A): two thin offset lines with three dots,
+the DFB version of it's critical.'s orange breaker, chosen by Carmen on 4 Dec 2026. Same image every time.
+`scripts/make_divider.py` rebuilds it. No other breaker designs.
 
 ## The DFB ending
 
