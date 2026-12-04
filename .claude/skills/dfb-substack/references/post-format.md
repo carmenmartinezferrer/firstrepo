@@ -29,7 +29,7 @@ Use these markers in the post pack body, each on its own line:
 | Marker | What DFB Publisher does in Substack |
 |---|---|
 | `[SUBSCRIBE BUTTON: line]` | Inserts a subscribe button with that line above it |
-| `[BREAKER]` | Inserts the DFB breaker image (`dfb-divider.png`) before the section heading |
+| `[BREAKER]` | Inserts a DFB breaker image before the section heading, alternating `dfb-breaker-1.png` and `dfb-breaker-2.png` (1, 2, 1, 2…) |
 | `[BOX] … [/BOX]` | Puts everything between the two markers in a grey box block in the Substack editor, keeping bold and colours |
 | `[DIVIDER]` | Inserts a horizontal divider |
 | `[IMAGE n: description]` / `[CHART n]` | As before: sourced picture with its credit as caption, or the chart file |
@@ -46,12 +46,15 @@ Layout of every DFB post:
 6. Optional quick-list at the end of a section: "Also on my radar", short bold one-liners.
 7. **The DFB ending** (see below), then `[SUBSCRIBE BUTTON: …]` and the sources list.
 
-## The breaker
+## The breakers (chosen by Carmen, 4 Dec 2026)
 
-An original DFB design made of data marks (a pink sparkline, a chart axis with one pink point, or small
-bars with one pink bar), from `scripts/make_divider.py`. Never a copy of it's critical.'s breaker or anyone
-else's. Carmen is choosing between the three options (4 Dec 2026); the chosen file becomes
-`assets/dfb-divider.png` and DFB > Inbox > dfb-divider.png.
+Two original DFB breakers, used alternately before each section (first section 1, second 2, and so on):
+- `assets/dfb-breaker-1.png`: a straight pink line with dots, one bigger like a highlighted data point.
+- `assets/dfb-breaker-2.png`: small black bars with one pink bar, sitting on a pink line with end dots.
+
+Both are 1456 x 164 transparent PNGs in DFB pink #D6447A, also in Drive at DFB > Inbox (ids
+1Ee28l9lDoti9JkIfRN3MMGPJ82LSzEQQ and 1mbM05FkFQFFxq0u_ZtuUKes2dPMNqZOY). `scripts/make_divider.py --style
+dots` and `--style dots_bars` rebuild them. Never use another writer's breaker design.
 
 ## The DFB ending
 
