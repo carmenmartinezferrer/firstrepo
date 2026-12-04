@@ -12,7 +12,7 @@ Publisher (Grok) can build the same layout in the Substack editor.
 - **Housekeeping**: "What makes this special?" bullets, bold lead phrase then the explanation, plus a
   colour legend (what orange and blue prices mean).
 - **A subscribe button right after the intro**, with a playful line, and another at the very end.
-- **A breaker before every section**: a thin orange graphic of two offset lines with dots.
+- **A breaker before every section**: a thin decorative graphic of her own.
 - **Grey boxes** (a Substack block) for housekeeping and legends, with coloured bold lead phrases.
 - **Sections (H2) with funny, named headings** ("The Bauhaus Bitch"), one line of intro, then items.
 - **The same mini-template for every item**: bold name and price, an image, 2 or 3 sentences, then a
@@ -29,7 +29,7 @@ Use these markers in the post pack body, each on its own line:
 | Marker | What DFB Publisher does in Substack |
 |---|---|
 | `[SUBSCRIBE BUTTON: line]` | Inserts a subscribe button with that line above it |
-| `[BREAKER]` | Inserts the DFB divider image (`dfb-divider.png`, pink lines and dots) before the section heading |
+| `[BREAKER]` | Inserts the DFB breaker image (`dfb-divider.png`) before the section heading |
 | `[BOX] … [/BOX]` | Puts everything between the two markers in a grey box block in the Substack editor, keeping bold and colours |
 | `[DIVIDER]` | Inserts a horizontal divider |
 | `[IMAGE n: description]` / `[CHART n]` | As before: sourced picture with its credit as caption, or the chart file |
@@ -48,9 +48,10 @@ Layout of every DFB post:
 
 ## The breaker
 
-`assets/dfb-divider.png` (1456 x 164, transparent, DFB pink #D6447A): two thin offset lines with three dots,
-the DFB version of it's critical.'s orange breaker, chosen by Carmen on 4 Dec 2026. Same image every time.
-`scripts/make_divider.py` rebuilds it. No other breaker designs.
+An original DFB design made of data marks (a pink sparkline, a chart axis with one pink point, or small
+bars with one pink bar), from `scripts/make_divider.py`. Never a copy of it's critical.'s breaker or anyone
+else's. Carmen is choosing between the three options (4 Dec 2026); the chosen file becomes
+`assets/dfb-divider.png` and DFB > Inbox > dfb-divider.png.
 
 ## The DFB ending
 
