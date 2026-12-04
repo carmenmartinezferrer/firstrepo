@@ -1,0 +1,236 @@
+{
+  "brand": "Dior",
+  "season": "Pre-Fall 2027",
+  "season_app_label": "Pre-Fall 2027",
+  "fashion_week": "Pre-Fall 2027",
+  "fashion_week_short": "",
+  "designer": "Jonathan Anderson",
+  "show_type": "commercial RTW (pre-fall, co-ed)",
+  "looks": 72,
+  "palette": [
+    {
+      "label": "White/cream",
+      "pct": 28,
+      "count": 20,
+      "hex": "#F2EEE4"
+    },
+    {
+      "label": "Black/navy",
+      "pct": 21,
+      "count": 15,
+      "hex": "#141414"
+    },
+    {
+      "label": "Grey",
+      "pct": 14,
+      "count": 10,
+      "hex": "#8A8C90"
+    },
+    {
+      "label": "Print & polka dot",
+      "pct": 9,
+      "count": 7,
+      "hex": "#7A5A3C"
+    },
+    {
+      "label": "Green/olive",
+      "pct": 7,
+      "count": 5,
+      "hex": "#5E7A3A"
+    },
+    {
+      "label": "Brown/khaki/beige",
+      "pct": 7,
+      "count": 5,
+      "hex": "#8C6E4E"
+    },
+    {
+      "label": "Pink/lilac",
+      "pct": 7,
+      "count": 5,
+      "hex": "#E5BFC8"
+    },
+    {
+      "label": "Red",
+      "pct": 4,
+      "count": 3,
+      "hex": "#D2321E"
+    },
+    {
+      "label": "Pale blue",
+      "pct": 3,
+      "count": 2,
+      "hex": "#A9C4E6"
+    }
+  ],
+  "silhouette": [
+    {
+      "label": "Long coat as the whole look",
+      "pct": 20,
+      "count": 14
+    },
+    {
+      "label": "Jacket + long or flounce skirt",
+      "pct": 17,
+      "count": 12
+    },
+    {
+      "label": "Fluid maxi dress",
+      "pct": 15,
+      "count": 11
+    },
+    {
+      "label": "Tiered tulle or petal dress",
+      "pct": 11,
+      "count": 8
+    },
+    {
+      "label": "Jacket + mini skirt or shorts",
+      "pct": 11,
+      "count": 8
+    },
+    {
+      "label": "Knit + trouser or skirt",
+      "pct": 8,
+      "count": 6
+    },
+    {
+      "label": "Menswear jacket + jeans or trouser",
+      "pct": 8,
+      "count": 6
+    },
+    {
+      "label": "Satin blouse + draped skirt",
+      "pct": 6,
+      "count": 4
+    },
+    {
+      "label": "Shirt + scarf tie + trouser",
+      "pct": 4,
+      "count": 3
+    }
+  ],
+  "material": [
+    {
+      "label": "Silk, satin & chiffon",
+      "pct": 36,
+      "count": 26
+    },
+    {
+      "label": "Wool & tweed tailoring",
+      "pct": 32,
+      "count": 23
+    },
+    {
+      "label": "Knit & crochet",
+      "pct": 17,
+      "count": 12
+    },
+    {
+      "label": "Leather & fur",
+      "pct": 7,
+      "count": 5
+    },
+    {
+      "label": "Tulle & organza",
+      "pct": 4,
+      "count": 3
+    },
+    {
+      "label": "Feathers, fringe & petals",
+      "pct": 4,
+      "count": 3
+    }
+  ],
+  "other": [
+    {
+      "label": "Scarf worn long or as a tie",
+      "pct": 24,
+      "count": 17
+    },
+    {
+      "label": "Ruffles, tiers or petals",
+      "pct": 21,
+      "count": 15
+    },
+    {
+      "label": "Menswear looks",
+      "pct": 18,
+      "count": 13
+    },
+    {
+      "label": "Mini length (skirt, dress or shorts)",
+      "pct": 15,
+      "count": 11
+    },
+    {
+      "label": "Fringe (scarf, bag or hem)",
+      "pct": 12,
+      "count": 9
+    },
+    {
+      "label": "Peplum or bar jacket",
+      "pct": 10,
+      "count": 7
+    },
+    {
+      "label": "Pinstripe",
+      "pct": 7,
+      "count": 5
+    },
+    {
+      "label": "Jeans",
+      "pct": 6,
+      "count": 4
+    },
+    {
+      "label": "Neutrals (white, black, grey, brown)",
+      "pct": 69,
+      "count": 50
+    }
+  ],
+  "trends": [
+    {
+      "label": "Scarves worn long or as a tie",
+      "pct": 24,
+      "count": 17,
+      "reading": "one look in four has one"
+    },
+    {
+      "label": "Ruffles, tiers and petals",
+      "pct": 21,
+      "count": 15,
+      "reading": "the soft side, on lapels, hems and hips"
+    },
+    {
+      "label": "Long coats",
+      "pct": 20,
+      "count": 14,
+      "reading": "the coat is the whole look"
+    },
+    {
+      "label": "Mini length",
+      "pct": 15,
+      "count": 11,
+      "reading": "short under a jacket"
+    },
+    {
+      "label": "Fringe",
+      "pct": 12,
+      "count": 9,
+      "reading": "on scarves, bags and hems"
+    },
+    {
+      "label": "Peplum and bar jackets",
+      "pct": 10,
+      "count": 7,
+      "reading": "the Dior waist, still there"
+    }
+  ],
+  "codes": [
+    "the long coat as the base",
+    "the scarf as the signature",
+    "ruffles and petals as the softness"
+  ],
+  "notes": "72 looks from 8 Vogue Runway app screenshots (IMG_0628 to IMG_0635). Order follows the screenshot numbers and times: four 18-look blocks split by ad banners, each block joined by its half-cut rows. Block order and whether more looks follow the last ad can't be checked. Location not shown in the screenshots. Colour, formula and fabric are one dominant read per look from thumbnails."
+}
