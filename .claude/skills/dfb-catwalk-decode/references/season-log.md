@@ -137,6 +137,16 @@ Update this file after every decode: brand line, trackers, pending list.
 - Runway order reconstructed from partial rows in four blocks split by ad banners plus the 3-look finale; block order and rows hidden by ads can't be checked. "Tweed skirt suit" and "Non-tweed jacket + skirt set" carry `keep: true` so Canva shows the formula next to the fabric.
 - Decode in `examples/chanel-mda-2027.json`, look log in `exports/mda27/chanel-mda-2027-decode.md`. Canva `DAHcqj-u8_E` (saved 3 Dec 2026, photos on pages 3 and 4 grouped two per row; cover photos still empty).
 
+#### Dior Pre-Fall 2027 (Jonathan Anderson): commercial RTW, pre-fall co-ed, 72 looks
+- Separate collection from Dior SS27 below. Don't merge. Location not shown in the screenshots and no press coverage found (searches only returned Cruise 2027 and SS27).
+- **Palette:** white/cream 28, black/navy 21, grey 14, print & polka dot 9, green/olive 7, brown/khaki/beige 7, pink/lilac 7, red 4, pale blue 3 (counts 20, 15, 10, 7, 5, 5, 5, 3, 2). Neutrals 69% (50/72).
+- **Silhouette:** long coat as the whole look 20, jacket + long or flounce skirt 17, fluid maxi dress 15, tiered tulle or petal dress 11, jacket + mini skirt or shorts 11, knit + trouser or skirt 8, menswear jacket + jeans or trouser 8, satin blouse + draped skirt 6, shirt + scarf tie + trouser 4.
+- **Material:** silk/satin/chiffon 36, wool & tweed tailoring 32, knit & crochet 17, leather & fur 7, tulle & organza 4, feathers/fringe/petals 4.
+- **Other:** scarf worn long or as a tie 24% (17), ruffles/tiers/petals 21% (15), menswear looks 18% (13), mini length 15% (11), fringe 12% (9), peplum or bar jacket 10% (7), pinstripe 7% (5), jeans 6% (4).
+- **The codes are:** the long coat as the base, the scarf as the signature, ruffles and petals as the softness.
+- Four screenshot blocks of 18 looks each, ordered by screenshot. Block order and any looks after the last ad can't be checked.
+- Decode in `examples/dior-pre-fall-2027.json`, look log in `exports/pf27/dior-pre-fall-2027-decode.md`. Canva `DAHcyUClt00` (edits staged 5 Dec 2026, not yet committed).
+
 #### ⚠️ Dior SS27: two versions exist. Reconcile before posting.
 - **Set A** (the charts were built on this):
   - Silhouette: jacket + mini 25, dress 24, jacket + trouser 16, blouse + full skirt 13, long coat 11, jacket + long skirt 6, blouse + trouser 5.
@@ -175,7 +185,7 @@ Prada 82 · Gucci 28 · Valentino 25 · Jil Sander 18 · Fendi 16 · Moschino 15
 - Open question: Saint Laurent (~60%) and Chanel (52%) are knee-to-midi pencil skirts, not true midis. Carmen decides whether it counts. Until she does, chart it separately or footnote it.
 
 ### Single tonal family (% of looks in one colour family)
-Saint Laurent 79 (metallic: gold + bronze) · Ferragamo 50 (brown) · Fendi 42 (black) · Balenciaga 37 (black) · Chloé 37 (white) · Isabel Marant 34 (white) · Celine 38 (black) · Mugler 39 (black) · Chanel Resort 2027 29 (black) · Chanel Métiers d'Art 2027 28 (black)
+Saint Laurent 79 (metallic: gold + bronze) · Ferragamo 50 (brown) · Fendi 42 (black) · Balenciaga 37 (black) · Chloé 37 (white) · Isabel Marant 34 (white) · Celine 38 (black) · Mugler 39 (black) · Chanel Resort 2027 29 (black) · Chanel Métiers d'Art 2027 28 (black) · Dior Pre-Fall 2027 28 (white)
 
 ## Pending
 - **Balmain:** needs screenshots. The Canva template shows Balmain numbers, but the handover lists Balmain as pending. Ask Carmen whether those numbers are real before using them anywhere.
