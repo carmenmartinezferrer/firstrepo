@@ -145,7 +145,7 @@ Update this file after every decode: brand line, trackers, pending list.
 - **Other:** scarf worn long or as a tie 24% (17), ruffles/tiers/petals 21% (15), menswear looks 18% (13), mini length 15% (11), fringe 12% (9), peplum or bar jacket 10% (7), pinstripe 7% (5), jeans 6% (4).
 - **The codes are:** the long coat as the base, the scarf as the signature, ruffles and petals as the softness.
 - Four screenshot blocks of 18 looks each, ordered by screenshot. Block order and any looks after the last ad can't be checked.
-- Decode in `examples/dior-pre-fall-2027.json`, look log in `exports/pf27/dior-pre-fall-2027-decode.md`. Canva `DAHcyUClt00` (edits staged 5 Dec 2026, not yet committed).
+- Decode in `examples/dior-pre-fall-2027.json`, look log in `exports/pf27/dior-pre-fall-2027-decode.md`. Canva `DAHcyUClt00` (saved 5 Dec 2026, all 6 pages).
 
 #### ⚠️ Dior SS27: two versions exist. Reconcile before posting.
 - **Set A** (the charts were built on this):
