@@ -90,9 +90,9 @@ def bubbles(c):
     s = f'<circle cx="{cx}" cy="{cy}" r="{R}" fill="{big.get("colour", PINK)}"/>'
     dy = 0
     if big.get("image"):
-        uri, ar = _img(big["image"]); ih = 120; iw = ih * ar
-        if iw > 220: iw = 220; ih = iw / ar
-        s += f'<image href="{uri}" x="{cx-iw/2:.1f}" y="{cy-40-ih:.1f}" width="{iw:.1f}" height="{ih:.1f}"/>'; dy = 40
+        uri, ar = _img(big["image"]); ih = 105; iw = ih * ar
+        if iw > 170: iw = 170; ih = iw / ar
+        s += f'<image href="{uri}" x="{cx-iw/2:.1f}" y="{cy-25-ih:.1f}" width="{iw:.1f}" height="{ih:.1f}"/>'; dy = 40
     s += f'<text x="{cx}" y="{cy-8+dy}" text-anchor="middle" class="big">{round(big["multiple"])}x</text><text x="{cx}" y="{cy+30+dy}" text-anchor="middle" class="n w">{big["name"]}</text><text x="{cx}" y="{cy+54+dy}" text-anchor="middle" class="n w">{big["change"]}</text><text x="{cx}" y="{cy+76+dy}" text-anchor="middle" class="v w">{big["volume"]}</text>'
     angles = [-32, 14, 58, -70, 95]
     for o, a in zip(it[1:], angles):
@@ -101,7 +101,7 @@ def bubbles(c):
         lx = x + r + 12
         s += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{o.get("colour", PINK)}"/>'
         if o.get("image"):
-            uri, ar = _img(o["image"]); ih = 70; iw = ih * ar
+            uri, ar = _img(o["image"]); ih = 80; iw = ih * ar
             s += f'<image href="{uri}" x="{lx:.1f}" y="{y-ih/2:.1f}" width="{iw:.1f}" height="{ih:.1f}"/>'; lx += iw + 12
         s += f'<text x="{lx:.1f}" y="{y-6:.1f}" class="n">{o["name"]}, {o["change"]}</text><text x="{lx:.1f}" y="{y+16:.1f}" class="v">{o["volume"]}</text>'
     return page(c["title"], c["subtitle"], "", f'<svg viewBox="0 0 900 500" width="900" height="500">{s}</svg>', c["note"], c["source"])

@@ -713,13 +713,15 @@
     "name": "Chanel Maxi Flap",
     "change": "up 2,285%",
     "volume": "about 11,000 a week",
-    "multiple": 23.854
+    "multiple": 23.854,
+    "image": "bags/maxiflap.png"
    },
    {
     "name": "Chanel 25",
     "change": "up 59%",
     "volume": "about 43,000 a week",
-    "multiple": 1.585
+    "multiple": 1.585,
+    "image": "bags/chanel25.png"
    },
    {
     "name": "Chanel bag",
