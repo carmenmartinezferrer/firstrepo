@@ -1,0 +1,98 @@
+"""DFB Substack post charts (Chanel post, 4 Dec 2026, Carmen-approved look).
+
+Three chart types, all on a white background, sentence-case DM Serif Display titles,
+Century Gothic (Questrial fallback) labels in #222, pink #D6447A for the lead, black #111114
+for the comparison, a subtitle that states the unit, a one-line chart note and a source line.
+No em or en dashes, no decimal percentages.
+
+Usage:
+    python dfb_post_charts.py spec.json outdir/      # writes one .html per chart
+    node render.js outdir/                           # writes the .png files (2x)
+
+spec.json is a list of charts. Kinds:
+
+  {"kind": "line", "name": "chart-1", "title": "...", "subtitle": "...", "note": "...", "source": "...",
+   "lead_name": "Chanel", "compare_name": "Dior",
+   "weeks": ["2024-12-01", ...], "lead": [61, ...], "compare": [78, ...],
+   "smooth": 5,                      # centred moving average in weeks (1 = none), say so in the subtitle
+   "marks": [["2024-12-08", "Blazy named"], ...]}   # vertical dashed event lines
+   Both series must come from ONE Google Trends comparison (same 0 to 100 scale).
+   Compute the note's numbers from the raw weekly data, never from the smoothed line.
+
+  {"kind": "bubbles", "name": "chart-3", "title": "...", "subtitle": "...", "note": "...", "source": "...",
+   "items": [{"name": "Chanel Maxi Flap", "change": "up 2,285%", "volume": "about 11,000 a week",
+              "multiple": 23.85, "colour": "#D6447A"}, ...]}
+   Bubble AREA is proportional to "multiple" (this year / last year). The first item is the big
+   centre bubble, the others cluster around it at uneven angles (Carmen: "messy, like a bubble chart").
+
+  {"kind": "bars", "name": "chart-4", "title": "...", "subtitle": "...", "note": "...", "source": "...",
+   "bars": [{"label": "2024", "sub": "full year", "value": -4}, ...]}
+   Positive bars pink, negative bars black with the value written inside ("down 4%").
+"""
+import json, math, sys, datetime, os
+
+PINK, BLACK, INK = "#D6447A", "#111114", "#222"
+
+def page(title, subtitle, legend, svg, note, source):
+    return f'''<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Questrial&display=swap" rel="stylesheet">
+<style>body{{margin:0;background:#fff}} #c{{width:960px;background:#fff;padding:34px 30px 26px;box-sizing:border-box;font-family:"Century Gothic",Questrial,sans-serif;color:{INK}}}
+h1{{font-family:"DM Serif Display",serif;font-weight:400;font-size:34px;margin:0 0 6px}} .sub{{font-size:15px;margin:0 0 14px}}
+.leg{{font-size:15px;font-weight:500;margin:0 0 4px}} .dot{{display:inline-block;width:12px;height:12px;border-radius:6px;margin:0 6px 0 0;vertical-align:-1px}}
+svg text{{font-family:"Century Gothic",Questrial,sans-serif;fill:{INK}}} .lab{{font-size:12px}} .mark{{font-size:11.5px;font-weight:500}}
+.n{{font-size:17px;font-weight:500}} .v{{font-size:13px}} .val{{font-size:22px;font-weight:500}} .blab{{font-size:16px;font-weight:500}} .bsub{{font-size:13px}}
+.big{{font-family:"DM Serif Display",serif!important;font-size:44px;fill:#fff!important}} .w{{fill:#fff!important}}
+.note{{font-size:15px;font-weight:500;margin:10px 0 0}} .src{{font-size:11px;margin-top:8px;color:#555}}</style></head><body><div id="c">
+<h1>{title}</h1><p class="sub">{subtitle}</p>{legend}{svg}<p class="note">{note}</p><p class="src">{source}</p></div></body></html>'''
+
+def line(c):
+    W = [datetime.date.fromisoformat(w) for w in c["weeks"]]; n = len(W); k = c.get("smooth", 1) // 2
+    def sm(L): return [sum(L[max(0, i-k):i+k+1]) / len(L[max(0, i-k):i+k+1]) for i in range(n)]
+    x0, x1, y0, y1 = 56, 860, 40, 300
+    xp = lambda i: x0 + i / (n - 1) * (x1 - x0); yp = lambda v: y1 - v / 100 * (y1 - y0)
+    def path(L):
+        P = [(xp(i), yp(v)) for i, v in enumerate(sm(L))]; d = f"M{P[0][0]:.1f},{P[0][1]:.1f}"
+        for i in range(n - 1):
+            p0, p1, p2, p3 = P[max(i-1, 0)], P[i], P[i+1], P[min(i+2, n-1)]
+            d += f" C{p1[0]+(p2[0]-p0[0])/6:.1f},{p1[1]+(p2[1]-p0[1])/6:.1f} {p2[0]-(p3[0]-p1[0])/6:.1f},{p2[1]-(p3[1]-p1[1])/6:.1f} {p2[0]:.1f},{p2[1]:.1f}"
+        return d
+    s = "".join(f'<line x1="{x0}" y1="{yp(v)}" x2="{x1}" y2="{yp(v)}" stroke="#D9D6D1" stroke-dasharray="2,3"/><text x="{x0-8}" y="{yp(v)+4}" text-anchor="end" class="lab">{v}</text>' for v in (0, 50, 100))
+    for j, (d, lab) in enumerate(c.get("marks", [])):
+        dd = datetime.date.fromisoformat(d); i = min(range(n), key=lambda q: abs((W[q]-dd).days)); yy = 30 if j % 2 == 0 else 16
+        s += f'<line x1="{xp(i):.1f}" y1="{yy+4}" x2="{xp(i):.1f}" y2="{y1}" stroke="#999" stroke-dasharray="3,3"/><text x="{xp(i):.1f}" y="{yy}" text-anchor="middle" class="mark">{lab}</text>'
+    s += f'<path d="{path(c["compare"])}" fill="none" stroke="{BLACK}" stroke-width="2.2"/><path d="{path(c["lead"])}" fill="none" stroke="{PINK}" stroke-width="3"/>'
+    seen = set(); ticks = []
+    for i, w in enumerate(W):
+        if (w.year, w.month) not in seen: seen.add((w.year, w.month)); ticks.append((i, w))
+    for i, w in ticks[::3]:
+        s += f'<text x="{xp(i):.1f}" y="322" text-anchor="middle" class="lab">{w.strftime("%b")} ’{w.strftime("%y")}</text>'
+    leg = f'<p class="leg"><span class="dot" style="background:{PINK}"></span>{c["lead_name"]} &nbsp;&nbsp; <span class="dot" style="background:{BLACK}"></span>{c["compare_name"]}</p>'
+    return page(c["title"], c["subtitle"], leg, f'<svg viewBox="0 0 900 340" width="900" height="340">{s}</svg>', c["note"], c["source"])
+
+def bubbles(c):
+    it = c["items"]; R = 175; cx, cy = 300, 250; big = it[0]
+    s = f'<circle cx="{cx}" cy="{cy}" r="{R}" fill="{big.get("colour", PINK)}"/>'
+    s += f'<text x="{cx}" y="{cy-8}" text-anchor="middle" class="big">{round(big["multiple"])}x</text><text x="{cx}" y="{cy+30}" text-anchor="middle" class="n w">{big["name"]}</text><text x="{cx}" y="{cy+54}" text-anchor="middle" class="n w">{big["change"]}</text><text x="{cx}" y="{cy+76}" text-anchor="middle" class="v w">{big["volume"]}</text>'
+    angles = [-32, 14, 58, -70, 95]
+    for o, a in zip(it[1:], angles):
+        r = R * math.sqrt(o["multiple"] / big["multiple"]); d = R + r + 5; t = math.radians(a)
+        x, y = cx + d * math.cos(t), cy + d * math.sin(t)
+        s += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{o.get("colour", PINK)}"/><text x="{x+r+12:.1f}" y="{y-6:.1f}" class="n">{o["name"]}, {o["change"]}</text><text x="{x+r+12:.1f}" y="{y+16:.1f}" class="v">{o["volume"]}</text>'
+    return page(c["title"], c["subtitle"], "", f'<svg viewBox="0 0 900 500" width="900" height="500">{s}</svg>', c["note"], c["source"])
+
+def bars(c):
+    b = c["bars"]; base = 190; sc = 9; bw = 150; xs = [170 + i * (560 / max(1, len(b) - 1)) for i in range(len(b))]
+    s = f'<line x1="40" y1="{base}" x2="860" y2="{base}" stroke="{INK}"/>'
+    for o, x in zip(b, xs):
+        v = o["value"]; h = abs(v) * sc; y = base - h if v > 0 else base
+        s += f'<rect x="{x-bw/2}" y="{y}" width="{bw}" height="{h}" fill="{PINK if v > 0 else BLACK}"/>'
+        s += (f'<text x="{x}" y="{y-12}" text-anchor="middle" class="val">+{v}%</text>' if v > 0 else f'<text x="{x}" y="{y+h/2+8}" text-anchor="middle" class="val w">down {abs(v)}%</text>')
+        s += f'<text x="{x}" y="{base+72}" text-anchor="middle" class="blab">{o["label"]}</text><text x="{x}" y="{base+92}" text-anchor="middle" class="bsub">{o.get("sub","")}</text>'
+    return page(c["title"], c["subtitle"], "", f'<svg viewBox="0 0 900 340" width="900" height="340">{s}</svg>', c["note"], c["source"])
+
+if __name__ == "__main__":
+    spec, out = json.load(open(sys.argv[1])), sys.argv[2]; os.makedirs(out, exist_ok=True)
+    for c in spec:
+        html = {"line": line, "bubbles": bubbles, "bars": bars}[c["kind"]](c)
+        assert "–" not in html and "—" not in html, "no en or em dashes"
+        open(os.path.join(out, c["name"] + ".html"), "w").write(html); print("wrote", c["name"])

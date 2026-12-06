@@ -92,6 +92,8 @@ You don't need to name the skill. It loads when your message matches. Naming it 
   - "Edit my draft, keep my wording, just fix what's unclear."
   - "Behind The Data Fashion Brief this week: how I got into fashion data. Article, Reel and carousel."
   - "What should I call this post? Three options and a subtitle."
+  - "Do the charts for this post" (after the text is approved: line, bubble or bar charts, white background, saved to the post pack folder; builder in `dfb-substack/scripts/charts`).
+- **Every post ends** with your closing block from the 30/11 shifts post ("thanks for being part of The Data Fashion Brief…"): the post pack marks it `[DFB ENDING]` and DFB Publisher copies it word for word.
 - **You get:** post (title, subtitle, body, sign-off), title alternatives, things to check, 1 to 3 illustration ideas. Behind DFB = article + Reel + 6 to 8 slide carousel.
 - **Rules it enforces:** never names your current employer or university, no invented numbers, British spelling.
 

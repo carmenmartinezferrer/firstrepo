@@ -73,6 +73,23 @@ Visual style: her own photos (desk, laptop, London, runway screenshots, outfits)
 
 Give the carousel as a slide-by-slide table (slide, on-slide text, visual), then the caption.
 
+## 7. Charts (approved on the Chanel post, 4 Dec 2026)
+
+Once the text is approved, build the post's charts with `scripts/charts/dfb_post_charts.py` (spec in its
+docstring, worked example in `scripts/charts/example_chanel_spec.json`), then `node scripts/charts/render.js
+<outdir>` for the 2x PNGs that go in the post pack folder as chart-1.png, chart-2.png and so on.
+
+- **line**: two series from ONE Google Trends comparison on the same 0 to 100 scale, pink lead, black
+  comparison, smoothed as a 5-week average with curved lines (say so in the subtitle), launch marks as
+  dashed vertical lines. The chart note's numbers come from the raw weekly data, never the smoothed line.
+- **bubbles**: a cluster with one big bubble and smaller ones around it at uneven angles, bubble area =
+  this year's searches as a multiple of last year's, each labelled with its change and weekly volume.
+- **bars**: growth by period, positive pink, negative black with "down N%" inside.
+
+Carmen's settled look: white background (not off-white), sentence-case DM Serif Display titles, Century
+Gothic labels in #222, a subtitle that states the unit, a one-line note with the finding, a source line.
+Never name Trendalytics on a chart ("Google search data" or "my own search analysis").
+
 ## Reference patterns (from the Reference library)
 
 **Titles, subtitles, openings, endings and tags follow `.claude/skills/dfb-substack/references/writers-patterns.md`**

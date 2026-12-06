@@ -58,9 +58,14 @@ dots` and `--style dots_bars` rebuild them. Never use another writer's breaker d
 
 ## The DFB ending
 
-Carmen wants every post to end like her own post at
-https://substack.com/@thedatafashionbrief/p-227064404 (5 shifts #30/11). That post is paywalled to
-Claude's reader, so the ending text is still to be pasted in here: **[TO ADD: Carmen's ending]**. Until
-then, use the it's critical. shape in DFB words: a named closing H2, a bulleted "here's how you can help
-me" (forward it, tell me in the comments one specific thing, read the related post), a one-line sign-off
-in Carmen's voice, the subscribe button.
+Carmen wants **every post** to end with the same closing block as her own post
+https://substack.com/home/post/p-227064404 (5 shifts #30/11): the "thanks for being part of The Data
+Fashion Brief" part (confirmed by Carmen, 6 Dec 2026). That post is paywalled to Claude's reader, so the
+exact text isn't stored here yet: **[TO ADD: paste the closing block here]**.
+
+Until it's pasted here:
+- In the post pack, end the body with the marker `[DFB ENDING: copy the closing block from
+  https://substack.com/home/post/p-227064404 word for word]`, after the comment question and before the
+  sources list.
+- DFB Publisher (Grok, logged in to Substack) copies that block exactly, with its formatting and
+  buttons, into every draft it builds. Claude never rewrites or invents that ending.
