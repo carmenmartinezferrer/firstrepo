@@ -82,8 +82,9 @@ docstring, worked example in `scripts/charts/example_chanel_spec.json`), then `n
 - **line**: two series from ONE Google Trends comparison on the same 0 to 100 scale, pink lead, black
   comparison, smoothed as a 5-week average with curved lines (say so in the subtitle), launch marks as
   dashed vertical lines. The chart note's numbers come from the raw weekly data, never the smoothed line.
-- **bubbles**: a cluster with one big bubble and smaller ones around it at uneven angles, bubble area = Optional `"image"` per item: a background-free PNG from `scripts/charts/cutout.py` (product shot on a plain background); the lead bag sits inside its bubble, the others beside theirs.
+- **bubbles**: a cluster with one big bubble and smaller ones around it at uneven angles, bubble area =
   this year's searches as a multiple of last year's, each labelled with its change and weekly volume.
+  Optional `"image"` per item: a background-free PNG from `scripts/charts/cutout.py` (product shot on a plain background); the lead bag sits inside its bubble, the others beside theirs.
 - **bars**: growth by period or by group, positive pink, negative black with "down N%" inside. Give context bars `"colour": "#111114"` so only the lead bar is pink; the scale fits the tallest bar.
 - **timeline**: dated events on one axis, the lead brand above in pink, other brands below in black, context (a term being coined) in grey. Use `level` and `anchor` to stagger labels that sit close together. Never label a brand as humanwashing (or any loaded term) unless a named source says so: show the evidence instead, e.g. "62% of posts negative".
 
