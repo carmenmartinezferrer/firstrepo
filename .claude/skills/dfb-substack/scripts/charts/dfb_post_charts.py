@@ -88,14 +88,16 @@ def bubbles(c):
     return page(c["title"], c["subtitle"], "", f'<svg viewBox="0 0 900 500" width="900" height="500">{s}</svg>', c["note"], c["source"])
 
 def bars(c):
-    b = c["bars"]; base = 190; sc = 9; bw = 150; xs = [170 + i * (560 / max(1, len(b) - 1)) for i in range(len(b))]
+    """Optional per bar: "colour" (e.g. black for context bars next to a pink lead). Scale fits the tallest bar."""
+    b = c["bars"]; base = 190; sc = min(9, 150 / max(abs(o["value"]) for o in b)); bw = 150; xs = [170 + i * (560 / max(1, len(b) - 1)) for i in range(len(b))]
     s = f'<line x1="40" y1="{base}" x2="860" y2="{base}" stroke="{INK}"/>'
+    gap = 72 if any(o["value"] < 0 for o in b) else 38
     for o, x in zip(b, xs):
         v = o["value"]; h = abs(v) * sc; y = base - h if v > 0 else base
-        s += f'<rect x="{x-bw/2}" y="{y}" width="{bw}" height="{h}" fill="{PINK if v > 0 else BLACK}"/>'
+        s += f'<rect x="{x-bw/2}" y="{y}" width="{bw}" height="{h}" fill="{o.get("colour", PINK if v > 0 else BLACK)}"/>'
         s += (f'<text x="{x}" y="{y-12}" text-anchor="middle" class="val">+{v}%</text>' if v > 0 else f'<text x="{x}" y="{y+h/2+8}" text-anchor="middle" class="val w">down {abs(v)}%</text>')
-        s += f'<text x="{x}" y="{base+72}" text-anchor="middle" class="blab">{o["label"]}</text><text x="{x}" y="{base+92}" text-anchor="middle" class="bsub">{o.get("sub","")}</text>'
-    return page(c["title"], c["subtitle"], "", f'<svg viewBox="0 0 900 340" width="900" height="340">{s}</svg>', c["note"], c["source"])
+        s += f'<text x="{x}" y="{base+gap}" text-anchor="middle" class="blab">{o["label"]}</text><text x="{x}" y="{base+gap+20}" text-anchor="middle" class="bsub">{o.get("sub","")}</text>'
+    return page(c["title"], c["subtitle"], "", f'<svg viewBox="0 0 900 {base+gap+40}" width="900" height="{base+gap+40}">{s}</svg>', c["note"], c["source"])
 
 def timeline(c):
     """Events on one horizontal axis: lead brand above (pink), others below (black, or grey for context).

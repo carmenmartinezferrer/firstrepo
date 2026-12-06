@@ -833,5 +833,32 @@
     "anchor": "end"
    }
   ]
+ },
+ {
+  "kind": "bars",
+  "name": "chart-6",
+  "title": "Grown-ups are buying toys again",
+  "subtitle": "US toy sales, January to June 2026, % change in dollar sales on the same months of 2025",
+  "note": "Adults were the biggest contributor to the toy industry's growth, and adult-only households made 55% of all US toy sales",
+  "source": "Source: Circana, US toy industry first half 2026, via Retail Dive and eMarketer. The Data Fashion Brief",
+  "bars": [
+   {
+    "label": "All toys",
+    "sub": "whole US market",
+    "value": 17,
+    "colour": "#111114"
+   },
+   {
+    "label": "Adults",
+    "sub": "bought for ages 18 and over",
+    "value": 25
+   },
+   {
+    "label": "Teens",
+    "sub": "bought for ages 12 to 17",
+    "value": 33,
+    "colour": "#111114"
+   }
+  ]
  }
 ]
