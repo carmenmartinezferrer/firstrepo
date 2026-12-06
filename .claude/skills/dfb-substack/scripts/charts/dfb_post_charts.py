@@ -28,6 +28,13 @@ spec.json is a list of charts. Kinds:
   {"kind": "bars", "name": "chart-4", "title": "...", "subtitle": "...", "note": "...", "source": "...",
    "bars": [{"label": "2024", "sub": "full year", "value": -4}, ...]}
    Positive bars pink, negative bars black with the value written inside ("down 4%").
+
+  {"kind": "timeline", "name": "chart-5", "title": "...", "subtitle": "...", "note": "...", "source": "...",
+   "lead_name": "Chanel", "compare_name": "Other brands", "start": "2025-11-15", "end": "2026-12-15",
+   "events": [{"date": "2025-12-02", "side": "above", "label": "...", "sub": "...", "level": 0}, ...]}
+   Lead brand above the line in pink, others below in black (grey "#999" for context like a word being
+   coined). Never label a brand as humanwashing unless a source shows it: say what happened (a backlash,
+   doubts about AI) and cite it.
 """
 import json, math, sys, datetime, os
 
@@ -90,9 +97,34 @@ def bars(c):
         s += f'<text x="{x}" y="{base+72}" text-anchor="middle" class="blab">{o["label"]}</text><text x="{x}" y="{base+92}" text-anchor="middle" class="bsub">{o.get("sub","")}</text>'
     return page(c["title"], c["subtitle"], "", f'<svg viewBox="0 0 900 340" width="900" height="340">{s}</svg>', c["note"], c["source"])
 
+def timeline(c):
+    """Events on one horizontal axis: lead brand above (pink), others below (black, or grey for context).
+    Each event: {"date": "2025-12-02", "side": "above"|"below", "label": "...", "sub": "...", "colour": optional,
+    "level": 0|1|2 to stagger labels that sit close together, "anchor": optional start|middle|end}.
+    Below-side connectors start under the month labels so they never cross them."""
+    d0 = datetime.date.fromisoformat(c["start"]); d1 = datetime.date.fromisoformat(c["end"])
+    x0, x1, ym = 40, 860, 185; span = (d1 - d0).days
+    xp = lambda d: x0 + (datetime.date.fromisoformat(d) - d0).days / span * (x1 - x0)
+    s = f'<line x1="{x0}" y1="{ym}" x2="{x1}" y2="{ym}" stroke="{INK}" stroke-width="1.5"/>'
+    m = d0.replace(day=1)
+    while m <= d1:
+        x = xp(m.isoformat())
+        if x >= x0: s += f'<line x1="{x:.1f}" y1="{ym-5}" x2="{x:.1f}" y2="{ym+5}" stroke="{INK}"/><text x="{x:.1f}" y="{ym+22}" text-anchor="middle" class="lab">{m.strftime("%b")} \u2019{m.strftime("%y")}</text>'
+        m = (m.replace(day=28) + datetime.timedelta(days=4)).replace(day=1)
+    for e in c["events"]:
+        x = xp(e["date"]); up = e["side"] == "above"; lv = e.get("level", 0)
+        col = e.get("colour", PINK if up else BLACK)
+        ty = ym - 70 - lv * 55 if up else ym + 75 + lv * 55
+        s += f'<line x1="{x:.1f}" y1="{ym if up else ym + 32}" x2="{x:.1f}" y2="{ty + (14 if up else -30)}" stroke="{col}" stroke-dasharray="2,3"/><circle cx="{x:.1f}" cy="{ym}" r="7" fill="{col}"/>'
+        anchor = e.get("anchor") or ("start" if x < 120 else ("end" if x > 780 else "middle"))
+        s += f'<text x="{x:.1f}" y="{ty-10 if up else ty}" text-anchor="{anchor}" class="n">{e["label"]}</text><text x="{x:.1f}" y="{ty+8 if up else ty+18}" text-anchor="{anchor}" class="v">{e.get("sub","")}</text>'
+    h = max([ym + 75 + e.get("level", 0) * 55 + 30 for e in c["events"] if e["side"] == "below"] + [ym + 40])
+    leg = f'<p class="leg"><span class="dot" style="background:{PINK}"></span>{c["lead_name"]} &nbsp;&nbsp; <span class="dot" style="background:{BLACK}"></span>{c["compare_name"]}</p>'
+    return page(c["title"], c["subtitle"], leg, f'<svg viewBox="0 0 900 {h}" width="900" height="{h}">{s}</svg>', c["note"], c["source"])
+
 if __name__ == "__main__":
     spec, out = json.load(open(sys.argv[1])), sys.argv[2]; os.makedirs(out, exist_ok=True)
     for c in spec:
-        html = {"line": line, "bubbles": bubbles, "bars": bars}[c["kind"]](c)
+        html = {"line": line, "bubbles": bubbles, "bars": bars, "timeline": timeline}[c["kind"]](c)
         assert "–" not in html and "—" not in html, "no en or em dashes"
         open(os.path.join(out, c["name"] + ".html"), "w").write(html); print("wrote", c["name"])

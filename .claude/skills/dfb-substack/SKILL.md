@@ -85,6 +85,7 @@ docstring, worked example in `scripts/charts/example_chanel_spec.json`), then `n
 - **bubbles**: a cluster with one big bubble and smaller ones around it at uneven angles, bubble area =
   this year's searches as a multiple of last year's, each labelled with its change and weekly volume.
 - **bars**: growth by period, positive pink, negative black with "down N%" inside.
+- **timeline**: dated events on one axis, the lead brand above in pink, other brands below in black, context (a term being coined) in grey. Use `level` and `anchor` to stagger labels that sit close together. Never label a brand as humanwashing (or any loaded term) unless a named source says so: show the evidence instead, e.g. "62% of posts negative".
 
 Carmen's settled look: white background (not off-white), sentence-case DM Serif Display titles, Century
 Gothic labels in #222, a subtitle that states the unit, a one-line note with the finding, a source line.
