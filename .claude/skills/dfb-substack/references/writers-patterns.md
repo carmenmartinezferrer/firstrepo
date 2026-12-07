@@ -11,6 +11,12 @@ format, the top 10 for what sells.
 Borrow **structure, titles, subtitles, tags and endings, never wording**. Carmen's voice and the CLAUDE.md
 non-negotiables (no fragments, no dashes, sourced numbers) still win over any pattern here.
 
+
+**Show it (Carmen, 7 Dec 2026).** Every draft that uses this file ends with a short **Patterns used** note
+for Carmen only (not for pasting): which title shape, subtitle style, opening, structure, ending and tag
+approach it took from here, in one line each, with the writer or post it comes from. That's how she can
+check the research is being applied. Reels have the same thing as the **Brain note** (dfb-reels).
+
 ## Titles
 
 Pick one of these shapes, and keep CLAUDE.md's rule that two connected clauses beat abstract labels:
