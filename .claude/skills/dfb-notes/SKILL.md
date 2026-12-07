@@ -115,6 +115,23 @@ New facts Carmen gives go here, dated, so every Sunday run has them.
 - Paid posts (monthly trends, brand strategy) get a Note that teases the free part only.
 - Grok posts only rows marked Yes, at the time in the row, and writes the Note link back.
 
+## Learning from the best Notes every week (Carmen, 7 Dec 2026)
+
+Every week the Notes style is checked against what actually works, Carmen's own and other people's.
+- **Other people's Notes:** Grok's DFB Scout fills the **Notes swipe file** sheet (DFB > Inbox,
+  `1Oe59lXdtds_ODVNmqd_7eDhWF1ym5LTA13tGpU3bVAw`) every Saturday with the week's 15 most successful Notes:
+  10 from fashion, beauty, business and careers writers, 5 from anywhere on Substack. Likes, restacks,
+  replies, type, length, first line, why it worked and structure.
+- **Carmen's Notes:** the Substack Notes history sheet (likes, restacks, replies, new subscribers).
+- **Every Sunday** the growth run compares them and writes what's new into "Weekly learnings" below:
+  hook shapes, lengths, formats, times and topics that worked or flopped, with links and the week. The
+  next week's Notes use them straight away. Rows Carmen marks Yes in the swipe file count double.
+- Borrow shapes, never wording: no phrase of 3 or more words copied from another writer's Note.
+
+### Weekly learnings
+
+- (first update Sunday 13 Dec 2026)
+
 ## Reference patterns (from the Reference library)
 
 Grok's Reference library sheet (DFB > Inbox) collects best-selling Substacks. When a Notes pattern there is
