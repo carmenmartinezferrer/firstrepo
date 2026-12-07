@@ -88,6 +88,30 @@ When to post, Strategy, Data Sources). Build it as .xlsx with openpyxl and uploa
 connector with conversion to a Google Sheet; the Sheets connector can edit it in place only when it is
 signed in to the DFB Gmail.
 
+## Audience insights (what readers want, Carmen, 7 Dec 2026)
+
+Carmen wants content based on what people actually ask for, not guesses.
+
+**Collecting (Grok, DFB Publisher, logged into Meta Business Suite and Substack).** The Instagram API token
+returns comment and DM text empty, so Claude can't read them. Grok fills the **Reader voice** sheet
+(`1UBs1sD-a_IuJmg7Gbjx9e0U9_C4d7LK0dVjIWU8WwSg`): a one-off backfill of all Instagram DMs and comments and all
+Substack comments, Chat and messages since the account started, then every Saturday. One row per genuine
+question, feedback or request, with the post it was on. No names, handles, emails or links that show one.
+
+**Analysing (Claude).** Weekly in the Sunday growth run (light: new rows, top themes, ideas for next week),
+and in full in every DFB Analyst run. Write a tab **Audience insights** in the Reader voice sheet:
+1. **What readers ask for**: themes ranked by how many people raised them (Times asked), split Gen Z and
+   Millennials, with the newest examples.
+2. **Questions we haven't answered**: each one with a content idea (Note, carousel, Reel or article).
+3. **Feedback to act on**: corrections and pushback (e.g. Google searches aren't sales), and what to change.
+4. **What each 5 shifts slide earned**: Instagram gives no per-slide numbers, so use the proxies: comments
+   and DMs naming a shift, Substack comments on each shift, and how each shift's Note performed (likes,
+   restacks, new subscribers from the Notes history sheet). Rank the shifts and flag the ones worth an
+   article or a Reel.
+5. **Best posts and why**: top posts by follows, saves and comments, with what readers said about them.
+
+Every claim cites the rows it comes from. Small counts are flagged as early signals.
+
 ## Rules
 
 - **Follows are the growth metric.** Rank content types by total follows and by follows per 1,000 accounts
