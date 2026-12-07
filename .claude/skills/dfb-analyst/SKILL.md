@@ -92,7 +92,7 @@ signed in to the DFB Gmail.
 
 Carmen wants content based on what people actually ask for, not guesses.
 
-**Collecting (Grok, DFB Publisher, logged into Meta Business Suite and Substack).** The Instagram API token
+**Collecting (Grok, the Data analyst assistant, which has Carmen's Instagram and Substack connected; moved from DFB Publisher on 7 Dec 2026).** The Instagram API token
 returns comment and DM text empty, so Claude can't read them. Grok fills the **Reader voice** sheet
 (`1UBs1sD-a_IuJmg7Gbjx9e0U9_C4d7LK0dVjIWU8WwSg`): a one-off backfill of all Instagram DMs and comments and all
 Substack comments, Chat and messages since the account started, then every Saturday. One row per genuine
