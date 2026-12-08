@@ -4,22 +4,22 @@ Source: approved post pack "Post pack", DFB > Ready to post > 2026-12-03. Trenda
 
 Status: options shown to Carmen in chat, waiting for her pick. Nothing saved to DFB > Reels yet.
 
-## Reel 1: Who really started it, Master DFB Formula with a backstory payoff (about 35s)
+## Reel 1: Who really started it, Master DFB Formula with a backstory payoff (about 38s, Carmen's hook)
 
 **Angle:** everyone credits Prada with the human-made moment, but Chanel was doing it in public almost a year earlier, and searches show it.
 **Brain note:** verdict hook in the first two seconds (Scout pattern, 6 of 8 logged Reels) plus a backstory payoff after the news (Scout pattern, 4 Reels), closed on a comment question (6 Reels). Built on DfZ_rATiOYS, DgLMVXAokfo, Dfpq01bC1FL and DfekpsSCuTM for structure only. DFB adds the dated Chanel timeline and its own search count. Not using the Story Reel beat sheet: it was built from the Prada vs Dior Reel, and this topic would turn it into that Reel rebuilt. Measure against DFB's Reel median (6 follows, 15 saves, 8 shares per 1,000 reached, Analyst report 30 Nov).
-**Hook (on-screen, frame 1):** Prada didn't start the human-made trend
+**Hook (on-screen, frame 1):** Chanel went hand-drawn long before Prada
 
 | Act | Time | Voiceover | On-screen text | Visual | Peak |
 |---|---|---|---|---|---|
-| Inicio | 0 to 5s | Everyone is crediting Prada's hand-drawn mice with starting the human-made trend, but Chanel got there almost a year earlier. | Prada didn't start the human-made trend | Carmen to camera, Drawing Prada still behind her | setup |
+| Inicio | 0 to 7s | Everyone's putting Prada as the initiator of the hand-drawn campaigns, but what if I told you Chanel started this long before them? Let me explain. | Chanel went hand-drawn long before Prada | Carmen to camera, Drawing Prada still behind her | setup |
 | Nudo | 5 to 10s | In December 2025 Matthieu Blazy built his first Métiers d'Art show around the artisans, | Dec 2025: the artisans are the headline | Bowery subway show photo | 1 |
 | Nudo | 10 to 15s | in January a cartoon teaser sent woodland creatures through the atelier, | Jan 2026: cartoon creatures in the atelier | Couture SS26 teaser still, mushroom set | 2 |
 | Nudo | 15 to 21s | and in May the Seoul teaser was drawn by hand, frame by frame, five months before Prada's campaign. | May 2026: drawn by hand, 5 months before Prada | Jisu Choi teaser frame | 3 |
 | Nudo | 21 to 29s | And people noticed, because after 57 weeks in a row behind Dior on Google, Chanel was searched more in 23 of the 47 weeks of 2026. | 0 of 57 weeks, then 23 of 47 | chart-1.png, zoom on 2026 | 4 (top) |
 | Desenlace | 29 to 35s | So if you work for a brand, start telling the story before anyone calls it a trend. When did you first notice it? | Start the story before it's a trend | Carmen to camera, Rome look | close |
 
-**Full script:** Everyone is crediting Prada's hand-drawn mice with starting the human-made trend, but Chanel got there almost a year earlier. In December 2025 Matthieu Blazy built his first Métiers d'Art show around the artisans, in January a cartoon teaser sent woodland creatures through the atelier, and in May the Seoul teaser was drawn by hand, frame by frame, five months before Prada's campaign. And people noticed, because after 57 weeks in a row behind Dior on Google, Chanel was searched more in 23 of the 47 weeks of 2026. So if you work for a brand, start telling the story before anyone calls it a trend. When did you first notice it?
+**Full script (Carmen's hook, 8 Dec):** Everyone's putting Prada as the initiator of the hand-drawn campaigns, but what if I told you Chanel started this long before them? Let me explain. In December 2025 Matthieu Blazy built his first Métiers d'Art show around the artisans, in January a cartoon teaser sent woodland creatures through the atelier, and in May the Seoul teaser was drawn by hand, frame by frame, five months before Prada's campaign. And people noticed, because after 57 weeks in a row behind Dior on Google, Chanel was searched more in 23 of the 47 weeks of 2026. So if you work for a brand, start telling the story before anyone calls it a trend. When did you first notice it?
 
 **Alternative hooks:** "I'm sorry Prada, but Chanel went human first" (the post's title A) · "Chanel was drawing by hand nine months before Prada's mice"
 **Comment prompt:** When did you first notice it: the cartoon creatures, the mushroom charms or Prada's mice?
