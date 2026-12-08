@@ -2,7 +2,7 @@
 
 Source: approved post pack "Post pack", DFB > Ready to post > 2026-12-03. Trendalytics is not named anywhere; it is "my own search analysis".
 
-Status: options shown to Carmen in chat, waiting for her pick. Nothing saved to DFB > Reels yet.
+Status: Reels 1 and 3 approved 8 Dec 2026, final versions (after hard feedback) at the end of this file and in DFB > Reels: https://docs.google.com/document/d/1VaTF8w4-8cQMxt6HinFpPpxQbLV5W-opi8-0dH7xVoA/edit
 
 ## Reel 1: Who really started it, Master DFB Formula with a backstory payoff (about 38s, Carmen's hook)
 
@@ -95,3 +95,15 @@ Why they were 33 to 35s: the brief and the Master formula say about 30 seconds (
 | 18 to 30s | So people are checking, and Chanel had already done the opposite, because it showed its makers all year, from artisans in a New York subway station last December to a teaser drawn by hand in Seoul in May, and its searches caught up with Dior's in 2026. | Chanel: makers on show all year | Bowery show, Jisu Choi frame, chart-1.png |
 | 30 to 50s | So here's what I'd take from it if you work in a brand: build on what's genuinely human in your product, the makers, the process, the materials, start early and keep repeating it, and check it landed by comparing your Google searches with your closest rival's after every launch. | 1. Build on what's really human / 2. Start early, keep repeating / 3. Check it landed | Carmen to camera, text cards, Google Trends screen recording |
 | 50 to 60s | And if you're a stylist, here's your test before you fall for a campaign: does the brand show its makers all year, or only at Christmas? | Makers all year, or only at Christmas? | Carmen to camera, Rome look |
+
+---
+
+## Final, approved 8 Dec 2026 (after hard feedback)
+
+Saved to DFB > Reels: "DFB Chanel Reels: Chanel went human first" (https://docs.google.com/document/d/1VaTF8w4-8cQMxt6HinFpPpxQbLV5W-opi8-0dH7xVoA/edit). The Doc holds the beat tables, captions, data check and sources.
+
+**Reel 1 (about 53s), frame 1 text:** Chanel went hand-drawn long before Prada, and Google proves it
+Everyone's crediting Prada with starting the hand-drawn campaigns, but what if I told you Chanel started this long before them? Let me explain. In December 2025 Matthieu Blazy's first Métiers d'Art show was built around Chanel's artisans, in a disused New York subway station. In January the couture teaser sent cartoon woodland creatures through the atelier and guests got mushroom charms, and in May the Seoul teaser was drawn by hand, frame by frame, by illustrator Jisu Choi. That's most of a year of the same story before Prada's mice landed in October, and no, nobody copied anybody, because Prada started planning in April. And people noticed, because after 57 weeks in a row behind Dior on Google, Chanel was searched more in 23 of the 47 weeks of 2026, and in the US it won every single one. So if you work for a brand, start telling the story before anyone calls it a trend. When did you first notice it?
+
+**Reel 3 (about 55s), frame 1 text:** A hand-drawn Christmas ad won't make your brand human
+A hand-drawn Christmas ad won't make your brand look human, and the brand that proves it is Chanel, not Dior. Dior made a hand-illustrated holiday film and people questioned whether it was really drawn by hand, and according to Dig data quoted by Business of Fashion, 62% of posts about it were negative, against 60% positive for Prada. Chanel had already done the opposite, because its Métiers d'Art show exists to show off its ateliers, and by July it had an illustrated fairy tale for couture, and its searches caught up with Dior's in 2026. So if you work in a brand, start early and keep repeating it, the way Chanel told the same story for most of a year before Prada, and check it landed by comparing your Google searches with your closest rival's after every launch, which is exactly how I spotted Chanel catching up. And if you're a stylist, here's your test before you fall for a campaign: does the brand show its makers all year, or only at Christmas?
