@@ -82,7 +82,7 @@ Why they were 33 to 35s: the brief and the Master formula say about 30 seconds (
 | 7 to 15s | In December 2025 Matthieu Blazy's first Métiers d'Art show was built around Chanel's artisans, in a disused New York subway station. | Dec 2025: the artisans are the headline | Bowery subway show |
 | 15 to 22s | In January the couture teaser sent cartoon woodland creatures through the atelier and guests got mushroom charms, | Jan 2026: cartoon creatures in the atelier | Teaser still, mushroom set |
 | 22 to 30s | in May the Seoul teaser was drawn by hand, frame by frame, by illustrator Jisu Choi, and by July Chanel had an illustrated fairy tale for couture. | May 2026: drawn by hand / Jul 2026: a couture fairy tale | Jisu Choi frame, Karlotta Freier still |
-| 30 to 38s | That's most of a year of the same story before Prada's mice landed in October, and no, nobody copied anybody, because Prada started planning in April. | Prada: October. Chanel: most of a year earlier | Drawing Prada still |
+| 30 to 38s | That's most of a year of the same story before Prada's mice landed in October, and no, nobody copied anybody, because Prada started planning in April. | Prada in October, Chanel most of a year earlier | Drawing Prada still |
 | 38 to 50s | And people noticed, because after 57 weeks in a row behind Dior on Google, Chanel was searched more in 23 of the 47 weeks of 2026, and in the US it won every single one. | 0 of 57 weeks, then 23 of 47 / US: 47 of 47 | chart-1.png |
 | 50 to 58s | So if you work for a brand, start telling the story before anyone calls it a trend. When did you first notice it? | Start the story before it's a trend | Carmen to camera, Rome look |
 
