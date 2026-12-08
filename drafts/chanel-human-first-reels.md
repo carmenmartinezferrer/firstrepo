@@ -67,3 +67,31 @@ Status: options shown to Carmen in chat, waiting for her pick. Nothing saved to 
 **Comment prompt:** Name a brand that shows its makers all year 👇
 **Caption:** Brands, this one's for you: a hand-drawn ad at Christmas isn't the same as being human-made. Chanel showed its makers all year and its searches caught up with Dior's in 2026, while 62% of posts about Dior's film were negative, according to Dig data quoted by Business of Fashion. My four lessons for your brand are in the Substack post, link in bio. Name a brand that shows its makers all year 👇
 #chanel #dior #luxurymarketing #brandstrategy #humanmade #fashiondata #fashionbusiness
+
+---
+
+## Longer versions, 8 Dec (Carmen picked Reels 1 and 3 and asked for more length)
+
+Why they were 33 to 35s: the brief and the Master formula say about 30 seconds (75 to 90 words). Against that, the Scout's best Reels run 40 to 160 seconds, the Story Reel format is 45 to 75, and DFB's best Reel (the jean one) was about 40. DFB's median Reel watch time is 9 seconds (Analyst report 30 Nov), so the hook still has to carry it and every added line has to be a new receipt, not filler.
+
+### Reel 1, long (about 58s, about 175 words)
+
+| Time | Voiceover | On-screen text | Visual |
+|---|---|---|---|
+| 0 to 7s | Everyone's putting Prada as the initiator of the hand-drawn campaigns, but what if I told you Chanel started this long before them? Let me explain. | Chanel went hand-drawn long before Prada | Carmen to camera, Drawing Prada still behind her |
+| 7 to 15s | In December 2025 Matthieu Blazy's first Métiers d'Art show was built around Chanel's artisans, in a disused New York subway station. | Dec 2025: the artisans are the headline | Bowery subway show |
+| 15 to 22s | In January the couture teaser sent cartoon woodland creatures through the atelier and guests got mushroom charms, | Jan 2026: cartoon creatures in the atelier | Teaser still, mushroom set |
+| 22 to 30s | in May the Seoul teaser was drawn by hand, frame by frame, by illustrator Jisu Choi, and by July Chanel had an illustrated fairy tale for couture. | May 2026: drawn by hand / Jul 2026: a couture fairy tale | Jisu Choi frame, Karlotta Freier still |
+| 30 to 38s | That's most of a year of the same story before Prada's mice landed in October, and no, nobody copied anybody, because Prada started planning in April. | Prada: October. Chanel: most of a year earlier | Drawing Prada still |
+| 38 to 50s | And people noticed, because after 57 weeks in a row behind Dior on Google, Chanel was searched more in 23 of the 47 weeks of 2026, and in the US it won every single one. | 0 of 57 weeks, then 23 of 47 / US: 47 of 47 | chart-1.png |
+| 50 to 58s | So if you work for a brand, start telling the story before anyone calls it a trend. When did you first notice it? | Start the story before it's a trend | Carmen to camera, Rome look |
+
+### Reel 3, long (about 60s, about 185 words)
+
+| Time | Voiceover | On-screen text | Visual |
+|---|---|---|---|
+| 0 to 5s | A hand-drawn Christmas ad won't make your brand look human, and Dior's holiday film shows why. | A hand-drawn Christmas ad won't make your brand human | Carmen to camera |
+| 5 to 18s | People questioned whether it was really drawn by hand, and according to Dig data quoted by Business of Fashion, 62% of posts about it were negative, while Prada's got 60% positive, and 36% of posts about this year's holiday ads got anti-AI comments, against 23% the rest of the year. | Dior: 62% negative / Prada: 60% positive / Anti-AI comments: 36% at Christmas vs 23% | Dior and Prada stills, BoF headline |
+| 18 to 30s | So people are checking, and Chanel had already done the opposite, because it showed its makers all year, from artisans in a New York subway station last December to a teaser drawn by hand in Seoul in May, and its searches caught up with Dior's in 2026. | Chanel: makers on show all year | Bowery show, Jisu Choi frame, chart-1.png |
+| 30 to 50s | So here's what I'd take from it if you work in a brand: build on what's genuinely human in your product, the makers, the process, the materials, start early and keep repeating it, and check it landed by comparing your Google searches with your closest rival's after every launch. | 1. Build on what's really human / 2. Start early, keep repeating / 3. Check it landed | Carmen to camera, text cards, Google Trends screen recording |
+| 50 to 60s | And if you're a stylist, here's your test before you fall for a campaign: does the brand show its makers all year, or only at Christmas? | Makers all year, or only at Christmas? | Carmen to camera, Rome look |
