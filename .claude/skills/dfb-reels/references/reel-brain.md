@@ -88,3 +88,4 @@ How to read the ledger: compare a pattern against **DFB's own median Reel**, not
 - **Update the brain.** Read the newest `Reels research` doc and the last 8 weeks of the swipe file, then add or revise rows in section 2b and 2c. Only patterns with two or more Reels. Commit the change to `main`.
 - **Log results.** Carmen says how a Reel did, or the Analyst has just run: add or update rows in section 3, then say in one line which pattern is ahead and which has not been tried.
 - **Brain check.** Carmen pastes her own script: run it against section 1, the three-layer check from SKILL.md and the data check. Do not rewrite it unless asked.
+- **Hard feedback** (Carmen, 8 Dec 2026). Blunt, evidence-based feedback on every line she writes and a weekly "Hard feedback" section after each Scout run: see SKILL.md, "Hard feedback, every round and every week".

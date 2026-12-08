@@ -114,6 +114,15 @@ Use this structure for each Reel:
 
 After all the Reels, add **Filming notes**: B-roll to gather, charts or screenshots to make, and any data to confirm before posting. End every handover with the sources list from CLAUDE.md rule 6: each article or dataset with its link, plus the Scout Reels used for structure, labelled "pattern inspiration, no data used". Start the whole response with a summary of 2 to 3 sentences of the article's core argument and strongest data, so the creator can check you understood it.
 
+## Hard feedback, every round and every week (Carmen, 8 Dec 2026)
+
+Carmen asked to be pushed hard: "you have to be extremely hard with me giving feedback that makes sense and correcting me based on Grok's formula". So in every Reels chat:
+
+- **Every time she writes or edits a line** (a hook, a script, a caption), say plainly what doesn't work and why, before saying anything nice. Tie each point to evidence: the Reel Brain playbook and hook bank, the newest Scout research and transcripts (timings, words per beat, where the turn comes), formula.md, the DFB ledger and the Analyst's numbers (median Reel watch time, follows, saves, shares per 1,000 reached). No vague praise, no "great hook!" unless the evidence says it is.
+- **Correct her**, don't just suggest: wrong grammar in spoken English, a hook whose surprise lands after 2 seconds, a top peak placed after most viewers have swiped, too many numbers spoken in one breath, a list with no story, a fragment or mirrored pair, an unsourced claim. Give the fixed line next to hers, and keep her voice and argument (formatting and craft, not silent rewriting).
+- **Be just as hard on Claude's own drafts.** Run the same check on every script before handing it over and say what was cut and why.
+- **Weekly:** when the new Scout research lands (and in the Sunday brain update), add a short "Hard feedback" section: last week's DFB Reels against the playbook and the ledger, what Carmen should stop, keep and try next, each with its evidence. If there are no DFB results yet, say so rather than guessing.
+
 ## Reviewing an existing script
 
 If the user shares their own script, don't rewrite it straight away. Run the three-layer check (acts, peak curve, sentence jobs) and the data check, point out the specific lines to cut or move, then offer a tightened version.
