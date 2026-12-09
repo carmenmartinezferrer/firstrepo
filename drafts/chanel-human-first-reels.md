@@ -116,3 +116,7 @@ A hand-drawn Christmas ad won't make your brand look human, and the brand that p
 ## v2 for trial Reels, 9 Dec 2026
 
 Both Reels rebuilt on Carmen's Doc edits, with Chanel sales (Bloomberg), the same four lessons in both and a "Comment CHANEL" CTA. Full text in DFB > Reels: https://docs.google.com/document/d/16AZ7PuOho6jnO0jyfn8nE1ZZFmwY4VL1aHn3uatTP4I/edit (the first Doc, with Carmen's edits, is left untouched).
+
+## v3, shorter, 9 Dec 2026
+
+Four lessons folded into one sentence about what Chanel did; Reel 1 about 62s, Reel 3 about 55s. DFB > Reels: https://docs.google.com/document/d/188U6v6v1UHVzjxCZbsQ95gBIne1Xq-BF_BKlXVXjans/edit
