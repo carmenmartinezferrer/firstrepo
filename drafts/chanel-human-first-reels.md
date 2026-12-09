@@ -110,3 +110,9 @@ A hand-drawn Christmas ad won't make your brand look human, and the brand that p
 
 (8 Dec, Carmen's edit: Dior line rewritten with her "it had its consequences" turn, the AI claim attributed to people asking, not stated as fact. Dig/BoF credit moved to the on-screen text and caption.)
 (8 Dec, Carmen's edit: Dior set up before the search comparison, her story-versus-trend reading added as opinion, closing question moved to the comment prompt.)
+
+---
+
+## v2 for trial Reels, 9 Dec 2026
+
+Both Reels rebuilt on Carmen's Doc edits, with Chanel sales (Bloomberg), the same four lessons in both and a "Comment CHANEL" CTA. Full text in DFB > Reels: https://docs.google.com/document/d/16AZ7PuOho6jnO0jyfn8nE1ZZFmwY4VL1aHn3uatTP4I/edit (the first Doc, with Carmen's edits, is left untouched).
