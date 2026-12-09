@@ -120,3 +120,7 @@ Both Reels rebuilt on Carmen's Doc edits, with Chanel sales (Bloomberg), the sam
 ## v3, shorter, 9 Dec 2026
 
 Four lessons folded into one sentence about what Chanel did; Reel 1 about 62s, Reel 3 about 55s. DFB > Reels: https://docs.google.com/document/d/188U6v6v1UHVzjxCZbsQ95gBIne1Xq-BF_BKlXVXjans/edit
+
+## Final for the trial: three openings, 9 Dec 2026
+
+Reel 1, Reel 3 and Reel 3B (Carmen's world vs trend split-screen hook on Reel 3's body). DFB > Reels: https://docs.google.com/document/d/16CGGLdwROz3dZtkOKdX0wPHGd7IH6lvGZJDjm4Jig_Q/edit
