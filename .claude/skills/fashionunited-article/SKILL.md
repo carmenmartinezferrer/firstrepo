@@ -287,6 +287,14 @@ Chart slots only, in this format:
 Credits: The Data Fashion Brief
 ```
 
+**Chart look: always the standard DFB bar chart** (Carmen, 3 Dec 2026),
+the one in `runway-decode-trends` ("Chart style": white background,
+vertical bars, dark grey with one pink bar, bold lowercase Playfair title,
+Century Gothic/Questrial labels, source line at the bottom). Reuse its
+`bar_chart()`; never invent a new look (no pink stripe on top, no
+off-white panel, no horizontal bars). The ballet flat build is in
+`drafts/ballet-flat-charts/build_charts.py`.
+
 No photo slots, captions or photo credits: the editor picks and credits
 the images (rule 21). If Carmen adds an image line or a question for the
 editor herself, keep it as she wrote it. Licensed images only still
