@@ -69,8 +69,10 @@ a question back.
 **5 shifts (Mondays).** "the weekly shifts im seeing in fashion - W dd/mm!!!" plus two lines on what the
 series is and a question. Approve once the post is live.
 
-**Restack.** Grok picks a recent post by another writer (fashion business, trends, careers, fashion tech),
-puts the link and the reason in the row, Carmen approves.
+**Restack (Carmen, 11 Dec 2026).** Restack Carmen's own recent posts from the past week or two (5 shifts,
+articles, decodes), spread over the week, never on the day the post goes out. Claude writes the row:
+"Restack: <post title>", the post link in column G, why it fits that day in column H. Other writers' posts
+only if Carmen asks for them.
 
 ## The daily mix (4 a day)
 
