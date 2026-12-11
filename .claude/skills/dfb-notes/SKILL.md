@@ -104,6 +104,12 @@ Audience: millennials 25 to 35 are the core (growth Notes), Gen Z students get t
   money before the tools (buying calendar, sell-through, margin); start with Google Trends because it's free.
 - **DFB started** about nine months before 4 Oct 2026 (IG caption, 4 Oct 2026), with zero audience.
 
+- **11 Dec 2026:** no more Black Friday Notes, the topic is over. Pinterest Predicts 2027 (21 trends with
+  search, save and click numbers; Words + Pixels emails in the DFB inbox, 3 and 10 Dec) is a rich, fresh
+  source Carmen likes: use its fashion and beauty trends (Extradressed, Plaidstruck, Wing Woman, Cyber Grime,
+  Back Story, Royalberry, Pixiedusted, Moss Boss) and its "offline" angle. Carmen attended Pinterest's After
+  Hours Supper Club on 9 Dec at The Standard, London.
+
 New facts Carmen gives go here, dated, so every Sunday run has them.
 
 ## Rules
