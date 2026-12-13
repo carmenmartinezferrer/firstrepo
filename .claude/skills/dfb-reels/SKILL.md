@@ -143,3 +143,22 @@ Reels folder), title it `DFB <season/topic> Reels: <article(s)>`, then read
 it back to check the tables and lists converted. If the folder ID stops
 working, search Drive for the `Reels` folder inside `DFB` rather than
 creating a new one. Keep the markdown copy in `drafts/` too.
+
+## Reel covers (Carmen, 13 Dec 2026)
+
+Every Reel cover is **9:16 (1080x1920)** and uses one of two layouts only:
+
+- **Four pictures**, a 2x2 grid (two on top, two below, each 540x960, edge to edge), with the
+  title on a white band across the middle, or
+- **One picture**, full bleed, with the title on it.
+
+The title is **Century Gothic**, black, centred: the question or hook in bold (line spacing
+0.97), then a smaller regular line underneath such as "(by a data analyst)". Keep the title in
+the middle third so Instagram's 3:4 grid crop doesn't cut it.
+
+Build it in Canva by copying a 9:16 page that already has Century Gothic text, so the font
+carries over. Never use `add_text`, which uses Canva's default font, and don't rely on Canva's
+resize either, because the free resize quota runs out. The reference cover is "Reel cover,
+Pinterest 2027 predictions" (design `DAHdpN6L6EA`). Copy it with `copy-design`, swap the
+pictures with `update_fill` and the words with `replace_text`. Show Carmen the preview before
+saving.
