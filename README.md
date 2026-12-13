@@ -7,7 +7,7 @@ Everything Carmen publishes for DFB is built from this repo with Claude Code. St
 | Skill (`.claude/skills/…`) | What it makes |
 |---|---|
 | `dfb-catwalk-decode` | Instagram catwalk decode from Vogue Runway screenshots: palette, silhouettes, materials, codes, caption, Canva |
-| `dfb-reels` | Reels / TikTok scripts from a Substack post (DFB Reels Formula) |
+| `dfb-reels` | Reels / TikTok scripts from a Substack post (DFB Reels Formula), tailored by the Reel Brain (Grok's Reels Scout research plus DFB's own results) |
 | `dfb-substack` | Regular Substack posts and the "Behind The Data Fashion Brief" series |
 | `dfb-weekly-shifts` | The Sunday "5 shifts in fashion" pack: Substack + carousel + Reel, saved to Drive |
 | `runway-colour-combos` | Runway Colour Combos carousel: model cut-outs, hex swatches, Canva |

@@ -66,6 +66,8 @@ Order the five from sharpest to softest for the Substack version. The Reel reord
 
 **Never invent or round a number.** DFB's credibility is the whole brand. If a shift needs a number you can't verify, drop the shift and pick another.
 
+**Percentages are whole numbers, everywhere** (Carmen, 29 Nov 2026, following the CLAUDE.md rule): round to the nearest whole number in the Substack text, the caption, the carousel slides and the charts (27.6% becomes 28%, 13.4% becomes 13%). "Never round" above means never change what a number says; rounding a percentage to a whole number for print is the house style, and the exact figure stays in Behind the scenes and the speaker notes. A 0 is written "0%", never "+0%".
+
 **Never infer a price from a neighbouring measure.** If the shift claims a premium, a discount or "the money went to X", the copy must carry the price of X itself, from a named source. A search spike is not a price, a listings count is not a price, and another house's archive price is not this house's price. On 15 Nov 2026 the first draft said the resale premium sat on the archive and not on Blazy's new Chanel, because it had Blazy searches and other houses' archive prices but no Blazy price; Fashionphile had his bags at 13-15% above retail, and the shift was the opposite. Carmen caught it. If the price for the thing you are claiming about doesn't exist, say so in Behind the scenes and claim less.
 
 ## 3. Write the three pieces
@@ -233,3 +235,26 @@ End with 3-4 lines:
 - The five shift headlines.
 - Which outlets had usable content, and whether Gmail was accessible.
 - Anything Carmen should check before posting (e.g. a number from a single source).
+
+## Canva text style (Carmen, 30 Nov 2026, every Canva design)
+
+All text in Canva is **Century Gothic, line spacing 0.97, letter spacing -69** (Canva's scale; the API reports `lineHeight: 0.97`, `letterSpacing: -0.069`).
+
+- The Canva connector's `format_text` can set `line_height` (use 0.97) but not the font or the letter spacing, so those come from the template. Never change a template element's font or spacing.
+- For new text, duplicate an existing text element of the same design and change its words, rather than `add_text`, so the font and spacing carry over.
+- After editing, check each text element's `formatting` in the returned document. If any has a line height other than 0.97 or a letter spacing other than -0.069, list those elements for Carmen in the report instead of leaving them silently.
+- Designs Carmen made herself are not restyled unless she asks; this rule covers text Claude writes or rewrites.
+
+## Reference patterns (from the Reference library)
+
+**Titles, subtitles, openings, endings and tags follow `.claude/skills/dfb-substack/references/writers-patterns.md`**
+(patterns from the writers Carmen likes, 4 Dec 2026). Borrow structure, never wording.
+**Substack layout and post pack markers follow `.claude/skills/dfb-substack/references/post-format.md`**
+(subscribe buttons, breaker images, dividers, the DFB ending).
+
+Grok's Reference library sheet (DFB > Inbox, `1G8uB6nOw67G3SV6p0rM3SJI6119CSB-AOMYkI3AcXQU`) collects
+best-selling Substack posts in this genre. When a row is marked "Carmen likes it? Yes", summarise its
+structure and visual notes here (never its wording), with the date and the link, and mark the row's
+"Used in skill" column.
+
+- (none yet)

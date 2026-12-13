@@ -12,6 +12,37 @@ lives, answer from `GUIDE.md` and keep it up to date when a skill is added or
 moved. All skills live on the `main` branch of this repo, except the research
 dataset and the two Canva carousel skills, which live in the `dfb-data` repo.
 
+## Notion documentation, every task, every chat (Carmen, 2 Dec 2026)
+
+Carmen wants the whole DFB system (Grok assistants + Claude chats, skills, scheduled
+tasks) documented end to end in Notion, so it can be handed over. This applies to
+every chat in this repo and in `dfb-data`: the weekly task, the DFB Analyst chat,
+Reels, carousels, any new one.
+
+Before finishing any turn that **creates or changes** a skill, a script, a scheduled
+task, a Grok prompt or routine, a Drive folder, a connector or token, or how a task
+runs (who does what, when, inputs, outputs):
+
+1. Update the task's page in Notion, under **DFB Automation System: Grok + Claude**
+   (page `4280faaa81078189ab02fcdcf5fe3379`), **Automations** database
+   (`collection://4280faaa-8107-81ff-840d-000ba9156f56`): Status, Tool, Assistant,
+   Where it runs, Inputs, Outputs, Schedule, the step-by-step "how to run it" written
+   for someone else, and a dated line in its **Change log** section. A new task gets
+   a new page in that database with the same sections. Fetch the page first and
+   change only what changed.
+2. Add one line to the **DFB change log** Google Doc in DFB > Inbox
+   (`1_bkISY9slPeHNrPQPpsJGLObEzd5u9i4RAlXEVufhVo`):
+   `date | Claude (<chat name>) | task | what changed | why | IN NOTION`.
+   Start the inserted text with a line break, since the last line often has none, or two
+   lines run together.
+3. Tell Carmen in one line what you documented, with the Notion link.
+
+If Notion isn't connected in that chat, still write the change log line without
+"IN NOTION", and say so: the Sunday sync in the main chat moves it into Notion.
+Never paste tokens or keys into Notion or the change log. Content work that changes
+nothing about how the system runs (drafting a piece, building one carousel) doesn't
+need an entry.
+
 ## Who this is for
 
 Carmen Martínez Ferrer, founder of The Data Fashion Brief (DFB) on Substack
@@ -63,6 +94,10 @@ listicle or a trend report.
 
 7. Reels scripts also go into a Google Doc in Carmen's Drive, always in
    the **DFB > Reels** folder (see `.claude/skills/dfb-reels`).
+   Reels are written with the Reel Brain (`.claude/skills/dfb-reels/references/reel-brain.md`):
+   Grok's Reels Scout research on other creators' best educational Reels, plus DFB's own
+   results. It supplies structures only, never wording, and every number in a Reel still
+   traces to a named source.
 
 ## Voice notes
 
@@ -279,6 +314,17 @@ each dot by which quadrant it falls into. Do not colour dots by a single
 axis alone (e.g. above/below the midpoint on just one variable), that
 repeats information the dot's position already shows rather than adding a
 second dimension.
+
+## Canva text style (Carmen, 30 Nov 2026, applies to every Canva design)
+
+All text Claude writes or edits in Canva: **Century Gothic, line spacing 0.97,
+letter spacing -69** (Canva's letter-spacing scale; the API reports it as
+-0.069). The Canva connector's format_text can set line height but not the
+font or letter spacing, so those two come from the template: never change a
+template element's font or spacing, and when adding new text, copy an
+existing text element from the same design instead of using add_text, so
+the style carries over. If a design's text doesn't match this style, tell
+Carmen which elements differ rather than leaving it silently.
 
 ## Donut chart build spec
 

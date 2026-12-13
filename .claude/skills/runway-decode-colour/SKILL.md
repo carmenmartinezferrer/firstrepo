@@ -195,3 +195,26 @@ asked each time:
 3. **An SEO meta description for the article** (roughly 150 to 160
    characters, no em or en dashes, no decimal percentages, no
    AI-coded phrasing, same as everywhere else in the piece).
+
+## Canva text style (Carmen, 30 Nov 2026, every Canva design)
+
+All text in Canva is **Century Gothic, line spacing 0.97, letter spacing -69** (Canva's scale; the API reports `lineHeight: 0.97`, `letterSpacing: -0.069`).
+
+- The Canva connector's `format_text` can set `line_height` (use 0.97) but not the font or the letter spacing, so those come from the template. Never change a template element's font or spacing.
+- For new text, duplicate an existing text element of the same design and change its words, rather than `add_text`, so the font and spacing carry over.
+- After editing, check each text element's `formatting` in the returned document. If any has a line height other than 0.97 or a letter spacing other than -0.069, list those elements for Carmen in the report instead of leaving them silently.
+- Designs Carmen made herself are not restyled unless she asks; this rule covers text Claude writes or rewrites.
+
+## Reference patterns (from the Reference library)
+
+**Titles, subtitles, openings, endings and tags follow `.claude/skills/dfb-substack/references/writers-patterns.md`**
+(patterns from the writers Carmen likes, 4 Dec 2026). Borrow structure, never wording.
+**Substack layout and post pack markers follow `.claude/skills/dfb-substack/references/post-format.md`**
+(subscribe buttons, breaker images, dividers, the DFB ending).
+
+Grok's Reference library sheet (DFB > Inbox, `1G8uB6nOw67G3SV6p0rM3SJI6119CSB-AOMYkI3AcXQU`) collects
+best-selling Substack posts in this genre. When a row is marked "Carmen likes it? Yes", summarise its
+structure and visual notes here (never its wording), with the date and the link, and mark the row's
+"Used in skill" column.
+
+- (none yet)

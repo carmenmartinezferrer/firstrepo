@@ -72,3 +72,36 @@ Inspired by personal "advice + recommendations" carousels (e.g. @databutmakeitfa
 Visual style: her own photos (desk, laptop, London, runway screenshots, outfits) with white Century Gothic overlay text, DFB pink #D6447A for highlights, "THE DATA FASHION BRIEF" small at the bottom of every slide. Painted DFB illustrations (white background, black and pink) for diagram slides. Caption: first person, chatty, ending with a question.
 
 Give the carousel as a slide-by-slide table (slide, on-slide text, visual), then the caption.
+
+## 7. Charts (approved on the Chanel post, 4 Dec 2026)
+
+Once the text is approved, build the post's charts with `scripts/charts/dfb_post_charts.py` (spec in its
+docstring, worked example in `scripts/charts/example_chanel_spec.json`), then `node scripts/charts/render.js
+<outdir>` for the 2x PNGs that go in the post pack folder as chart-1.png, chart-2.png and so on.
+
+- **line**: two series from ONE Google Trends comparison on the same 0 to 100 scale, pink lead, black
+  comparison, smoothed as a 5-week average with curved lines (say so in the subtitle), launch marks as
+  dashed vertical lines. The chart note's numbers come from the raw weekly data, never the smoothed line.
+- **bubbles**: a cluster with one big bubble and smaller ones around it at uneven angles, bubble area =
+  this year's searches as a multiple of last year's, each labelled with its change and weekly volume.
+  Optional `"image"` per item: a background-free PNG from `scripts/charts/cutout.py` (product shot on a plain background); the lead bag sits inside its bubble, the others beside theirs.
+- **bars**: growth by period or by group, positive pink, negative black with "down N%" inside. Give context bars `"colour": "#111114"` so only the lead bar is pink; the scale fits the tallest bar.
+- **timeline**: dated events on one axis, the lead brand above in pink, other brands below in black, context (a term being coined) in grey. Use `level` and `anchor` to stagger labels that sit close together. Never label a brand as humanwashing (or any loaded term) unless a named source says so: show the evidence instead, e.g. "62% of posts negative".
+
+Carmen's settled look: white background (not off-white), sentence-case DM Serif Display titles, Century
+Gothic labels in #222, a subtitle that states the unit, a one-line note with the finding, a source line.
+Never name Trendalytics on a chart ("Google search data" or "my own search analysis").
+
+## Reference patterns (from the Reference library)
+
+**Titles, subtitles, openings, endings and tags follow `.claude/skills/dfb-substack/references/writers-patterns.md`**
+(patterns from the writers Carmen likes, 4 Dec 2026). Borrow structure, never wording.
+**Substack layout and post pack markers follow `.claude/skills/dfb-substack/references/post-format.md`**
+(subscribe buttons, breaker images, dividers, the DFB ending).
+
+Grok's Reference library sheet (DFB > Inbox, `1G8uB6nOw67G3SV6p0rM3SJI6119CSB-AOMYkI3AcXQU`) collects
+best-selling Substack posts in this genre. When a row is marked "Carmen likes it? Yes", summarise its
+structure and visual notes here (never its wording), with the date and the link, and mark the row's
+"Used in skill" column.
+
+- (none yet)

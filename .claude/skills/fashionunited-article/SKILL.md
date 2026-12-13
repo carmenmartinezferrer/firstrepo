@@ -28,6 +28,11 @@ visuals) still applies here without exception. What changes is the
 
 Reference implementation: Carmen's published quiet luxury to colour
 piece, saved at `reference-articles/fashionunited-quiet-luxury-colour-published.md`.
+The newest published reference is the cummerbund piece (November
+2026, standing rule 12), which supersedes the quiet luxury piece on
+layout. The editor adds the dateline, image credits, "The text continues
+below the photo", tags and metadescription herself (rule 21), so drafts
+leave them out.
 Read it before drafting. It's the ground truth for register, section
 shape, how DFB is referred to, the methodology note and the credit
 lines. The data underneath usually comes from a finished DFB piece built
@@ -136,6 +141,77 @@ notes:
    where there isn't one. Never drop the list because a source was
    already cited in an earlier turn.
 
+12. **The layout Carmen hands over (updated 3 Dec 2026).** Title
+    options with standfirsts, then the body, then "Other references"
+    (rule 13). The methodology note sits straight after the first DFB
+    data paragraph, small and italic. Chart slots stay in, with
+    "Credits: The Data Fashion Brief", since the charts are DFB's own.
+    Image slots only where Carmen asks for one, written her way, which
+    can be a question to the editor ("Image: Givenchy SS27, sculptural
+    wedge?"). Everything else in the published page is the editor's job,
+    see rule 21. Every FashionUnited piece lives as its own tab in
+    Carmen's articles doc ("Carmen MF - Scripts",
+    `1CgDEP7ZYGTWHjZTz30Pr5IJCONYpnPx5T5xc7NP4MrI`); read the newest tab
+    before drafting the next piece.
+
+13. **"Other references" is links only, kept short** (Carmen, ballet
+    flat piece, 3 Dec 2026, replacing the written-out format). One bare
+    link per line, each starting with "- ", including FashionUnited's
+    own articles linked in the body. Sources without a public link
+    (Trendalytics, Google Trends pulls, DFB tagging) stay in the
+    methodology note, not in this list. The editor earlier asked for a
+    short list ("ideally we make this list as short as possible"); if
+    she asks again for titles and authors, go back to "title, outlet, by
+    author, date, link" with commas, never a dash. Keep the full
+    written-out list in the repo draft and in the source list for Carmen.
+
+14. **Link FashionUnited's own articles in the body.** The editor wants
+    hyperlinks to FashionUnited's own coverage in the text ("good to have
+    the hyperlinks and our own content"), e.g. the barrel jean piece
+    linked where the relaxed-fit argument comes up. A DFB piece linked in
+    the body is then removed from the "Previously from The Data Fashion
+    Brief" promo list, the editor maintains that list herself.
+
+15. **No red carpet or celebrity images.** FashionUnited has no rights to
+    them. A celebrity or red carpet mention can stay in the text when it
+    is verified and a good cue (the editor kept Juliette Binoche and
+    Sarah Paulson in the cummerbund piece), but never as an image slot.
+
+16. **One currency, written out.** FashionUnited writes "dollars" or
+    "euros" in words, never symbols, and keeps one currency throughout a
+    piece, adding an approximate conversion in brackets where a source
+    reports in another.
+
+17. **The B2B close is the trade-down customer.** The cummerbund and
+    denim pieces both closed on why the item suits a shopper trading
+    down (Bain's luxury study, McKinsey's State of the Consumer, results
+    from Burberry, Coach and Tapestry). Reuse that frame when it fits the
+    item, with fresh, dated results, never the old figures recycled.
+
+18. **Trendalytics is DFB's tool, not a source in the body** (Carmen,
+    ballet flat piece, 3 Dec 2026). In the text, write "The Data Fashion
+    Brief's analysis of weekly search volumes" (or "of the Autumn/Winter
+    2027 forecasts"), never "Trendalytics shows". Name Trendalytics only
+    in the methodology note, as the platform DFB used. This supersedes any earlier habit of naming it in the body.
+19. **A raw search volume needs a comparison.** "154,000 weekly searches"
+    means nothing alone. Express it against another item (growth vs the
+    ballet flat's growth, "nearly five times as often as wedge heels"),
+    or use the trajectory label (accelerating vs slowing). Take volume
+    ratios from one source only: Google Trends and Trendalytics volumes
+    disagree on ranking, so never mix the two in one comparison.
+20. **No season-analysis label in titles or standfirsts.** "SS27 analysis"
+    reads old to Carmen by the time the piece runs. The season can stay
+    in the body and captions, just not in the title or standfirst.
+
+21. **Leave the editor's parts to the editor** (Carmen, 3 Dec 2026). The
+    editor (Esmee) adds the `DATA ANALYSIS - ` dateline, the homepage
+    image and every photo, the Launchmetrics/AFP credit lines, "The text
+    continues below the photo", tags and metadescription. Claude never
+    writes any of these into the draft or the tab: Carmen doesn't know
+    which pictures the editor will choose. Notes or questions Carmen
+    writes for the editor in the tab ("sculptural wedge?") are meant for
+    the editor to read, so leave them exactly as written.
+
 ## How it differs from the DFB version
 
 | | DFB Substack | FashionUnited |
@@ -204,23 +280,26 @@ used, add one sentence naming Google Trends and the period.
 
 ## Image and chart slots
 
-In the draft, mark every visual as a bracketed slot with its caption and
-credit line in the exact published format:
+Chart slots only, in this format:
 
 ```
 [Chart: <what it shows>]
 Credits: The Data Fashion Brief
-
-[Image: <house> SS27 ready to wear, look(s) showing <the point>]
-<Caption, e.g. Jacquemus SS27, Ready to Wear>
-Credits: ©Launchmetrics/spotlight
 ```
 
-For brand-supplied images, write `Credits: <house>` and flag that Carmen
-needs to request them from the press office and confirm the exact credit
-line they want. Captions follow the same no-dash rule as body copy (the
-reference's "Jacquemus SS27 - Ready to Wear" hyphen is better as a
-comma). Chart titles and subtitles still carry no house counts, per
+**Chart look: always the standard DFB bar chart** (Carmen, 3 Dec 2026),
+the one in `runway-decode-trends` ("Chart style": white background,
+vertical bars, dark grey with one pink bar, bold lowercase Playfair title,
+Century Gothic/Questrial labels, source line at the bottom). Reuse its
+`bar_chart()`; never invent a new look (no pink stripe on top, no
+off-white panel, no horizontal bars). The ballet flat build is in
+`drafts/ballet-flat-charts/build_charts.py`.
+
+No photo slots, captions or photo credits: the editor picks and credits
+the images (rule 21). If Carmen adds an image line or a question for the
+editor herself, keep it as she wrote it. Licensed images only still
+applies to anything Carmen supplies (PR, AFP, Launchmetrics).
+Chart titles and subtitles still carry no house counts, per
 CLAUDE.md.
 
 ## Numbers
@@ -240,6 +319,11 @@ CLAUDE.md.
 
 1. Get the source: the finished DFB piece and its data, plus any editor
    feedback or brief for this specific article.
+   When the piece needs outside research (press, forecasts, demand
+   data, Trendalytics), it comes from Grok's **DFB Article Scout**
+   (set-up and standing instructions in
+   `prompts/grok-fashionunited-research.md`). See "Working from Grok's
+   research" below.
 2. Confirm the single angle with Carmen before drafting if the source
    supports more than one, the editor's first note is exactly this.
 3. Draft **text only**, in the structure above, with bracketed image
@@ -256,6 +340,57 @@ CLAUDE.md.
    unless Carmen approved them, no publication names in the body, every image credited with a licensed
    source, title matches the actual scope of the piece.
 
+## Working from Grok's research
+
+0. **Ask Grok, automatically.** Carmen doesn't relay messages to Grok.
+   Claude creates a Google Doc in DFB > Inbox
+   (`1yn5hJQy6o8zgYiRneoTp3OmvFiMHhNs0`) titled
+   `Request for Grok, FashionUnited, <short topic>, <D Month YYYY>`
+   with: topic, short topic for the file name, items, seasons, what to
+   record from Trendalytics (search volume, year-on-year change,
+   lifecycle label, date looked), the Google Trends comparison wanted
+   (terms on one chart, worldwide, past 5 years, January to November
+   averages), what DFB already covers, and the exact name to save as.
+   Grok's DFB Article Scout routine picks it up within a couple of
+   hours. Then schedule a check in this session (`send_later`, about
+   3 hours) that reads Drive for the research doc; if it isn't there,
+   schedule another check, and after 24 hours tell Carmen the routine
+   may not be running. First request: 2 Dec 2026, after the ballet
+   flat (`1dGDFP3Q91zLYNW3tfMuKh8VcNnz-cm4fyZpg9oooJhQ`).
+   Once a draft exists, add to the request doc (Claude owns it, so it
+   can append) a numbered list of the draft's claims Claude couldn't
+   open itself, for Grok to mark Confirmed or Not confirmed with a
+   screenshot, and the chart data wanted as CSVs in DFB > Inbox
+   (Google Trends weekly, all terms in one comparison so they share a
+   scale; Trendalytics as one table: item, search volume, year-on-year
+   change, lifecycle label, date, screenshot name). Charts are built
+   from those CSVs only after Carmen approves the text.
+1. Find the doc: Drive search for titles containing
+   `Grok research, FashionUnited` in DFB > Inbox, newest first, and
+   confirm the topic matches. Also look in DFB > Inbox for Carmen's own
+   Google Trends CSVs and Trendalytics exports for the same topic.
+2. Read "Not found" and "Trendalytics" first, so the gaps are known
+   before drafting.
+3. Treat every number as a lead. Open the link and confirm the figure,
+   what it measures, the period and the region before it goes in. If
+   the page won't open, it doesn't go in the body: list it in the
+   delivery notes as unverified. Blog and affiliate numbers stay out
+   even when Grok saved them.
+4. DFB's own runway numbers come from `dfb-data` (Paris SS27 tags
+   footwear, accessories and garments per look), never from Grok.
+   Say plainly where the taxonomy can't answer (e.g. heel height,
+   straps), per CLAUDE.md's vagueness rule.
+5. Pick the angle from the evidence, not from Grok's summary. If the
+   research supports more than one angle, ask Carmen before drafting
+   (standing rule 1).
+6. Claude writes the piece, the title options and standfirsts. Grok never
+   does. Tags and metadescription are the editor's (rule 21).
+7. Use the FashionUnited links Grok found for in-body hyperlinks
+   (standing rule 14), and build "Other references" from the verified
+   sources only (standing rule 13).
+8. Grok's files are read-only for Claude's Drive connector. Never edit
+   Grok's doc; keep notes in the draft in `drafts/`.
+
 ## What Claude doesn't do here
 
 - Doesn't rewrite Carmen's argument, it reshapes order and register to
@@ -264,3 +399,12 @@ CLAUDE.md.
 - Doesn't add shopping or affiliate links.
 - Doesn't invent quotes, brand statements or press coverage to fill a
   section.
+
+## Reference patterns (from the Reference library)
+
+Grok's Reference library sheet (DFB > Inbox, `1G8uB6nOw67G3SV6p0rM3SJI6119CSB-AOMYkI3AcXQU`) collects
+best-selling Substack posts in this genre. When a row is marked "Carmen likes it? Yes", summarise its
+structure and visual notes here (never its wording), with the date and the link, and mark the row's
+"Used in skill" column.
+
+- (none yet)

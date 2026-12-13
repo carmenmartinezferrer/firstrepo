@@ -67,3 +67,12 @@ Check every slide for: titles matching the colours actually shown, swatch labels
 ## 7. Handover
 
 Table of looks and hex codes, what needed hand cleanup and why, anything to confirm (brand TBC, colour choices, brighter alternatives), the usual standing notes (hex from photo not Pantone, Questrial stand-in, images need a licence before posting: Launchmetrics or brand press offices), then the source list with links, her screenshots marked "your uploads, no public link".
+
+## Canva text style (Carmen, 30 Nov 2026, every Canva design)
+
+All text in Canva is **Century Gothic, line spacing 0.97, letter spacing -69** (Canva's scale; the API reports `lineHeight: 0.97`, `letterSpacing: -0.069`).
+
+- The Canva connector's `format_text` can set `line_height` (use 0.97) but not the font or the letter spacing, so those come from the template. Never change a template element's font or spacing.
+- For new text, duplicate an existing text element of the same design and change its words, rather than `add_text`, so the font and spacing carry over.
+- After editing, check each text element's `formatting` in the returned document. If any has a line height other than 0.97 or a letter spacing other than -0.069, list those elements for Carmen in the report instead of leaving them silently.
+- Designs Carmen made herself are not restyled unless she asks; this rule covers text Claude writes or rewrites.
