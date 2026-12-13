@@ -138,7 +138,25 @@ Every week the Notes style is checked against what actually works, Carmen's own 
 
 ### Weekly learnings
 
-- (first update Sunday 13 Dec 2026)
+**Week of 7 Dec 2026** (swipe file rows for 7 Dec, against Carmen's Notes history to 30 Nov; shapes only)
+
+1. **Verdict first, data as the proof.** The swipe file's most-replied business Notes open on one clear
+   stance with a plain reason (Steve Eisman, c-407335056; Jim Acosta, c-406032837). Carmen's own best
+   shape is the same: the Miu Miu Note opened on a verdict and credited the data (364 likes, 360 new
+   subscribers, 11 Mar), while her late-November Notes that opened on a label ("5 shifts I'm seeing this
+   week", 20 likes) or a link share (1 to 4 likes) did far less. Use it: line one says what Carmen thinks.
+2. **React the same day and name the person or house in line one.** The fashion swipe leader tied a
+   much-watched TV moment to a named designer within hours (Emilee Russell, c-405413336, 1,053 likes).
+   Carmen's Blazy Designer of the Year Note went out the same night and got her most replies of late
+   November (12 likes, 4 replies, 30 Nov). Use it: one Note a week is a same-day reaction.
+3. **Let the image carry it, keep the caption short and point into the photos.** 5 of the 6 fashion
+   rows are image Notes with a one-line caption, several hinting that the answer is in the pictures
+   (Anna Newton, c-406586545). Carmen's personal photo Notes (Coruña 4 likes, London rain 6 likes) had no
+   hook pointing into the images. Use it: chart or runway image Notes get a one-line caption that makes
+   people look at the image.
+
+Gap: the Notes history sheet stops at 30 Nov, so December Notes can't be scored yet (Grok to refresh it).
+Small sample: one week of swipe rows, 6 of them fashion; treat as early signals.
 
 ## Reference patterns (from the Reference library)
 
