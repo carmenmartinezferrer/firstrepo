@@ -50,10 +50,15 @@ Patterns go in here only when they have **two or more Reels behind them** in the
 
 ### 2b. Patterns learned from the Scout's research
 
-No entries yet. The first Scout run fills the swipe file, and after it Claude distils the repeated patterns here with this layout:
+Distilled from the Reel swipe file (11 Reels logged 4 and 14 Dec 2026). Views and multiples are Grok's, as displayed on Instagram; "why it worked" is still Grok's hypothesis until the DFB ledger confirms it.
 
 | Pattern name | What it is, in one line | Reels behind it (links from the swipe file) | Typical hook type and length | How DFB should use it | Added on |
 |---|---|---|---|---|---|
+| Verdict and receipts | A blunt verdict in the first line, then two named brand examples as proof, then a prediction or a question | [DgLMVXAokfo](https://www.instagram.com/reel/DgLMVXAokfo/) (12x), [DfSg5xKIM5Q](https://www.instagram.com/reel/DfSg5xKIM5Q/) (4x), [DfZ_rATiOYS](https://www.instagram.com/reel/DfZ_rATiOYS/) (75x) | Verdict, 2 to 8 words; 40 to 115 s | DFB's receipts are numbers, not just examples: one DFB data point per brand, sourced on screen | 14 Dec 2026 |
+| Name the behaviour | Give a new behaviour a short name (often by borrowing a familiar frame, like "-washing"), then prove it with named brands | [DgLMVXAokfo](https://www.instagram.com/reel/DgLMVXAokfo/), [DfSg5xKIM5Q](https://www.instagram.com/reel/DfSg5xKIM5Q/) | Verdict that is the name itself; 40 to 60 s, no CTA | Only when DFB's data shows the behaviour; the name must be DFB's own, never a creator's term | 14 Dec 2026 |
+| Backstory with a late twist | A news peg as a big claim (first-ever, a number, a paradox), the origin story, then a surprising fact near the end that pays off staying | [Dfpq01bC1FL](https://www.instagram.com/reel/Dfpq01bC1FL/) (56x), [DfekpsSCuTM](https://www.instagram.com/reel/DfekpsSCuTM/) (7x), [DfxRKg3BTMB](https://www.instagram.com/reel/DfxRKg3BTMB/) (16x), [DgSG87hCKnj](https://www.instagram.com/reel/DgSG87hCKnj/) (3x) | First-ever claim, number first or paradox; 90 to 160 s, ends on a comment question | DFB's twist is a number nobody expects (a search spike, a share of looks), placed in the last third | 14 Dec 2026 |
+| Before and after | Then versus now for one house, with archive or chart cutaways, ending on "can it turn around?" | [Df2a3KTiUNq](https://www.instagram.com/reel/Df2a3KTiUNq/) (6x), [DgvLDWIAN40](https://www.instagram.com/reel/DgvLDWIAN40/) (views not visible) | Question with an instant answer, or a norm-breaking claim; 120 to 130 s | DFB's before and after is a search or runway chart across the designer change, starting before the hire date | 14 Dec 2026 |
+| Animated mechanism | A question hook, then the business mechanism shown with animated numbers (worked example or one chart per company), closing question | [Dg78PndRaaY](https://www.instagram.com/reel/Dg78PndRaaY/), [Dg4mojniJNO](https://www.instagram.com/reel/Dg4mojniJNO/) (views not visible, structure only) | Question; 65 to 110 s, 16 to 23 numbers, graphics most of the screen time | Performance unknown (views hidden). Try once with real DFB numbers and measure before calling it proven | 14 Dec 2026 |
 
 Rules for adding a row:
 - Name the pattern by what it does, not by the creator.
