@@ -196,7 +196,8 @@ You don't need to name the skill. It loads when your message matches. Naming it 
 ### 2.10c `dfb-notes` (Substack Notes, 4 a day)
 
 - **Where**: any firstrepo chat on `main`; the Sunday "DFB weekly growth run" task uses it automatically.
-- **Needs**: nothing. It reads Grok's "Substack Notes history" sheet for her latest style and the facts bank in the skill.
+- **Needs**: nothing. It reads Grok's "Substack Notes history" sheet (likes, restacks, replies and, since 14 Dec, new
+  subscribers and followers per Note) for what works, and the facts bank in the skill.
 - **Say**: "Notes for next week" / "A Note about the Fendi decode" / "Career Notes about how I juggle DFB".
 - **Gives**: 4 Notes a day (08:00, 12:30, 17:30, 20:00) in the DFB Growth Plan sheet, tab Notes queue, each with
   its source. Mark Approve = Yes and Grok posts it at that time. Grok never posts a row that isn't Yes.

@@ -24,6 +24,11 @@ Grok saves its tables to **DFB > Inbox** in the DFB Google Drive (folder id `1yn
 - `Substack post by post` (Google Sheet): date, title, free/paid, email recipients, open rate, views,
   new free subscribers, new paid subscribers, likes, comments, restacks, plus the raw Substack Stats CSV exports.
 - `Reels follows` (Google Sheet): date, first line, link, follows, as read from each Reel's Insights in the app.
+- `Substack Notes history` (Google Sheet, `1xCpRan-1TqQ_nxe71NtYH5ie2wGPzLZ2ZAS_LE1XfPc`): every Note with likes,
+  restacks, replies, **new subscribers and new followers per Note**, read from each Note's stats on Substack
+  (Grok's Data analyst, every Sunday, backfilled from 1 Nov 2026; added 14 Dec 2026). In every weekly report,
+  rank the week's Notes by new subscribers, then followers, and compare the week's total with the weeks before.
+  A blank cell means not collected, never 0.
 
 If a Grok table is missing or older than the analysis window, say so in the report and analyse what exists.
 Never invent the missing numbers.

@@ -135,7 +135,13 @@ Every week the Notes style is checked against what actually works, Carmen's own 
   `1Oe59lXdtds_ODVNmqd_7eDhWF1ym5LTA13tGpU3bVAw`) every Saturday with the week's 15 most successful Notes:
   10 from fashion, beauty, business and careers writers, 5 from anywhere on Substack. Likes, restacks,
   replies, type, length, first line, why it worked and structure.
-- **Carmen's Notes:** the Substack Notes history sheet (likes, restacks, replies, new subscribers).
+- **Carmen's Notes:** the Substack Notes history sheet (DFB > Inbox, `1xCpRan-1TqQ_nxe71NtYH5ie2wGPzLZ2ZAS_LE1XfPc`:
+  likes, restacks, replies, new subscribers, new followers per Note) and the Result column of the Notes queue.
+  Grok can read which Note brought which subscribers on Substack (Carmen, 14 Dec 2026), so both are filled
+  for every Note: DFB Publisher writes "X likes, X restacks, X replies, X new subscribers, X new followers"
+  in Result the day after posting, and Grok's Data analyst adds the week's Notes to the history sheet every
+  Sunday before the growth run. **Subscribers and followers per Note are the main score**, likes come second.
+  A blank means "not collected", never 0: say so in the learnings rather than reading it as a flop.
 - **Every Sunday** the growth run compares them and writes what's new into "Weekly learnings" below:
   hook shapes, lengths, formats, times and topics that worked or flopped, with links and the week. The
   next week's Notes use them straight away. Rows Carmen marks Yes in the swipe file count double.
@@ -160,7 +166,8 @@ Every week the Notes style is checked against what actually works, Carmen's own 
    hook pointing into the images. Use it: chart or runway image Notes get a one-line caption that makes
    people look at the image.
 
-Gap: the Notes history sheet stops at 30 Nov, so December Notes can't be scored yet (Grok to refresh it).
+Gap: the Notes history sheet stops at 30 Nov, so December Notes can't be scored yet (Grok to refresh it;
+since 14 Dec it also backfills new subscribers and followers per Note from 1 Nov).
 Small sample: one week of swipe rows, 6 of them fashion; treat as early signals.
 
 ## Reference patterns (from the Reference library)
