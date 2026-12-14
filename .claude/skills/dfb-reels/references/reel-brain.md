@@ -39,7 +39,7 @@ An idea from outside only becomes a DFB Reel if it passes every line. If it fail
 
 Patterns go in here only when they have **two or more Reels behind them** in the swipe file, or one Reel plus a DFB result. One Reel is an example, not a pattern, and stays in the sheet.
 
-### 2a. Known patterns DFB already uses (from the formula and Carmen's own results)
+### 2a. Old patterns (RETIRED by Carmen, 14 Dec 2026: do not use; use 2b)
 
 | Pattern | Where it comes from | Use it for | Status |
 |---|---|---|---|

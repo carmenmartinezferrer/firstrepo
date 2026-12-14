@@ -1,4 +1,6 @@
-# DFB Reels Formula — Reference Doc
+# DFB Reels Formula (RETIRED)
+
+**Retired by Carmen on 14 Dec 2026. Do not use for new Reels.** Reels now use the five patterns in `reel-brain.md`, section 2b. Kept only as history.
 
 Built from 8 transcripts of consistently-viral creators.
 

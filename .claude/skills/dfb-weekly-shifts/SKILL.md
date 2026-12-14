@@ -170,7 +170,7 @@ The scheduled task's own text drives these steps; this is what worked and what C
 
 **The voice says the shift, the screen shows the number.** Each beat's voiceover is the shift line (the behaviour change), spoken plainly; the on-screen text carries that shift's number. **One spoken number in the whole Reel**, the hard stat, placed at the peak (the last beat before the close). Everything else is shown, not said. It does not reuse the carousel's slide copy.
 
-Use the DFB Reels method from `.claude/skills/dfb-reels/references/formula.md`, section 3 (Master formula) and section 6 (three acts, rising attention peaks, every sentence has a job), adapted to a five-shift list:
+The old DFB Reels Formula (`formula.md`) is retired (Carmen, 14 Dec 2026). The weekly list Reel keeps the shape below, and its strongest shift is told with the **Verdict and receipts** pattern from `.claude/skills/dfb-reels/references/reel-brain.md`, section 2b (a verdict line, the number as proof). If Carmen wants a single-shift Reel instead of the list, write it with one of the five patterns there:
 
 - **Hook (0-3s):** "I'm a fashion data analyst, and these are the 5 shifts I'm seeing right now." Or a sharper tension-first line if the week has one. The on-screen hook text has to work with the sound off.
 - **Five beats (about 7s each):** one spoken sentence or two per shift, the shift itself, with its number on screen. **Order them so the attention peaks climb**: the beat with the spoken hard stat goes last.
