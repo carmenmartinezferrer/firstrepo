@@ -22,7 +22,7 @@
 
 **Hooks to test (Carmen, 14 Dec; body stays identical, swap only the first line, post as Trial Reels):**
 
-- A (Kering crash + verdict): "Kering's shares are near a ten-year low, and Gucci's answer was to cut its prices. Here's why that won't work."
+- A (Kering crash + verdict): "Kering's shares are near a ten-year low, and Gucci has started cutting its prices. Here's why I don't think that's enough." (Fixed 14 Dec: the first version implied Gucci cut prices because of the share price, which no source says.)
 - B (question to the viewer): "Would you buy Gucci if it was cheaper? Because that's exactly the bet Gucci just made."
 - C (It isn't X): "Gucci's problem isn't its prices, and one number proves it."
 
