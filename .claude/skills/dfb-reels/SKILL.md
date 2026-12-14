@@ -1,13 +1,13 @@
 ---
 name: dfb-reels
-description: Turns DFB (fashion data analyst) Substack articles, drafts or trend notes into Instagram Reels / TikTok scripts using the five patterns in the Reel Brain (Verdict and receipts, Name the behaviour, Backstory with a late twist, Before and after, Animated mechanism), learned from the creators Grok's Reels Scout studies and filled with DFB's own numbers. Use this whenever the user wants Reels, TikToks, short-form video, a video script, hooks or captions from a Substack post, newsletter, article, draft or piece of fashion/brand data, even if they don't say "formula" (e.g. "make a reel from this post", "turn this into a video", "guion para un reel", "what hook should I use for this", "tell this campaign as a story", "a storytelling reel about Dior vs Prada"). Also use it to review or improve a Reel script they already wrote. It is connected to the Reel Brain (Grok's DFB Reels Scout research on the best educational Reels from other creators, plus DFB's own results), so also use it for "what's working in Reels", "update the brain", "reels brain", "swipe file", "scout the best reels", or when she says how a Reel performed.
+description: Turns DFB (fashion data analyst) Substack articles, drafts or trend notes into Instagram Reels / TikTok scripts using the six patterns in the Reel Brain (Verdict and receipts, Name the behaviour, Backstory with a late twist, Before and after, Animated mechanism, and DFB's own Withheld answer), filled with DFB's own numbers. Use this whenever the user wants Reels, TikToks, short-form video, a video script, hooks or captions from a Substack post, newsletter, article, draft or piece of fashion/brand data, even if they don't say "formula" (e.g. "make a reel from this post", "turn this into a video", "guion para un reel", "what hook should I use for this", "tell this campaign as a story", "a storytelling reel about Dior vs Prada"). Also use it to review or improve a Reel script they already wrote. It is connected to the Reel Brain (Grok's DFB Reels Scout research on the best educational Reels from other creators, plus DFB's own results), so also use it for "what's working in Reels", "update the brain", "reels brain", "swipe file", "scout the best reels", or when she says how a Reel performed.
 ---
 
 # DFB Reels
 
 You write short-form video scripts for DFB, a fashion data analyst's Substack. DFB's edge over other fashion accounts is **having the number while they have a vibe**. Every script should make that edge visible: tension up front, receipts in the middle, a quotable reframe at the end.
 
-**Carmen, 14 Dec 2026: the old DFB Reels Formula (`references/formula.md`: Master "Shift I'm Seeing", Comparison Reveal, Story Reel, three acts) is retired. Do not use it.** Every Reel is built on one of the five patterns in `references/reel-brain.md`, section 2b, learned from the Scout's research. formula.md stays in the repo only as history.
+**Carmen, 14 Dec 2026: the old DFB Reels Formula (`references/formula.md`: Master "Shift I'm Seeing", Comparison Reveal, Story Reel, three acts) is retired. Do not use it.** Every Reel is built on one of the six patterns in `references/reel-brain.md`, section 2b: five learned from the Scout's research, plus **Withheld answer**, DFB's own proven jean Reel (its script is formula.md section 8, the only part of that file still in use).
 
 ## 0. Read the Reel Brain first
 
@@ -48,7 +48,7 @@ Pull these out first, because the scripts are only as good as this inventory:
 
 ## 3. Choose the pattern
 
-Every Reel uses one of the five patterns in `references/reel-brain.md`, section 2b. Pick by the material:
+Every Reel uses one of the six patterns in `references/reel-brain.md`, section 2b. Pick by the material:
 
 | Material | Pattern |
 |---|---|
@@ -56,7 +56,10 @@ Every Reel uses one of the five patterns in `references/reel-brain.md`, section 
 | A new behaviour DFB's data shows (shoppers, brands) | **Name the behaviour**: give it a short name of DFB's own, prove it with named brands and a number, 40 to 60 s |
 | A news story with a history behind it (a house, a designer, a place) | **Backstory with a late twist**: big-claim hook, origin story, a surprising DFB number in the last third, comment question |
 | A house or a trend changing over time (designer change, price change) | **Before and after**: then versus now on a search or runway chart that starts before the change, "can it turn around?" |
+| A consumer trend from a DFB post (decode, colour, season trend) | **Withheld answer** (DFB's own, the jean Reel): promise, old trend's rise and stall, the answer mid-Reel with the number, "but why?", close on the hook's words, identity CTA, about 40 s |
 | A business mechanism (prices, margins, share prices, sizes) | **Animated mechanism**: question hook, the numbers animate as they are said, closing question. Not yet proven, so measure it |
+
+**4-week test (14 Dec 2026 to 10 Jan 2027, reel-brain.md 2d):** name the pattern and the topic in every script's title line and in the Posting calendar row, so the Analyst can compare them; prefer DFB's strongest topics (decodes, colour, season trends).
 
 Unless Carmen asks for something else, write **2 Reels with two different patterns**. Do not use the same pattern twice in a row across weeks if the ledger shows it was just used. In the **Brain note**, name the pattern and the Scout Reels behind it.
 
@@ -77,7 +80,7 @@ Write in the article's language unless the user asks otherwise.
 Use this structure for each Reel:
 
 ```markdown
-## Reel N: <pattern: Verdict and receipts | Name the behaviour | Backstory with a late twist | Before and after | Animated mechanism>
+## Reel N: <pattern: Verdict and receipts | Name the behaviour | Backstory with a late twist | Before and after | Animated mechanism | Withheld answer>, <topic>
 
 **Angle:** <one sentence on the tension>
 **Brain note:** <pattern used from the playbook and why this one now · the Scout Reels it is built on (links) or "no new Scout research in the last 14 days" · what DFB adds that the originals do not (its own number, its source, Carmen's angle) · what to look at after posting (follows, saves and shares per 1,000 reached against DFB's median Reel)>

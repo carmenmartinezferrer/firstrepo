@@ -1,6 +1,6 @@
 # DFB Reels Formula (RETIRED)
 
-**Retired by Carmen on 14 Dec 2026. Do not use for new Reels.** Reels now use the five patterns in `reel-brain.md`, section 2b. Kept only as history.
+**Retired by Carmen on 14 Dec 2026. Do not use for new Reels.** Reels now use the six patterns in `reel-brain.md`, section 2b. The one exception: section 8 (the jean Reel) is the reference for the **Withheld answer** pattern, brought back the same day because it is DFB's only proven Reel.
 
 Built from 8 transcripts of consistently-viral creators.
 

@@ -59,6 +59,7 @@ Distilled from the Reel swipe file (11 Reels logged 4 and 14 Dec 2026). Views an
 | Backstory with a late twist | A news peg as a big claim (first-ever, a number, a paradox), the origin story, then a surprising fact near the end that pays off staying | [Dfpq01bC1FL](https://www.instagram.com/reel/Dfpq01bC1FL/) (56x), [DfekpsSCuTM](https://www.instagram.com/reel/DfekpsSCuTM/) (7x), [DfxRKg3BTMB](https://www.instagram.com/reel/DfxRKg3BTMB/) (16x), [DgSG87hCKnj](https://www.instagram.com/reel/DgSG87hCKnj/) (3x) | First-ever claim, number first or paradox; 90 to 160 s, ends on a comment question | DFB's twist is a number nobody expects (a search spike, a share of looks), placed in the last third | 14 Dec 2026 |
 | Before and after | Then versus now for one house, with archive or chart cutaways, ending on "can it turn around?" | [Df2a3KTiUNq](https://www.instagram.com/reel/Df2a3KTiUNq/) (6x), [DgvLDWIAN40](https://www.instagram.com/reel/DgvLDWIAN40/) (views not visible) | Question with an instant answer, or a norm-breaking claim; 120 to 130 s | DFB's before and after is a search or runway chart across the designer change, starting before the hire date | 14 Dec 2026 |
 | Animated mechanism | A question hook, then the business mechanism shown with animated numbers (worked example or one chart per company), closing question | [Dg78PndRaaY](https://www.instagram.com/reel/Dg78PndRaaY/), [Dg4mojniJNO](https://www.instagram.com/reel/Dg4mojniJNO/) (views not visible, structure only) | Question; 65 to 110 s, 16 to 23 numbers, graphics most of the screen time | Performance unknown (views hidden). Try once with real DFB numbers and measure before calling it proven | 14 Dec 2026 |
+| Withheld answer (DFB's own) | Promise a payoff in the hook, walk through the old trend's rise and stall, reveal the answer mid-Reel with the number, "but why?", close on the hook's words, identity CTA ("I'm a fashion data analyst… follow me") | Carmen's jean Reel, Nov 2026, about 12K views in 24 hours, several times her usual (script and beat map in formula.md section 8, kept for this pattern only) | "Just hear me out" opener then a promise; about 40 s, about 130 words, 3 numbers | Consumer trend Reels from a DFB post (decodes, colour, season trends). The only pattern proven on DFB's own account | 14 Dec 2026 (brought back by Carmen) |
 
 Rules for adding a row:
 - Name the pattern by what it does, not by the creator.
@@ -74,6 +75,14 @@ Hooks that came out of the swipe file, sorted by hook type, with the Reel link. 
 |---|---|---|---|
 
 ---
+
+## 2d. The 4-week pattern test (Carmen, 14 Dec 2026)
+
+From **14 Dec 2026 to 10 Jan 2027** every DFB Reel uses one of the six patterns in 2b and is logged in the ledger below with its pattern. On **Mon 11 Jan 2027** the DFB Analyst compares the patterns on DFB's own numbers:
+- **Main measure:** follows per 1,000 accounts reached. Then saves and shares per 1,000 reached, and views against DFB's median Reel.
+- **Fair comparison:** note each Reel's topic (decode, colour, season trend, brand, career), because the Analyst found season indexes and decodes bring most of DFB's follows and brand posts convert poorly. Compare patterns within a topic where possible.
+- **Small samples:** one Reel is an example, two the minimum for a read. Say how many Reels each pattern had.
+- **Outcome:** Carmen keeps the patterns that beat DFB's median Reel and drops the ones that don't. Record the decision here with the date.
 
 ## 3. DFB ledger (own results)
 
