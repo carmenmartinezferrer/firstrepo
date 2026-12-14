@@ -4,7 +4,7 @@
 
 **Inputs:** Scout research and transcripts, week of 13 Dec 2026 (fresh). No DFB Analyst report read for this set. Ben Gallagher's three Reels studied for structure and animation style only, none of his wording, examples, sequence or argument used (checked line by line, see "Originality check" at the end).
 
-**Retention devices (reel-brain 2e, added on main 14 Dec):** every Reel names at least one in its Brain note. Bust a belief now appears in three of the four, which makes the device comparison weak. If you want variety for the test, Reel 4 could open with "It isn't X, it isn't Y, it's Z" instead, e.g. "It isn't the economy, it isn't the prices, it's house-picking", but that changes your hook, so it's your call. No script lines were changed for this note.
+**Retention devices (reel-brain 2e, added on main 14 Dec):** every Reel names at least one in its Brain note. Bust a belief now appears in three of the four, which makes the device comparison weak. Carmen decided on 14 Dec to keep Reel 4's hook as it is, so the test will flag Bust a belief as the device with the most Reels behind it. No script lines were changed for this note.
 
 **Posting note:** Reels 1 and 4 both use the Dior vs Gucci footfall numbers. Don't post them in the same week, or post only one of them.
 
@@ -144,7 +144,7 @@ Hashtags: #luxuryfashion #kering #gucci #fashionbusiness #fashiondata
 
 **Angle:** The luxury slowdown is really a behaviour DFB can name and prove with three different data sources: the money stays in luxury and moves between houses.
 
-**Brain note:** Name the behaviour + retention device **Bust a belief** (2e: "people are quitting luxury", broken by three data sources). Option to test a different device here, see the devices note at the top (2b: DgLMVXAokfo, DfSg5xKIM5Q). The name, "house-picking", is DFB's own. It's proved with store visits, platform sales and Carmen's own Google count, three independent sources pointing the same way (CLAUDE.md: say so when sources agree). 45 to 50 s, no CTA, as the pattern runs. Measure saves and shares per 1,000 reached: a named behaviour is the kind of idea people send to a friend.
+**Brain note:** Name the behaviour + retention device **Bust a belief** (2e: "people are quitting luxury", broken by three data sources). (2b: DgLMVXAokfo, DfSg5xKIM5Q). The name, "house-picking", is DFB's own. It's proved with store visits, platform sales and Carmen's own Google count, three independent sources pointing the same way (CLAUDE.md: say so when sources agree). 45 to 50 s, no CTA, as the pattern runs. Measure saves and shares per 1,000 reached: a named behaviour is the kind of idea people send to a friend.
 
 **Hook (on-screen, frame 1):** People aren't quitting luxury, they're house-picking
 
