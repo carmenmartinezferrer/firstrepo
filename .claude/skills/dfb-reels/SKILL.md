@@ -61,6 +61,8 @@ Every Reel uses one of the six patterns in `references/reel-brain.md`, section 2
 
 **4-week test (14 Dec 2026 to 10 Jan 2027, reel-brain.md 2d):** name the pattern and the topic in every script's title line and in the Posting calendar row, so the Analyst can compare them; prefer DFB's strongest topics (decodes, colour, season trends).
 
+**Retention devices (reel-brain.md 2e):** use at least one of the five per Reel (result first, it isn't X or Y it's Z, bust a belief, "but there's a better way", "this won't work unless…") and name it in the Brain note. When Carmen is stuck for ideas, offer them.
+
 Unless Carmen asks for something else, write **2 Reels with two different patterns**. Do not use the same pattern twice in a row across weeks if the ledger shows it was just used. In the **Brain note**, name the pattern and the Scout Reels behind it.
 
 ## 4. Write each Reel

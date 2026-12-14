@@ -76,6 +76,20 @@ Hooks that came out of the swipe file, sorted by hook type, with the Reel link. 
 
 ---
 
+## 2e. Retention devices (Carmen's inspiration list, 14 Dec 2026)
+
+Five ways to keep people watching, saved by Carmen for when she's short of ideas. They work inside any pattern in 2b (they are moves, not structures). Use at least one per Reel and name it in the Brain note, so the ledger can show which ones keep people watching.
+
+| Device | How it works | DFB version |
+|---|---|---|
+| Result first, then the steps | Show the finished result up front, then walk back through every step so people learn as they go | Open on the final chart or number, then show how the data got there |
+| It isn't X, it isn't Y, it's Z | Rule out two obvious answers before the real one, so people stay to hear Z | "It isn't the price, it isn't the designer, it's…" with the number that proves Z |
+| Bust a belief | Name something everyone believes, then prove it wrong with data | DFB's natural move: the belief, then the number that breaks it |
+| "But there's a better way" | Just when people think they've got it, re-hook with a better answer | Mid-Reel turn to a second, stronger data point |
+| "This won't work unless…" | Promise one condition everything depends on, and hold it back | "None of this matters unless…" before the deciding number |
+
+Test: from 14 Dec 2026 the ledger records the device(s) used next to the pattern. After the 4-week pattern test, compare average watch time by device as well as by pattern (small samples flagged).
+
 ## 2d. The 4-week pattern test (Carmen, 14 Dec 2026)
 
 From **14 Dec 2026 to 10 Jan 2027** every DFB Reel uses one of the six patterns in 2b and is logged in the ledger below with its pattern. On **Mon 11 Jan 2027** the DFB Analyst compares the patterns on DFB's own numbers:
@@ -88,9 +102,9 @@ From **14 Dec 2026 to 10 Jan 2027** every DFB Reel uses one of the six patterns 
 
 One row per DFB Reel after the Analyst has numbers for it. Fill it when Carmen says how a Reel did, or after a DFB Analyst run. Numbers come from the Analyst's report or the Instagram pull, never from memory.
 
-| Posted | Reel (first line) | Pattern used | Hook type | Length (s) | Views | Follows | Saves per 1,000 reached | Shares per 1,000 reached | Read |
+| Posted | Reel (first line) | Pattern used | Device(s) (2e) | Hook type | Length (s) | Views | Follows | Saves per 1,000 reached | Shares per 1,000 reached | Read |
 |---|---|---|---|---|---|---|---|---|---|
-| Nov 2026 | "Just hear me out on this one… the jean you'll keep seeing next year" | Withheld-answer trend Reel | Withheld answer | about 40 | about 12K in 24 hours | not recorded here | not recorded here | not recorded here | Best talking-head Reel so far, several times her usual views |
+| Nov 2026 | "Just hear me out on this one… the jean you'll keep seeing next year" | Withheld-answer trend Reel | Bust a belief (barrel is over), withheld answer | Withheld answer | about 40 | about 12K in 24 hours | not recorded here | not recorded here | not recorded here | Best talking-head Reel so far, several times her usual views |
 
 How to read the ledger: compare a pattern against **DFB's own median Reel**, not against the outside creators. Two Reels is the minimum before calling anything a result. Follows per Reel matter more than views for DFB, because the aim is the follower and the subscriber, not reach alone (the Analyst measures both).
 

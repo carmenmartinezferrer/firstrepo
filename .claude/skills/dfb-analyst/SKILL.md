@@ -119,7 +119,7 @@ Every claim cites the rows it comes from. Small counts are flagged as early sign
 
 ## Reel pattern test (Carmen, 14 Dec 2026)
 
-From 14 Dec 2026 to 10 Jan 2027 every DFB Reel is built on one of six patterns (`.claude/skills/dfb-reels/references/reel-brain.md`, sections 2b and 2d), named in the Posting calendar row. On Mon 11 Jan 2027 (or when Carmen asks "pattern test"), pull every Reel posted in the window, match each to its pattern and topic, and rank the patterns by follows per 1,000 reached, then saves and shares per 1,000 and views against DFB's median Reel. Compare within a topic where possible, flag any pattern with fewer than 2 Reels as an early signal, and write the results into the reel-brain ledger (section 3) and the decision line in 2d. Every Reel named carries its link.
+From 14 Dec 2026 to 10 Jan 2027 every DFB Reel is built on one of six patterns (`.claude/skills/dfb-reels/references/reel-brain.md`, sections 2b and 2d), named in the Posting calendar row. On Mon 11 Jan 2027 (or when Carmen asks "pattern test"), pull every Reel posted in the window, match each to its pattern and topic, and rank the patterns by follows per 1,000 reached, then saves and shares per 1,000 and views against DFB's median Reel. Compare within a topic where possible, flag any pattern with fewer than 2 Reels as an early signal, and write the results into the reel-brain ledger (section 3) and the decision line in 2d. Also compare average watch time by retention device (reel-brain.md 2e). Every Reel named carries its link.
 
 ## Rules
 
