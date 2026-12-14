@@ -4,6 +4,8 @@
 
 **Inputs:** Scout research and transcripts, week of 13 Dec 2026 (fresh). No DFB Analyst report read for this set. Ben Gallagher's three Reels studied for structure and animation style only, none of his wording, examples, sequence or argument used (checked line by line, see "Originality check" at the end).
 
+**Retention devices (reel-brain 2e, added on main 14 Dec):** every Reel names at least one in its Brain note. Bust a belief now appears in three of the four, which makes the device comparison weak. If you want variety for the test, Reel 4 could open with "It isn't X, it isn't Y, it's Z" instead, e.g. "It isn't the economy, it isn't the prices, it's house-picking", but that changes your hook, so it's your call. No script lines were changed for this note.
+
 **Posting note:** Reels 1 and 4 both use the Dior vs Gucci footfall numbers. Don't post them in the same week, or post only one of them.
 
 ---
@@ -12,7 +14,7 @@
 
 **Angle:** Gucci is fixing a desire problem with a price tag, and the numbers say the customer left the house, not luxury.
 
-**Brain note:** Verdict and receipts (2b: DgLMVXAokfo, DfSg5xKIM5Q, DfZ_rATiOYS, three outside Reels behind it). Picked because DFB has a number for each brand, which the originals don't. Ben's Gucci Reel (DgvLDWIAN40) tells the story as a backstory; this one gives the verdict in the first line and backs it with footfall and the HSBC price survey. Measure follows, saves and shares per 1,000 reached against DFB's median brand Reel, not the decodes (the Analyst found brand posts convert worse).
+**Brain note:** Verdict and receipts + retention device **Bust a belief** (2e: the belief that a price cut brings shoppers back, broken by the footfall and Lyst numbers) (2b: DgLMVXAokfo, DfSg5xKIM5Q, DfZ_rATiOYS, three outside Reels behind it). Picked because DFB has a number for each brand, which the originals don't. Ben's Gucci Reel (DgvLDWIAN40) tells the story as a backstory; this one gives the verdict in the first line and backs it with footfall and the HSBC price survey. Measure follows, saves and shares per 1,000 reached against DFB's median brand Reel, not the decodes (the Analyst found brand posts convert worse).
 
 **Hook (on-screen, frame 1):** Cheaper Gucci won't fix empty Gucci stores
 
@@ -54,7 +56,7 @@ Hashtags: #gucci #luxuryfashion #fashionbusiness #fashiondata #dior
 
 **Angle:** Gucci's before and after the price cut, on DFB's own search chart, and the honest answer that the price tag hasn't moved the line yet.
 
-**Brain note:** Before and after (2b: Df2a3KTiUNq, plus DgvLDWIAN40, Ben's Gucci Reel, views hidden). DFB's before and after is a Google search chart that starts long before the price cut, which neither original has. The Chanel line is the DFB twist: a house that did turn its search line round, and not with a price cut. Length: about 70 s, shorter than the pattern's 120 to 130 s, because DFB's talking-head Reels do best around 40 s. Measure against DFB's median brand Reel.
+**Brain note:** Before and after + retention device **"But there's a better way"** (2e: the mid-Reel turn to Chanel, a second, stronger data point that shows what does move the line) (2b: Df2a3KTiUNq, plus DgvLDWIAN40, Ben's Gucci Reel, views hidden). DFB's before and after is a Google search chart that starts long before the price cut, which neither original has. The Chanel line is the DFB twist: a house that did turn its search line round, and not with a price cut. Length: about 70 s, shorter than the pattern's 120 to 130 s, because DFB's talking-head Reels do best around 40 s. Measure against DFB's median brand Reel.
 
 **Hook (on-screen, frame 1):** Gucci cut its prices. Did anyone search for it more?
 
@@ -97,7 +99,7 @@ Hashtags: #gucci #chanel #luxuryfashion #fashiondata #googletrends
 
 **Angle:** The stock market and the shoppers are telling two different stories about luxury, and the mechanism is that a share price is a bet on a group, and a group rises and falls with its biggest house.
 
-**Brain note:** Animated mechanism (2b: Dg78PndRaaY and Dg4mojniJNO, both Ben, views hidden, structure only). Not yet proven, so this is the test Reel for the pattern. Ben runs one share chart per company and asks if it's a pricing problem; DFB uses one company, puts the shopper data next to it, and explains why the two disagree. About 12 numbers on screen (the pattern runs 16 to 23), with only 5 spoken. Graphics most of the screen time, built as counting bars on DFB's off-white with pink for the lead number.
+**Brain note:** Animated mechanism + retention devices **Result first, then the steps** (2e: the Kering crash and the Lyst growth land in the first 24 s, then the mechanism walks back through how both are true) and **Bust a belief** ("luxury is crashing") (2b: Dg78PndRaaY and Dg4mojniJNO, both Ben, views hidden, structure only). Not yet proven, so this is the test Reel for the pattern. Ben runs one share chart per company and asks if it's a pricing problem; DFB uses one company, puts the shopper data next to it, and explains why the two disagree. About 12 numbers on screen (the pattern runs 16 to 23), with only 5 spoken. Graphics most of the screen time, built as counting bars on DFB's off-white with pink for the lead number.
 
 **Hook (on-screen, frame 1):** If luxury is crashing, why are people paying full price?
 
@@ -142,7 +144,7 @@ Hashtags: #luxuryfashion #kering #gucci #fashionbusiness #fashiondata
 
 **Angle:** The luxury slowdown is really a behaviour DFB can name and prove with three different data sources: the money stays in luxury and moves between houses.
 
-**Brain note:** Name the behaviour (2b: DgLMVXAokfo, DfSg5xKIM5Q). The name, "house-picking", is DFB's own. It's proved with store visits, platform sales and Carmen's own Google count, three independent sources pointing the same way (CLAUDE.md: say so when sources agree). 45 to 50 s, no CTA, as the pattern runs. Measure saves and shares per 1,000 reached: a named behaviour is the kind of idea people send to a friend.
+**Brain note:** Name the behaviour + retention device **Bust a belief** (2e: "people are quitting luxury", broken by three data sources). Option to test a different device here, see the devices note at the top (2b: DgLMVXAokfo, DfSg5xKIM5Q). The name, "house-picking", is DFB's own. It's proved with store visits, platform sales and Carmen's own Google count, three independent sources pointing the same way (CLAUDE.md: say so when sources agree). 45 to 50 s, no CTA, as the pattern runs. Measure saves and shares per 1,000 reached: a named behaviour is the kind of idea people send to a friend.
 
 **Hook (on-screen, frame 1):** People aren't quitting luxury, they're house-picking
 
