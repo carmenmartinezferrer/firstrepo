@@ -6,6 +6,10 @@
 
 **Retention devices (reel-brain 2e, added on main 14 Dec):** every Reel names at least one in its Brain note. Bust a belief now appears in three of the four, which makes the device comparison weak. Carmen decided on 14 Dec to keep Reel 4's hook as it is, so the test will flag Bust a belief as the device with the most Reels behind it. No script lines were changed for this note.
 
+**Kering's stock in hooks:** "near a ten-year low" (Reuters, 11 Dec) and "€167 on Friday" (11 Dec close) are safe. Keep "down about 80% since 2021" out of hooks until the peak is confirmed on Euronext.
+
+**Hook test:** log the hook type next to the pattern and device in the ledger, so the 11 Jan review compares them.
+
 **Posting note:** Reels 1 and 4 both use the Dior vs Gucci footfall numbers. Don't post them in the same week, or post only one of them.
 
 ---
@@ -16,7 +20,13 @@
 
 **Brain note:** Verdict and receipts + retention device **Bust a belief** (2e: the belief that a price cut brings shoppers back, broken by the footfall and Lyst numbers) (2b: DgLMVXAokfo, DfSg5xKIM5Q, DfZ_rATiOYS, three outside Reels behind it). Picked because DFB has a number for each brand, which the originals don't. Ben's Gucci Reel (DgvLDWIAN40) tells the story as a backstory; this one gives the verdict in the first line and backs it with footfall and the HSBC price survey. Measure follows, saves and shares per 1,000 reached against DFB's median brand Reel, not the decodes (the Analyst found brand posts convert worse).
 
-**Hook (on-screen, frame 1):** Cheaper Gucci won't fix empty Gucci stores
+**Hooks to test (Carmen, 14 Dec; body stays identical, swap only the first line, post as Trial Reels):**
+
+- A (Kering crash + verdict): "Kering's shares are near a ten-year low, and Gucci's answer was to cut its prices. Here's why that won't work."
+- B (question to the viewer): "Would you buy Gucci if it was cheaper? Because that's exactly the bet Gucci just made."
+- C (It isn't X): "Gucci's problem isn't its prices, and one number proves it."
+
+The original hook ("Cheaper Gucci won't fix empty Gucci stores") is dropped: visits fell 17%, the stores aren't empty. With any of A, B or C, the Verdict line in the table below is replaced by the chosen hook, and the Reel continues from "Fewer people walked into Gucci stores this year".
 
 | Beat (from the pattern) | Time | Voiceover | On-screen text | Visual |
 |---|---|---|---|---|
@@ -58,7 +68,13 @@ Hashtags: #gucci #luxuryfashion #fashionbusiness #fashiondata #dior
 
 **Brain note:** Before and after + retention device **"But there's a better way"** (2e: the mid-Reel turn to Chanel, a second, stronger data point that shows what does move the line) (2b: Df2a3KTiUNq, plus DgvLDWIAN40, Ben's Gucci Reel, views hidden). DFB's before and after is a Google search chart that starts long before the price cut, which neither original has. The Chanel line is the DFB twist: a house that did turn its search line round, and not with a price cut. Length: about 70 s, shorter than the pattern's 120 to 130 s, because DFB's talking-head Reels do best around 40 s. Measure against DFB's median brand Reel.
 
-**Hook (on-screen, frame 1):** Gucci cut its prices. Did anyone search for it more?
+**Hooks to test (Carmen, 14 Dec; body stays identical, swap only the first line, post as Trial Reels):**
+
+- A (withheld answer): "Gucci cut its prices while its own sister brands raised theirs, so I checked whether anyone actually noticed."
+- B (This won't work unless): "Gucci's price cut won't work unless one thing changes first."
+- C (personal confession, only if true for Carmen): "I swear I said I was done with Gucci, and then they cut the prices…"
+
+The original hook is dropped because "Not really" gave the answer away at 3 s and depends on the Trends pull. With any of A, B or C, the Reel continues from "Here's Gucci on Google since the start of 2024". With B, the close should pay it off: "the one thing is the product, not the price tag".
 
 | Beat (from the pattern) | Time | Voiceover | On-screen text | Visual |
 |---|---|---|---|---|
@@ -101,7 +117,13 @@ Hashtags: #gucci #chanel #luxuryfashion #fashiondata #googletrends
 
 **Brain note:** Animated mechanism + retention devices **Result first, then the steps** (2e: the Kering crash and the Lyst growth land in the first 24 s, then the mechanism walks back through how both are true) and **Bust a belief** ("luxury is crashing") (2b: Dg78PndRaaY and Dg4mojniJNO, both Ben, views hidden, structure only). Not yet proven, so this is the test Reel for the pattern. Ben runs one share chart per company and asks if it's a pricing problem; DFB uses one company, puts the shopper data next to it, and explains why the two disagree. About 12 numbers on screen (the pattern runs 16 to 23), with only 5 spoken. Graphics most of the screen time, built as counting bars on DFB's off-white with pink for the lead number.
 
-**Hook (on-screen, frame 1):** If luxury is crashing, why are people paying full price?
+**Hooks to test (Carmen, 14 Dec; body stays identical, swap only the first line, post as Trial Reels):**
+
+- A (Kering crash + paradox): "Kering's shares are near a ten-year low, and people are still paying full price for luxury, so how are both true?"
+- B (Bust a belief): "Everyone says luxury is crashing, but the shoppers clearly didn't get the memo."
+- C (current): "If luxury is crashing, why are people paying full price?"
+
+With A, cut "Here's the crash everyone's talking about," from the next beat so Kering isn't introduced twice.
 
 | Beat (from the pattern) | Time | Voiceover | On-screen text | Animation |
 |---|---|---|---|---|
@@ -146,7 +168,13 @@ Hashtags: #luxuryfashion #kering #gucci #fashionbusiness #fashiondata
 
 **Brain note:** Name the behaviour + retention device **Bust a belief** (2e: "people are quitting luxury", broken by three data sources). (2b: DgLMVXAokfo, DfSg5xKIM5Q). The name, "house-picking", is DFB's own. It's proved with store visits, platform sales and Carmen's own Google count, three independent sources pointing the same way (CLAUDE.md: say so when sources agree). 45 to 50 s, no CTA, as the pattern runs. Measure saves and shares per 1,000 reached: a named behaviour is the kind of idea people send to a friend.
 
-**Hook (on-screen, frame 1):** People aren't quitting luxury, they're house-picking
+**Hooks to test (Carmen, 14 Dec; body stays identical, swap only the first line, post as Trial Reels):**
+
+- A (current, kept by Carmen): "People aren't quitting luxury, they're house-picking."
+- B (Bust a belief, no jargon): "Luxury brands aren't losing customers, they're losing them to the house next door."
+- C (curiosity about the name): "There's a name for what's happening to Gucci, and it isn't 'the luxury slowdown'."
+
+With B or C, the next beat opens "I call it house-picking, which is when the money stays in luxury…" because the word hasn't been said yet.
 
 | Beat (from the pattern) | Time | Voiceover | On-screen text | Visual |
 |---|---|---|---|---|
