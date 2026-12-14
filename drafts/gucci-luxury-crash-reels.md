@@ -1,0 +1,208 @@
+# DFB Reels: Gucci's price cuts and the luxury share-price crash (14 Dec 2026)
+
+**Summary of the material.** Fewer people are walking into Gucci for the second year running (visits to nearly 20 tracked Gucci stores down 22% in 2025 and 17% in 2026, Placer.ai data compiled by Colliers for Reuters), while Dior's rose, and Gucci was the one house cutting prices while Saint Laurent and Bottega Veneta, in its own group, kept raising them (HSBC via WWD). At the same time shoppers are still paying full price for luxury (Lyst: full-price luxury sales up 34% in value this year) and Kering's shares closed at €166.70 on 11 Dec 2026, against about €827 at the August 2021 peak. DFB's angle across all four: the money hasn't left luxury, it has left certain houses, and a price cut or a share chart doesn't show you that on its own.
+
+**Inputs:** Scout research and transcripts, week of 13 Dec 2026 (fresh). No DFB Analyst report read for this set. Ben Gallagher's three Reels studied for structure and animation style only, none of his wording, examples, sequence or argument used (checked line by line, see "Originality check" at the end).
+
+**Posting note:** Reels 1 and 4 both use the Dior vs Gucci footfall numbers. Don't post them in the same week, or post only one of them.
+
+---
+
+## Reel 1: Verdict and receipts, Gucci price cuts (brand)
+
+**Angle:** Gucci is fixing a desire problem with a price tag, and the numbers say the customer left the house, not luxury.
+
+**Brain note:** Verdict and receipts (2b: DgLMVXAokfo, DfSg5xKIM5Q, DfZ_rATiOYS, three outside Reels behind it). Picked because DFB has a number for each brand, which the originals don't. Ben's Gucci Reel (DgvLDWIAN40) tells the story as a backstory; this one gives the verdict in the first line and backs it with footfall and the HSBC price survey. Measure follows, saves and shares per 1,000 reached against DFB's median brand Reel, not the decodes (the Analyst found brand posts convert worse).
+
+**Hook (on-screen, frame 1):** Cheaper Gucci won't fix empty Gucci stores
+
+| Beat (from the pattern) | Time | Voiceover | On-screen text | Visual |
+|---|---|---|---|---|
+| Verdict | 0 to 4s | Gucci cutting its prices won't bring its customers back, and I have the numbers to show you why. | Cheaper Gucci won't fix empty Gucci stores | Carmen to camera, Gucci store front cut in at 1s |
+| Receipt 1, Gucci | 4 to 13s | Fewer people walked into Gucci stores this year, seventeen percent fewer, and that's after twenty-two percent fewer the year before. | Gucci store visits: 2025 -22% / 2026 -17% | Two bars dropping, Gucci in pink |
+| Receipt 2, Dior | 13 to 19s | Meanwhile Dior's visits went up eleven percent, in the same year and the same economy. | Dior +11% | Dior bar rising next to Gucci's |
+| Receipt 3, the price | 19 to 30s | And here's the part that gets me, because when HSBC checked luxury prices in the second half of the year, Gucci was the one cutting, while Saint Laurent and Bottega Veneta, in Gucci's own group, were still raising theirs. | Gucci: prices down / Saint Laurent, Bottega Veneta: prices up | Three price tags, arrows down and up |
+| Reframe | 30 to 39s | So people haven't stopped paying for luxury, full-price luxury sales on Lyst grew thirty-four percent this year, they've stopped choosing Gucci, and a discount doesn't fix that. | Full-price luxury on Lyst +34% | Carmen to camera |
+| Prediction and question | 39 to 46s | My bet is the price cut moves Gucci's numbers less than its next collection will, so tell me, would a cheaper Gucci bag get you back in the store? | Would a cheaper Gucci bag get you back in? | Carmen to camera |
+
+**Full script (read-through, about 125 words):**
+Gucci cutting its prices won't bring its customers back, and I have the numbers to show you why. Fewer people walked into Gucci stores this year, seventeen percent fewer, and that's after twenty-two percent fewer the year before. Meanwhile Dior's visits went up eleven percent, in the same year and the same economy. And here's the part that gets me, because when HSBC checked luxury prices in the second half of the year, Gucci was the one cutting, while Saint Laurent and Bottega Veneta, in Gucci's own group, were still raising theirs. So people haven't stopped paying for luxury, full-price luxury sales on Lyst grew thirty-four percent this year, they've stopped choosing Gucci, and a discount doesn't fix that. My bet is the price cut moves Gucci's numbers less than its next collection will, so tell me, would a cheaper Gucci bag get you back in the store?
+
+
+**Quotable close:** People haven't stopped paying for luxury, they've stopped choosing Gucci.
+
+**Comment prompt:** Would a cheaper Gucci bag get you back in the store?
+
+**Caption:**
+Gucci is cutting prices while its own sister brands raise theirs, and fewer people are walking into its stores for the second year running.
+But full-price luxury is still selling, so is this a price problem or a desire problem?
+I break down the numbers every week on my Substack, link in bio.
+
+Hashtags: #gucci #luxuryfashion #fashionbusiness #fashiondata #dior
+
+**Data check:**
+
+- ✅ Gucci store visits -22% in 2025 and -17% in 2026 (nearly 20 stores, Placer.ai data compiled by Colliers, Reuters 11 Dec 2026, confirmed this session via Finimize and FashionNetwork's republication). These are store visits, not sales, and Reuters doesn't name the stores.
+- ⚠️ Dior +11%: in the Reuters piece as read for the 13 Dec shifts pack, **not reconfirmed this session** (the republication pages are blocked from here and search snippets don't carry the competitor numbers). Recheck on FashionNetwork before posting.
+- ✅ HSBC survey of benchmark products across 21 brands, second half of 2026: Gucci cut prices by a low single-digit percentage, Saint Laurent and Bottega Veneta raised them by a mid-single-digit percentage (WWD, about 1 Dec 2026, confirmed through the search snippet; the page itself is blocked from this session). The script says "cutting" and "raising" with no number, on purpose.
+- ✅ Lyst Year in Fashion 2026: full-price luxury sales +34% in value on Lyst (platform data, not the market), via FashionUnited.
+- Cut and why: Ben's "nobody would notice, but we did" angle and the Alessandro Michele history are not used. Four spoken numbers, one more than the jean Reel; if it runs long, drop "and that's after twenty-two percent fewer the year before".
+
+---
+
+## Reel 2: Before and after, Gucci price cuts (brand)
+
+**Angle:** Gucci's before and after the price cut, on DFB's own search chart, and the honest answer that the price tag hasn't moved the line yet.
+
+**Brain note:** Before and after (2b: Df2a3KTiUNq, plus DgvLDWIAN40, Ben's Gucci Reel, views hidden). DFB's before and after is a Google search chart that starts long before the price cut, which neither original has. The Chanel line is the DFB twist: a house that did turn its search line round, and not with a price cut. Length: about 70 s, shorter than the pattern's 120 to 130 s, because DFB's talking-head Reels do best around 40 s. Measure against DFB's median brand Reel.
+
+**Hook (on-screen, frame 1):** Gucci cut its prices. Did anyone search for it more?
+
+| Beat (from the pattern) | Time | Voiceover | On-screen text | Visual |
+|---|---|---|---|---|
+| Hook, question with an instant answer | 0 to 5s | Gucci cut its prices this autumn, so did anyone actually start searching for Gucci more? Not really, and I'll show you the chart. | Gucci cut its prices. Did anyone search for it more? | Carmen to camera, chart teased at 3s |
+| Before | 5 to 20s | Here's Gucci on Google since the start of 2024 [NEEDS DATA: what the line does, e.g. "drifting down every quarter"], and it matches the stores, because visits to the Gucci stores that are tracked fell twenty-two percent last year and another seventeen percent this year. | Gucci store visits: -22% in 2025, -17% in 2026 | Carmen's Gucci search line, 2024 to Oct 2026, in pink |
+| The change | 20 to 32s | Then, this autumn, Gucci did something the big houses almost never do, it cut prices, while Saint Laurent and Bottega Veneta, in its own group, kept raising theirs. | Gucci: prices down / its sister brands: up | Vertical marker on the chart at the price cut |
+| After | 32 to 45s | And since the cut, the line has [NEEDS DATA: what searches did in the weeks after the cut], and Kering's shares closed at a hundred and sixty-seven euros on Friday, near their lowest in ten years. | [NEEDS DATA: Gucci searches since the cut] / Kering: €167 (11 Dec) | Chart continues past the marker |
+| The twist | 45 to 60s | Now compare that with Chanel, which trailed Dior on Google for fifty-seven weeks in a row after hiring Matthieu Blazy, and then came out on top in twenty-three of the forty-seven weeks of 2026, without cutting a single price. | Chanel vs Dior on Google: 0 of 57 weeks, then 23 of 47 | Carmen's Chanel vs Dior chart |
+| Can it turn around? | 60 to 70s | So can Gucci turn it around? I think it can, but the chart says it'll be the product that does it, not the price tag. What would make you search for Gucci again? | Can Gucci turn it around? | Carmen to camera |
+
+**Full script (read-through, about 175 words with placeholders filled):**
+Gucci cut its prices this autumn, so did anyone actually start searching for Gucci more? Not really, and I'll show you the chart. Here's Gucci on Google since the start of 2024 [NEEDS DATA], and it matches the stores, because visits to the Gucci stores that are tracked fell twenty-two percent last year and another seventeen percent this year. Then, this autumn, Gucci did something the big houses almost never do, it cut prices, while Saint Laurent and Bottega Veneta, in its own group, kept raising theirs. And since the cut, the line has [NEEDS DATA], and Kering's shares closed at a hundred and sixty-seven euros on Friday, near their lowest in ten years. Now compare that with Chanel, which trailed Dior on Google for fifty-seven weeks in a row after hiring Matthieu Blazy, and then came out on top in twenty-three of the forty-seven weeks of 2026, without cutting a single price. So can Gucci turn it around? I think it can, but the chart says it'll be the product that does it, not the price tag. What would make you search for Gucci again?
+
+
+**Quotable close:** It'll be the product that turns Gucci around, not the price tag.
+
+**Comment prompt:** What would make you search for Gucci again?
+
+**Caption:**
+I pulled Gucci's Google searches from before the price cut to now, and put Chanel's comeback next to it.
+One house cut prices, the other changed the story, guess which line moved.
+Full breakdown on my Substack, link in bio.
+
+Hashtags: #gucci #chanel #luxuryfashion #fashiondata #googletrends
+
+**Data check:**
+
+- ⚠️ NEEDS DATA: Gucci worldwide Google searches, weekly, 1 Jan 2024 to 13 Dec 2026 (Carmen's own Trends pull), and the exact week of the price cut for the marker. **The hook's "Not really" depends on this chart.** If searches did go up after the cut, the hook and close have to change, I'll rewrite them.
+- ⚠️ Date of the price cut: coverage varies (Inc. and others report cuts of up to 30% on some styles, one outlet dates a bag cut to between July and November). The script only says "this autumn"; confirm the date from the original before fixing the marker.
+- ✅ Store visits, HSBC survey: as in Reel 1.
+- ✅ Kering closed at €166.70 on 11 Dec 2026 (Euronext's historical data, via search; MarketScreener shows €167.52 for the same day, so the script rounds to €167). "Near ten-year lows" is Reuters, 11 Dec.
+- ✅ Chanel 57 weeks behind Dior, then ahead in 23 of the 47 weeks of 2026: Carmen's own Google Trends count, "Sorry Prada, Chanel went human first" pack (drafts/chanel-human-first-reels.md), no public link.
+- Cut and why: Ben's Kering backstory (group brands, Gucci's share of revenue, the designer exit) isn't used, the before and after is DFB's search chart instead.
+
+---
+
+## Reel 3: Animated mechanism, the luxury share-price crash (business mechanism)
+
+**Angle:** The stock market and the shoppers are telling two different stories about luxury, and the mechanism is that a share price is a bet on a group, and a group rises and falls with its biggest house.
+
+**Brain note:** Animated mechanism (2b: Dg78PndRaaY and Dg4mojniJNO, both Ben, views hidden, structure only). Not yet proven, so this is the test Reel for the pattern. Ben runs one share chart per company and asks if it's a pricing problem; DFB uses one company, puts the shopper data next to it, and explains why the two disagree. About 12 numbers on screen (the pattern runs 16 to 23), with only 5 spoken. Graphics most of the screen time, built as counting bars on DFB's off-white with pink for the lead number.
+
+**Hook (on-screen, frame 1):** If luxury is crashing, why are people paying full price?
+
+| Beat (from the pattern) | Time | Voiceover | On-screen text | Animation |
+|---|---|---|---|---|
+| Question hook | 0 to 4s | If luxury is crashing, why are people still paying full price for it? | If luxury is crashing, why are people paying full price? | Carmen to camera |
+| The crash | 4 to 14s | Here's the crash everyone's talking about, Kering, the group that owns Gucci, was worth around eight hundred and twenty-seven euros a share in the summer of 2021, and on Friday it closed at a hundred and sixty-seven. | Kering share price: €827 (Aug 2021), €167 (11 Dec 2026), -80% | Two bars: the first grows while its label counts up to €827, the second grows to €167, then "-80%" fades in underneath in pink |
+| The shoppers | 14 to 24s | But here's what the shoppers did this year, on Lyst, full-price luxury sales grew thirty-four percent in value, and the number of luxury orders grew by half. | Full-price luxury sales on Lyst +34% / Luxury orders +50% | Two bars growing upwards with counters |
+| The mechanism, step 1 | 24 to 36s | So how can both be true? Because a share price isn't a bet on luxury, it's a bet on one group's future profit, and Kering's profit still leans on one house, Gucci, which brings in more than half of it. | Share price = a bet on one group's future profit / Gucci: over 50% of Kering's operating profit | A share icon splits into house icons, Gucci's slice fills more than half a ring |
+| The mechanism, step 2 | 36 to 48s | And fewer people are walking into Gucci, seventeen percent fewer this year, while Dior's stores got busier, so the money didn't leave luxury, it moved house, and the group that owns the house it left gets punished. | Gucci store visits -17% / Dior +11% | Shopper icons walk from a Gucci door to a Dior door, Gucci's bar shrinks, Kering's line dips |
+| The mechanism, step 3 | 48 to 56s | Add investors worrying about a weaker shopper next year, which is why Deutsche Bank just cut Hermès and LVMH to hold, and you get share prices falling faster than the shopping. | Deutsche Bank: Hermès and LVMH cut to "hold" | A "forecast" dotted line drops below the actual line |
+| Closing question | 56 to 64s | So the share price tells you what investors are scared of, and the shopping data tells you what people actually do. Which one would you trust? | Which one would you trust? | Carmen to camera |
+
+**Full script (read-through, about 175 words):**
+If luxury is crashing, why are people still paying full price for it? Here's the crash everyone's talking about, Kering, the group that owns Gucci, was worth around eight hundred and twenty-seven euros a share in the summer of 2021, and on Friday it closed at a hundred and sixty-seven. But here's what the shoppers did this year, on Lyst, full-price luxury sales grew thirty-four percent in value, and the number of luxury orders grew by half. So how can both be true? Because a share price isn't a bet on luxury, it's a bet on one group's future profit, and Kering's profit still leans on one house, Gucci, which brings in more than half of it. And fewer people are walking into Gucci, seventeen percent fewer this year, while Dior's stores got busier, so the money didn't leave luxury, it moved house, and the group that owns the house it left gets punished. Add investors worrying about a weaker shopper next year, which is why Deutsche Bank just cut Hermès and LVMH to hold, and you get share prices falling faster than the shopping. So the share price tells you what investors are scared of, and the shopping data tells you what people actually do. Which one would you trust?
+
+
+**Quotable close:** The money didn't leave luxury, it moved house.
+
+**Comment prompt:** Which one would you trust, the share price or the shopping?
+
+**Caption:**
+Kering's shares are down about 80% from their 2021 peak, and full-price luxury sales on Lyst are up 34% this year.
+Both are true, and the reason is one house.
+More on my Substack, link in bio.
+
+Hashtags: #luxuryfashion #kering #gucci #fashionbusiness #fashiondata
+
+**Data check:**
+
+- ⚠️ Kering peak about €827 on 13 Aug 2021: companiesmarketcap.com (aggregator, may be adjusted), **not yet confirmed on Euronext or Kering's investor page**. The -80% is 1 minus 166.70 / 826.72. Confirm the peak close on Euronext before the animation is built; if it differs, the percentage changes.
+- ✅ Kering close €166.70 on 11 Dec 2026 (Euronext historical data, via search), as in Reel 2.
+- ✅ Lyst: full-price luxury sales +34% in value, luxury order volume +50%, 2026 (Year in Fashion, via FashionUnited). Platform data, not the market.
+- ✅ Gucci "over 50%" of Kering's operating profit: Reuters, 11 Dec 2026, via FashionNetwork ("generated two thirds of Kering's operating profits and still accounts for over 50%"). This is profit, not revenue.
+- ✅ Gucci visits -17%; ⚠️ Dior "busier" relies on the +11% still to be reconfirmed (see Reel 1). The script doesn't say the number, but the screen does.
+- ✅ Deutsche Bank cut Hermès and LVMH to "hold" from "buy", warning of a weaker consumer (Reuters via Investing.com / MarketScreener, December 2026). Confirm the exact date before posting, and say "this month" only if it's December.
+- Cut and why: Hermès' -42% this year was available (MarketScreener, 11 Dec, approximate) but dropped, because a company-by-company run of share charts is the sequence of Ben's Reel. "Pricing problem" isn't the argument here.
+
+---
+
+## Reel 4: Name the behaviour, the luxury share-price crash (trend/behaviour)
+
+**Angle:** The luxury slowdown is really a behaviour DFB can name and prove with three different data sources: the money stays in luxury and moves between houses.
+
+**Brain note:** Name the behaviour (2b: DgLMVXAokfo, DfSg5xKIM5Q). The name, "house-picking", is DFB's own. It's proved with store visits, platform sales and Carmen's own Google count, three independent sources pointing the same way (CLAUDE.md: say so when sources agree). 45 to 50 s, no CTA, as the pattern runs. Measure saves and shares per 1,000 reached: a named behaviour is the kind of idea people send to a friend.
+
+**Hook (on-screen, frame 1):** People aren't quitting luxury, they're house-picking
+
+| Beat (from the pattern) | Time | Voiceover | On-screen text | Visual |
+|---|---|---|---|---|
+| The name as the verdict | 0 to 4s | People aren't quitting luxury, they're house-picking, and once you see it you can't unsee it. | People aren't quitting luxury, they're house-picking | Carmen to camera |
+| Define it | 4 to 11s | House-picking is when the money stays in luxury but moves from one house to the one next door, and this year it shows up in every set of numbers I look at. | House-picking: same money, different house | Text card, two shop doors |
+| Proof 1, stores | 11 to 20s | In the stores, visits to Dior went up eleven percent while Gucci's fell seventeen, and Chanel's held flat. | Store visits 2026: Dior +11% / Chanel 0% / Gucci -17% | Three bars, Gucci in pink |
+| Proof 2, full price | 20 to 28s | Online, full-price luxury sales on Lyst grew thirty-four percent, so nobody's sitting around waiting for the sale. | Full-price luxury on Lyst +34% | Bar counting up |
+| Proof 3, searches | 28 to 38s | And on Google, Chanel, which had trailed Dior every single week for over a year, came out on top in almost half the weeks of 2026. | Chanel searched more than Dior: 23 of 47 weeks | Carmen's Chanel vs Dior chart |
+| Zoom out | 38 to 47s | So next time a brand tells you its bad year is just the market, ask why the house next door is busier. | Bad year, or just the wrong house? | Carmen to camera |
+
+**Full script (read-through, about 120 words):**
+People aren't quitting luxury, they're house-picking, and once you see it you can't unsee it. House-picking is when the money stays in luxury but moves from one house to the one next door, and this year it shows up in every set of numbers I look at. In the stores, visits to Dior went up eleven percent while Gucci's fell seventeen, and Chanel's held flat. Online, full-price luxury sales on Lyst grew thirty-four percent, so nobody's sitting around waiting for the sale. And on Google, Chanel, which had trailed Dior every single week for over a year, came out on top in almost half the weeks of 2026. So next time a brand tells you its bad year is just the market, ask why the house next door is busier.
+
+
+**Quotable close:** If it's just the market, why is the house next door busier?
+
+**Comment prompt:** (none, the pattern runs without a CTA)
+
+**Caption:**
+I'm calling it house-picking: the money stays in luxury and moves to the house next door.
+Store visits, full-price sales and Google searches all point the same way.
+The numbers are on my Substack, link in bio.
+
+Hashtags: #luxuryfashion #dior #chanel #gucci #fashiondata
+
+**Data check:**
+
+- ✅ Gucci -17%; ⚠️ Dior +11% and Chanel flat to reconfirm, as in Reel 1.
+- ✅ Lyst +34%, as in Reel 1.
+- ✅ Chanel ahead of Dior in 23 of the 47 weeks of 2026 (49%, "almost half"), after 57 weeks behind ("every single week for over a year"): Carmen's own Google Trends count, no public link.
+- Note for the caption claim "all point the same way": the three sources measure different things (store visits at the tracked stores, Lyst platform sales, worldwide Google searches) and only overlap on direction, not size. Chanel is flat on footfall but up on searches, so the overlap is partial. Say "point the same way", never "confirm".
+
+---
+
+## Filming notes
+
+- **B-roll:** Gucci, Dior and Chanel store fronts (your own, or licensed), a shop door for the "house-picking" card, a price tag close-up.
+- **Charts to make:** Gucci vs Dior vs Chanel store visits (bars, Gucci in pink); Kering share price peak vs 11 Dec (two counting bars, Reel 3); Lyst +34% / +50% (counting bars); Gucci weekly Google searches 2024 to now with a price-cut marker (Reel 2, after your pull); your existing Chanel vs Dior search chart (chart-1.png from the Chanel pack).
+- **Animation for Reel 3:** bars that grow while the label counts up and land on the word, as in the pattern notes. DFB's own style (off-white background, pink for the lead number, Century Gothic), not Ben's red and cream.
+- **Before posting:** reconfirm Dior +11% / Chanel flat / LV -8% on the Reuters republication; confirm Kering's 2021 peak close on Euronext; confirm the Deutsche Bank date; pull Gucci's Google Trends for Reel 2.
+- **4-week test:** title lines carry pattern and topic for the Posting calendar: Reel 1 Verdict and receipts / brand, Reel 2 Before and after / brand, Reel 3 Animated mechanism / business mechanism, Reel 4 Name the behaviour / behaviour.
+
+## Originality check (against Ben Gallagher's three transcripts)
+
+- No sentence, joke or distinctive phrase of his is reused. His hooks ("Are luxury brands dead?", the CEO thought experiment, the breaking-news opener) aren't used.
+- Examples: his Gucci Reel's backstory (group brands, Gucci's revenue share, designer exit, "done quietly") and his eight-company share run aren't used. Kering appears because it is the topic, on one chart, with a different start date and DFB's own comparison.
+- Argument: his is that price rises have hit a tipping point. DFB's is that the money moved between houses, proved with footfall, Lyst and Carmen's search data.
+
+## Sources
+
+- Reuters, "More than a year in, Kering's de Meo struggles to gain traction with Gucci", 11 Dec 2026, via FashionNetwork: https://us.fashionnetwork.com/news/More-than-a-year-in-kering-s-de-meo-struggles-to-gain-traction-with-gucci-,1892564.html (Placer.ai data compiled by Colliers; Gucci's share of Kering profit; ten-year lows)
+- Finimize write-up of the Reuters piece: https://finimize.com/content/kerings-new-ceo-still-needs-gucci-to-click
+- WWD, "HSBC Sees No Improvement for Beleaguered Luxury Sector in 2027" (HSBC price survey): https://wwd.com/business-news/financial/luxury-outlook-2027-hsbc-pricing-vuitton-gucci-1239473114/
+- FashionUnited, "How AI will change fashion search in 2027, according to Lyst's Year in Fashion report", Dec 2026: https://fashionunited.com/news/business/how-ai-will-change-fashion-search-in-2027-according-to-lysts-year-in-fashion-report/2026121176253
+- Euronext, Kering historical prices (close 11 Dec 2026): https://live.euronext.com/en/product/equities/FR0000121485-BGEM
+- MarketScreener, Kering quote: https://www.marketscreener.com/quote/stock/KERING-4683/
+- companiesmarketcap, Kering stock price history (2021 peak, to confirm): https://companiesmarketcap.com/kering/stock-price-history/
+- Investing.com, "Deutsche Bank cuts Hermes, LVMH targets as luxury outlook darkens": https://ng.investing.com/news/stock-market-news/deutsche-bank-cuts-hermes-lvmh-targets-as-luxury-outlook-darkens-2846288
+- Carmen's Chanel vs Dior Google Trends count, "Sorry Prada, Chanel went human first" (3 Dec 2026), no public link
+- DFB Weekly Shifts, week of 13 Dec 2026 (Drive), no public link
+- Pattern inspiration, no data used: Ben Gallagher, https://www.instagram.com/reel/DgvLDWIAN40/ , https://www.instagram.com/reel/Dg4mojniJNO/ , https://www.instagram.com/reel/Dg78PndRaaY/ ; Scout Reels behind the patterns: https://www.instagram.com/reel/DgLMVXAokfo/ , https://www.instagram.com/reel/DfSg5xKIM5Q/ , https://www.instagram.com/reel/DfZ_rATiOYS/ , https://www.instagram.com/reel/Df2a3KTiUNq/
