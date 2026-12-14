@@ -14,6 +14,11 @@ to approve. Claude writes, Grok posts, Carmen approves. Grok never posts a Note 
 - **DFB Growth Plan** sheet (DFB > Inbox, `1pqSBhwn...`), tab **Notes queue**, one row per Note:
   Approve (No by default) | date | time | slot | Note text | audience | link | source | posted | Note link.
 - Times: **08:00, 12:30, 17:30, 20:00** UK, 4 a day.
+- **X version, column K (Carmen, 14 Dec 2026).** Grok also posts approved Notes on X. For every Note, column K says
+  either "Same as Substack (fits 280)", "Substack only (restack), don't post on X", or a trimmed X version. X counts
+  280 characters including the link (a link always counts as 23, plus its line break), and emojis and arrows (→)
+  count as 2. Trim by cutting whole sentences or clauses, never by changing a number, a source or the meaning; keep
+  the hook and the closing question, drop hashtags. Check the length with a script before writing, don't eyeball it.
 - **Find rows by date and time, never by row number.** Read the whole tab right before writing: rows get
   inserted (on 3 Dec four Wednesday rows pushed everything down and edits landed a day early). Never change
   the text of a row marked Yes or already Posted without telling Carmen; extra Notes go in new rows at the end.
