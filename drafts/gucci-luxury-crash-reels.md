@@ -26,19 +26,19 @@
 - B (question to the viewer): "Would you buy Gucci if it was cheaper? Because that's exactly the bet Gucci just made."
 - C (It isn't X): "Gucci's problem isn't its prices, and one number proves it."
 
-The original hook ("Cheaper Gucci won't fix empty Gucci stores") is dropped: visits fell 17%, the stores aren't empty. With any of A, B or C, the Verdict line in the table below is replaced by the chosen hook, and the Reel continues from "Fewer people walked into Gucci stores this year".
+The original hook ("Cheaper Gucci won't fix empty Gucci stores") is dropped: visits fell 17%, the stores aren't empty. The table and script below use hook A. With B or C, only the first line changes, and the Reel continues word for word from "Gucci lost seventeen percent of its store visitors this year".
 
 | Beat (from the pattern) | Time | Voiceover | On-screen text | Visual |
 |---|---|---|---|---|
-| Verdict | 0 to 4s | Gucci cutting its prices won't bring its customers back, and I have the numbers to show you why. | Cheaper Gucci won't fix empty Gucci stores | Carmen to camera, Gucci store front cut in at 1s |
-| Receipt 1, Gucci | 4 to 13s | Fewer people walked into Gucci stores this year, seventeen percent fewer, and that's after twenty-two percent fewer the year before. | Gucci store visits: 2025 -22% / 2026 -17% | Two bars dropping, Gucci in pink |
-| Receipt 2, Dior | 13 to 19s | Meanwhile Dior's visits went up eleven percent, in the same year and the same economy. | Dior +11% | Dior bar rising next to Gucci's |
-| Receipt 3, the price | 19 to 30s | And here's the part that gets me, because when HSBC checked luxury prices in the second half of the year, Gucci was the one cutting, while Saint Laurent and Bottega Veneta, in Gucci's own group, were still raising theirs. | Gucci: prices down / Saint Laurent, Bottega Veneta: prices up | Three price tags, arrows down and up |
-| Reframe | 30 to 39s | So people haven't stopped paying for luxury, full-price luxury sales on Lyst grew thirty-four percent this year, they've stopped choosing Gucci, and a discount doesn't fix that. | Full-price luxury on Lyst +34% | Carmen to camera |
-| Prediction and question | 39 to 46s | My bet is the price cut moves Gucci's numbers less than its next collection will, so tell me, would a cheaper Gucci bag get you back in the store? | Would a cheaper Gucci bag get you back in? | Carmen to camera |
+| Verdict (hook A) | 0 to 5s | Kering's shares are near a ten-year low, and Gucci has started cutting its prices, so here's why I don't think that's enough. | Why Gucci's price cut won't be enough | Carmen to camera, Gucci store front cut in at 1s |
+| Receipt 1, Gucci | 5 to 11s | Gucci lost seventeen percent of its store visitors this year, on top of twenty-two percent the year before. | Gucci store visits: 2025 -22% / 2026 -17% | Two bars dropping, Gucci in pink |
+| Receipt 2, Dior | 11 to 17s | Meanwhile Dior's visits went up eleven percent, in the same year and the same economy. | Dior +11% | Dior bar rising next to Gucci's |
+| Receipt 3, the price | 17 to 28s | And the part that gets me is that when HSBC checked prices in the second half of the year, Gucci was cutting while Saint Laurent and Bottega Veneta, which belong to the same group, were still raising theirs. | Gucci: prices down / Saint Laurent, Bottega Veneta: prices up | Three price tags, arrows down and up |
+| Reframe | 28 to 40s | Full-price luxury sales on Lyst grew thirty-four percent this year, so people haven't stopped paying for luxury, they've stopped choosing Gucci, and if you've stopped walking into Gucci, a few percent off is not what changes your mind. | Full-price luxury on Lyst +34% | Carmen to camera |
+| Prediction and question | 40 to 47s | My bet is the next collection does more for Gucci than any price tag, so tell me, would a cheaper Gucci bag get you back in the store? | Would a cheaper Gucci bag get you back in? | Carmen to camera |
 
-**Full script (read-through, about 125 words):**
-Gucci cutting its prices won't bring its customers back, and I have the numbers to show you why. Fewer people walked into Gucci stores this year, seventeen percent fewer, and that's after twenty-two percent fewer the year before. Meanwhile Dior's visits went up eleven percent, in the same year and the same economy. And here's the part that gets me, because when HSBC checked luxury prices in the second half of the year, Gucci was the one cutting, while Saint Laurent and Bottega Veneta, in Gucci's own group, were still raising theirs. So people haven't stopped paying for luxury, full-price luxury sales on Lyst grew thirty-four percent this year, they've stopped choosing Gucci, and a discount doesn't fix that. My bet is the price cut moves Gucci's numbers less than its next collection will, so tell me, would a cheaper Gucci bag get you back in the store?
+**Full script, v2 with hook A (14 Dec, approved by Carmen to go in the doc; about 125 words, about 47 s):**
+Kering's shares are near a ten-year low, and Gucci has started cutting its prices, so here's why I don't think that's enough. Gucci lost seventeen percent of its store visitors this year, on top of twenty-two percent the year before. Meanwhile Dior's visits went up eleven percent, in the same year and the same economy. And the part that gets me is that when HSBC checked prices in the second half of the year, Gucci was cutting while Saint Laurent and Bottega Veneta, which belong to the same group, were still raising theirs. Full-price luxury sales on Lyst grew thirty-four percent this year, so people haven't stopped paying for luxury, they've stopped choosing Gucci, and if you've stopped walking into Gucci, a few percent off is not what changes your mind. My bet is the next collection does more for Gucci than any price tag, so tell me, would a cheaper Gucci bag get you back in the store?
 
 
 **Quotable close:** People haven't stopped paying for luxury, they've stopped choosing Gucci.
@@ -55,9 +55,10 @@ Hashtags: #gucci #luxuryfashion #fashionbusiness #fashiondata #dior
 **Data check:**
 
 - ✅ Gucci store visits -22% in 2025 and -17% in 2026 (nearly 20 stores, Placer.ai data compiled by Colliers, Reuters 11 Dec 2026, confirmed this session via Finimize and FashionNetwork's republication). These are store visits, not sales, and Reuters doesn't name the stores.
-- ⚠️ Dior +11%: in the Reuters piece as read for the 13 Dec shifts pack, **not reconfirmed this session** (the republication pages are blocked from here and search snippets don't carry the competitor numbers). Recheck on FashionNetwork before posting.
+- ⚠️ Dior +11%: the direction (Dior's visits went up) is confirmed by The Garnette Report citing Reuters; the 11% is in the Reuters piece as read for the 13 Dec shifts pack but **not reconfirmed this session**. Fallback if it doesn't hold: "Meanwhile Dior's visits went up, in the same year and the same economy". (the republication pages are blocked from here and search snippets don't carry the competitor numbers). Recheck on FashionNetwork before posting.
 - ✅ HSBC survey of benchmark products across 21 brands, second half of 2026: Gucci cut prices by a low single-digit percentage, Saint Laurent and Bottega Veneta raised them by a mid-single-digit percentage (WWD, about 1 Dec 2026, confirmed through the search snippet; the page itself is blocked from this session). The script says "cutting" and "raising" with no number, on purpose.
 - ✅ Lyst Year in Fashion 2026: full-price luxury sales +34% in value on Lyst (platform data, not the market), via FashionUnited.
+- ✅ "A few percent off": HSBC found Gucci's cut was a low single-digit percentage on its benchmark products (WWD). It is not the up-to-30% reported for some single styles.
 - Cut and why: Ben's "nobody would notice, but we did" angle and the Alessandro Michele history are not used. Four spoken numbers, one more than the jean Reel; if it runs long, drop "and that's after twenty-two percent fewer the year before".
 
 ---
