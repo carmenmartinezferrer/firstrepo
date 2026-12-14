@@ -14,6 +14,8 @@ Status: DRAFT v2 (14 Dec 2026), rebuilt on the new Reel Brain rules (six pattern
 
 **Pattern and topic (for the Posting calendar):** Withheld answer · Consumer trend (kidult), brand-adjacent
 
+**Retention device (reel-brain.md 2e):** Bust a belief. The belief is that toys, and Hello Kitty, are a kids' thing, and the 55% figure breaks it.
+
 **Brain note:** Withheld answer is DFB's own jean Reel pattern, the only one proven on DFB's account, and it fits a consumer trend from a DFB post. Its beats (promise, the "old" read, the answer mid-Reel with the number, "but why?", close on the hook's words, identity CTA) come from formula.md section 8. DFB adds the Circana numbers and Carmen's readers. Topic caveat: the Analyst found brand posts convert poorly and decodes, colour and season trends bring most follows, so read this one's follows per 1,000 reached against other brand or trend Reels, not against decodes.
 
 **Hook (on-screen, frame 1):** THE BIGGEST TOY SHOPPER ISN'T A KID
@@ -40,6 +42,8 @@ Toys bought for adults grew 25% in the US in the first half of 2026, and 55% of 
 ## Reel 2: Backstory with a late twist, consumer trend (kidult, brand-adjacent)
 
 **Pattern and topic (for the Posting calendar):** Backstory with a late twist · Consumer trend (kidult), brand-adjacent
+
+**Retention devices (reel-brain.md 2e):** Bust a belief (the "again" comeback story, broken by readers and then by the data), plus "But there's a better way" as the mid-Reel turn: after the 25% the voiceover re-hooks with "here's the part nobody expects" and the stronger 55% figure.
 
 **Brain note:** Backstory with a late twist has four Scout Reels behind it ([Dfpq01bC1FL](https://www.instagram.com/reel/Dfpq01bC1FL/), [DfekpsSCuTM](https://www.instagram.com/reel/DfekpsSCuTM/), [DfxRKg3BTMB](https://www.instagram.com/reel/DfxRKg3BTMB/), [DgSG87hCKnj](https://www.instagram.com/reel/DgSG87hCKnj/)), the most of any outside pattern. Its beats are a paradox or number hook, the origin story, and a surprising fact in the last third, ending on a comment question, at 90 to 160 s. DFB's twist is the 55% figure, placed late, and the backstory is DFB's own (the readers who corrected the post), so none of the creators' stories or wording is used. It has never been tried on DFB, so this is its first data point in the 4-week test.
 
