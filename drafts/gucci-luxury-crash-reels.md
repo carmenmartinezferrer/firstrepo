@@ -122,7 +122,7 @@ Hashtags: #gucci #chanel #luxuryfashion #fashiondata #googletrends
 
 - A (Kering crash + paradox): "Kering's shares are near a ten-year low, and people are still paying full price for luxury, so how are both true?"
 - B (Bust a belief): "Everyone says luxury is crashing, but the shoppers clearly didn't get the memo."
-- C (current): "If luxury is crashing, why are people paying full price?"
+- C (original): "If luxury is crashing, why are people paying full price?"
 
 The table and script below use hook A. With B or C, put "So how can both be true?" back before "It's because".
 
