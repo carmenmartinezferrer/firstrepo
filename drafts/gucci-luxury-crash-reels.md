@@ -180,15 +180,15 @@ With B or C, the next beat opens "I call it house-picking, which is when the mon
 
 | Beat (from the pattern) | Time | Voiceover | On-screen text | Visual |
 |---|---|---|---|---|
-| The name as the verdict | 0 to 4s | People aren't quitting luxury, they're house-picking, and once you see it you can't unsee it. | People aren't quitting luxury, they're house-picking | Carmen to camera |
-| Define it | 4 to 11s | House-picking is when the money stays in luxury but moves from one house to the one next door, and this year it shows up in every set of numbers I look at. | House-picking: same money, different house | Text card, two shop doors |
-| Proof 1, stores | 11 to 20s | In the stores, visits to Dior went up eleven percent while Gucci's fell seventeen, and Chanel's held flat. | Store visits 2026: Dior +11% / Chanel 0% / Gucci -17% | Three bars, Gucci in pink |
-| Proof 2, full price | 20 to 28s | Online, full-price luxury sales on Lyst grew thirty-four percent, so nobody's sitting around waiting for the sale. | Full-price luxury on Lyst +34% | Bar counting up |
-| Proof 3, searches | 28 to 38s | And on Google, Chanel, which had trailed Dior every single week for over a year, came out on top in almost half the weeks of 2026. | Chanel searched more than Dior: 23 of 47 weeks | Carmen's Chanel vs Dior chart |
-| Zoom out | 38 to 47s | So next time a brand tells you its bad year is just the market, ask why the house next door is busier. | Bad year, or just the wrong house? | Carmen to camera |
+| The name as the verdict | 0 to 4s | People aren't quitting luxury, they're house-picking, and I found it in three completely different sets of numbers. | People aren't quitting luxury, they're house-picking | Carmen to camera |
+| Define it | 4 to 11s | House-picking is when the money stays in luxury but moves from one house to another. | House-picking: same money, different house | Text card, two shop doors |
+| Proof 1, stores | 11 to 20s | In the stores, visits to Dior went up eleven percent this year while Gucci's fell seventeen. | Store visits 2026: Dior +11% / Chanel 0% / Gucci -17% | Three bars, Gucci in pink |
+| Proof 2, full price | 20 to 28s | On Lyst, one of the biggest fashion shopping sites, full-price luxury sales grew thirty-four percent, so nobody's sitting around waiting for the sale. | Full-price luxury on Lyst +34% | Bar counting up |
+| Proof 3, searches | 28 to 42s | And in my own Google check, Chanel, which had trailed Dior every single week for over a year, came out on top in almost half the weeks of 2026, so the winning house changes depending on where you look, but the shopper is still choosing a house, not walking away. | Chanel searched more than Dior: 23 of 47 weeks | Carmen's Chanel vs Dior chart |
+| Zoom out | 42 to 48s | So next time a brand tells you its bad year is just the market, ask why the house next door is busier. | Bad year, or just the wrong house? | Carmen to camera |
 
-**Full script (read-through, about 120 words):**
-People aren't quitting luxury, they're house-picking, and once you see it you can't unsee it. House-picking is when the money stays in luxury but moves from one house to the one next door, and this year it shows up in every set of numbers I look at. In the stores, visits to Dior went up eleven percent while Gucci's fell seventeen, and Chanel's held flat. Online, full-price luxury sales on Lyst grew thirty-four percent, so nobody's sitting around waiting for the sale. And on Google, Chanel, which had trailed Dior every single week for over a year, came out on top in almost half the weeks of 2026. So next time a brand tells you its bad year is just the market, ask why the house next door is busier.
+**Full script, v2 with hook A (15 Dec, approved by Carmen to go in the doc; about 125 words, about 47 s):**
+People aren't quitting luxury, they're house-picking, and I found it in three completely different sets of numbers. House-picking is when the money stays in luxury but moves from one house to another. In the stores, visits to Dior went up eleven percent this year while Gucci's fell seventeen. On Lyst, one of the biggest fashion shopping sites, full-price luxury sales grew thirty-four percent, so nobody's sitting around waiting for the sale. And in my own Google check, Chanel, which had trailed Dior every single week for over a year, came out on top in almost half the weeks of 2026, so the winning house changes depending on where you look, but the shopper is still choosing a house, not walking away. So next time a brand tells you its bad year is just the market, ask why the house next door is busier.
 
 
 **Quotable close:** If it's just the market, why is the house next door busier?
@@ -196,8 +196,8 @@ People aren't quitting luxury, they're house-picking, and once you see it you ca
 **Comment prompt:** (none, the pattern runs without a CTA)
 
 **Caption:**
-I'm calling it house-picking: the money stays in luxury and moves to the house next door.
-Store visits, full-price sales and Google searches all point the same way.
+I'm calling it house-picking: the money stays in luxury and moves between houses.
+Store visits, full-price sales and Google searches measure three different things, and none of them says people are walking away from luxury.
 The numbers are on my Substack, link in bio.
 
 Hashtags: #luxuryfashion #dior #chanel #gucci #fashiondata
@@ -207,7 +207,8 @@ Hashtags: #luxuryfashion #dior #chanel #gucci #fashiondata
 - ✅ Gucci -17%; ⚠️ Dior +11% and Chanel flat to reconfirm, as in Reel 1.
 - ✅ Lyst +34%, as in Reel 1.
 - ✅ Chanel ahead of Dior in 23 of the 47 weeks of 2026 (49%, "almost half"), after 57 weeks behind ("every single week for over a year"): Carmen's own Google Trends count, no public link.
-- Note for the caption claim "all point the same way": the three sources measure different things (store visits at the tracked stores, Lyst platform sales, worldwide Google searches) and only overlap on direction, not size. Chanel is flat on footfall but up on searches, so the overlap is partial. Say "point the same way", never "confirm".
+- Overlap, said in the script since v2: the stores show Dior gaining, the Google check shows Chanel beating Dior, so the sources disagree on the winning house and agree only that shoppers are choosing between houses. Chanel flat in the stores stays on screen, dropped from the voiceover.
+- Older note on the v1 caption claim "all point the same way": the three sources measure different things (store visits at the tracked stores, Lyst platform sales, worldwide Google searches) and only overlap on direction, not size. Chanel is flat on footfall but up on searches, so the overlap is partial. Say "point the same way", never "confirm".
 
 ---
 
