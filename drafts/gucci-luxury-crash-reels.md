@@ -1,12 +1,12 @@
 # DFB Reels: Gucci's price cuts and the luxury share-price crash (14 Dec 2026)
 
-**Summary of the material.** Fewer people are walking into Gucci for the second year running (visits to nearly 20 tracked Gucci stores down 22% in 2025 and 17% in 2026, Placer.ai data compiled by Colliers for Reuters), while Dior's rose, and Gucci was the one house cutting prices while Saint Laurent and Bottega Veneta, in its own group, kept raising them (HSBC via WWD). At the same time shoppers are still paying full price for luxury (Lyst: full-price luxury sales up 34% in value this year) and Kering's shares closed at €166.70 on 11 Dec 2026, against about €827 at the August 2021 peak. DFB's angle across all four: the money hasn't left luxury, it has left certain houses, and a price cut or a share chart doesn't show you that on its own.
+**Summary of the material.** Fewer people are walking into Gucci for the second year running (visits to nearly 20 tracked Gucci stores down 22% in 2025 and 17% in 2026, Placer.ai data compiled by Colliers for Reuters), while Dior's rose, and Gucci was the one house cutting prices while Saint Laurent and Bottega Veneta, in its own group, kept raising them (HSBC via WWD). At the same time shoppers are still paying full price for luxury (Lyst: full-price luxury sales up 34% in value this year) and Kering's shares closed at €166.70 on 11 Dec 2026, against €792 at the 2021 high (Kering's own figure). DFB's angle across all four: the money hasn't left luxury, it has left certain houses, and a price cut or a share chart doesn't show you that on its own.
 
 **Inputs:** Scout research and transcripts, week of 13 Dec 2026 (fresh). No DFB Analyst report read for this set. Ben Gallagher's three Reels studied for structure and animation style only, none of his wording, examples, sequence or argument used (checked line by line, see "Originality check" at the end).
 
 **Retention devices (reel-brain 2e, added on main 14 Dec):** every Reel names at least one in its Brain note. Bust a belief now appears in three of the four, which makes the device comparison weak. Carmen decided on 14 Dec to keep Reel 4's hook as it is, so the test will flag Bust a belief as the device with the most Reels behind it. No script lines were changed for this note.
 
-**Kering's stock in hooks:** "near a ten-year low" (Reuters, 11 Dec) and "€167 on Friday" (11 Dec close) are safe. Keep "down about 80% since 2021" out of hooks until the peak is confirmed on Euronext.
+**Kering's stock in hooks:** "near a ten-year low" (Reuters, 11 Dec) and "€167 on Friday" (11 Dec close) are safe. "Almost 80% below its 2021 high" is now confirmed too (€792, Kering's March 2022 shareholder letter).
 
 **Hook test:** log the hook type next to the pattern and device in the ledger, so the 11 Jan review compares them.
 
@@ -129,7 +129,7 @@ With A, cut "Here's the crash everyone's talking about," from the next beat so K
 | Beat (from the pattern) | Time | Voiceover | On-screen text | Animation |
 |---|---|---|---|---|
 | Question hook | 0 to 4s | If luxury is crashing, why are people still paying full price for it? | If luxury is crashing, why are people paying full price? | Carmen to camera |
-| The crash | 4 to 14s | Here's the crash everyone's talking about, Kering, the group that owns Gucci, was worth around eight hundred and twenty-seven euros a share in the summer of 2021, and on Friday it closed at a hundred and sixty-seven. | Kering share price: €827 (Aug 2021), €167 (11 Dec 2026), -80% | Two bars: the first grows while its label counts up to €827, the second grows to €167, then "-80%" fades in underneath in pink |
+| The crash | 4 to 14s | Here's the crash everyone's talking about, Kering, the group that owns Gucci, was worth seven hundred and ninety-two euros a share at its 2021 high, and on 11 December it closed at a hundred and sixty-seven. | Kering share price: €792 (2021 high), €167 (11 Dec 2026), -79% | Two bars: the first grows while its label counts up to €792, the second grows to €167, then "-79%" fades in underneath in pink |
 | The shoppers | 14 to 24s | But here's what the shoppers did this year, on Lyst, full-price luxury sales grew thirty-four percent in value, and the number of luxury orders grew by half. | Full-price luxury sales on Lyst +34% / Luxury orders +50% | Two bars growing upwards with counters |
 | The mechanism, step 1 | 24 to 36s | So how can both be true? Because a share price isn't a bet on luxury, it's a bet on one group's future profit, and Kering's profit still leans on one house, Gucci, which brings in more than half of it. | Share price = a bet on one group's future profit / Gucci: over 50% of Kering's operating profit | A share icon splits into house icons, Gucci's slice fills more than half a ring |
 | The mechanism, step 2 | 36 to 48s | And fewer people are walking into Gucci, seventeen percent fewer this year, while Dior's stores got busier, so the money didn't leave luxury, it moved house, and the group that owns the house it left gets punished. | Gucci store visits -17% / Dior +11% | Shopper icons walk from a Gucci door to a Dior door, Gucci's bar shrinks, Kering's line dips |
@@ -137,7 +137,7 @@ With A, cut "Here's the crash everyone's talking about," from the next beat so K
 | Closing question | 56 to 64s | So the share price tells you what investors are scared of, and the shopping data tells you what people actually do. Which one would you trust? | Which one would you trust? | Carmen to camera |
 
 **Full script (read-through, about 175 words):**
-If luxury is crashing, why are people still paying full price for it? Here's the crash everyone's talking about, Kering, the group that owns Gucci, was worth around eight hundred and twenty-seven euros a share in the summer of 2021, and on Friday it closed at a hundred and sixty-seven. But here's what the shoppers did this year, on Lyst, full-price luxury sales grew thirty-four percent in value, and the number of luxury orders grew by half. So how can both be true? Because a share price isn't a bet on luxury, it's a bet on one group's future profit, and Kering's profit still leans on one house, Gucci, which brings in more than half of it. And fewer people are walking into Gucci, seventeen percent fewer this year, while Dior's stores got busier, so the money didn't leave luxury, it moved house, and the group that owns the house it left gets punished. Add investors worrying about a weaker shopper next year, which is why Deutsche Bank just cut Hermès and LVMH to hold, and you get share prices falling faster than the shopping. So the share price tells you what investors are scared of, and the shopping data tells you what people actually do. Which one would you trust?
+If luxury is crashing, why are people still paying full price for it? Here's the crash everyone's talking about, Kering, the group that owns Gucci, was worth seven hundred and ninety-two euros a share at its 2021 high, and on 11 December it closed at a hundred and sixty-seven. But here's what the shoppers did this year, on Lyst, full-price luxury sales grew thirty-four percent in value, and the number of luxury orders grew by half. So how can both be true? Because a share price isn't a bet on luxury, it's a bet on one group's future profit, and Kering's profit still leans on one house, Gucci, which brings in more than half of it. And fewer people are walking into Gucci, seventeen percent fewer this year, while Dior's stores got busier, so the money didn't leave luxury, it moved house, and the group that owns the house it left gets punished. Add investors worrying about a weaker shopper next year, which is why Deutsche Bank just cut Hermès and LVMH to hold, and you get share prices falling faster than the shopping. So the share price tells you what investors are scared of, and the shopping data tells you what people actually do. Which one would you trust?
 
 
 **Quotable close:** The money didn't leave luxury, it moved house.
@@ -145,7 +145,7 @@ If luxury is crashing, why are people still paying full price for it? Here's the
 **Comment prompt:** Which one would you trust, the share price or the shopping?
 
 **Caption:**
-Kering's shares are down about 80% from their 2021 peak, and full-price luxury sales on Lyst are up 34% this year.
+Kering's shares are down almost 80% from their 2021 high, and full-price luxury sales on Lyst are up 34% this year.
 Both are true, and the reason is one house.
 More on my Substack, link in bio.
 
@@ -153,12 +153,12 @@ Hashtags: #luxuryfashion #kering #gucci #fashionbusiness #fashiondata
 
 **Data check:**
 
-- ⚠️ Kering peak about €827 on 13 Aug 2021: companiesmarketcap.com (aggregator, may be adjusted), **not yet confirmed on Euronext or Kering's investor page**. The -80% is 1 minus 166.70 / 826.72. Confirm the peak close on Euronext before the animation is built; if it differs, the percentage changes.
+- ✅ Kering 2021 high €792: Kering's own Letter to shareholders, March 2022 ("highest share price €792" in 2021). TradingView shows €798 intraday on 13 Aug 2021. The earlier €827 came from an aggregator with adjusted prices and was wrong, corrected 15 Dec. The fall is 1 minus 166.70 / 792 = 79%, said as "almost eighty percent".
 - ✅ Kering close €166.70 on 11 Dec 2026 (Euronext historical data, via search), as in Reel 2.
 - ✅ Lyst: full-price luxury sales +34% in value, luxury order volume +50%, 2026 (Year in Fashion, via FashionUnited). Platform data, not the market.
 - ✅ Gucci "over 50%" of Kering's operating profit: Reuters, 11 Dec 2026, via FashionNetwork ("generated two thirds of Kering's operating profits and still accounts for over 50%"). This is profit, not revenue.
 - ✅ Gucci visits -17%; ⚠️ Dior "busier" relies on the +11% still to be reconfirmed (see Reel 1). The script doesn't say the number, but the screen does.
-- ✅ Deutsche Bank cut Hermès and LVMH to "hold" from "buy", warning of a weaker consumer (Reuters via Investing.com / MarketScreener, December 2026). Confirm the exact date before posting, and say "this month" only if it's December.
+- ✅ Deutsche Bank moved Hermès and LVMH from "buy" to "hold" on 7 Dec 2026 and cut its price targets (Placera, 7 Dec; Milano Finanza, 9 Dec). "This month" only works if the Reel goes out in December.
 - Cut and why: Hermès' -42% this year was available (MarketScreener, 11 Dec, approximate) but dropped, because a company-by-company run of share charts is the sequence of Ben's Reel. "Pricing problem" isn't the argument here.
 
 ---
@@ -232,7 +232,8 @@ Hashtags: #luxuryfashion #dior #chanel #gucci #fashiondata
 - FashionUnited, "How AI will change fashion search in 2027, according to Lyst's Year in Fashion report", Dec 2026: https://fashionunited.com/news/business/how-ai-will-change-fashion-search-in-2027-according-to-lysts-year-in-fashion-report/2026121176253
 - Euronext, Kering historical prices (close 11 Dec 2026): https://live.euronext.com/en/product/equities/FR0000121485-BGEM
 - MarketScreener, Kering quote: https://www.marketscreener.com/quote/stock/KERING-4683/
-- companiesmarketcap, Kering stock price history (2021 peak, to confirm): https://companiesmarketcap.com/kering/stock-price-history/
+- Kering, Letter to shareholders, March 2022 (2021 high €792): https://www.kering.com/api/download-file/?path=Letter_to_shareholders_March_2022_be0decf9d6.pdf
+- Placera, Deutsche Bank downgrades Hermès and LVMH, 7 Dec 2026: https://placera.se/nyheter/deutsche-sanker-lyxjattarna-2026-12-07
 - Investing.com, "Deutsche Bank cuts Hermes, LVMH targets as luxury outlook darkens": https://ng.investing.com/news/stock-market-news/deutsche-bank-cuts-hermes-lvmh-targets-as-luxury-outlook-darkens-2846288
 - Carmen's Chanel vs Dior Google Trends count, "Sorry Prada, Chanel went human first" (3 Dec 2026), no public link
 - DFB Weekly Shifts, week of 13 Dec 2026 (Drive), no public link
