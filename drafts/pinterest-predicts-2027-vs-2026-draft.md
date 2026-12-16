@@ -1,5 +1,5 @@
 <!--
-DRAFT 1, TEXT ONLY. Thursday 17 Dec 2026 slot (replaces the brand strategy deep dive). Regular Substack post (dfb-substack), post-format.md markers included so the post pack is quick once approved.
+DRAFT 1, TEXT ONLY. PAID WITH FREE PREVIEW (Carmen, 16 Dec). Thursday 17 Dec 2026 slot (replaces the brand strategy deep dive). Regular Substack post (dfb-substack), post-format.md markers included so the post pack is quick once approved.
 No charts, no images until Carmen approves the text. Images later: Pinterest press kit only (never board pins) and Carmen's own dinner photos.
 Section 2 scores are PENDING the Google Trends exports (terms listed in the notes at the bottom). Every [VERIFY] is a figure I found through search results but could not open at the source, because newsroom.pinterest.com, business.pinterest.com and fortune.com are blocked from this session.
 -->
@@ -21,6 +21,8 @@ This one is for you if:
 
 [BOX]
 **Where the numbers come from.** Pinterest's numbers are Pinterest's own, from its 2026 report and the 2027 press release. The "did it happen" scores use Google Trends, all terms on the same 0 to 100 scale, head to head. Runway figures are my own tagging. Every source is linked at the bottom.
+
+**What's free and what's for paid subscribers.** Pinterest's method and the full 2026 scorecard are free for everyone. Paid subscribers also get the 2027 fashion and beauty list checked against my runway data and November's Trendalytics numbers (the one call three sources agree on, and the one I'd wait on), how I decide something is a trend, and my verdict on whether to trust Pinterest Predicts.
 [/BOX]
 
 [SUBSCRIBE BUTTON: If you like your trend forecasts with a receipt attached, subscribe and I'll keep checking them for you]
@@ -61,6 +63,8 @@ The 2026 report, published on 9 December 2025, had 21 trends across fashion, bea
 [IN THE PRESS, PENDING VERIFY]
 > **In The Press**
 > Fortune ran the same exercise in October ([Fortune, 15 October 2026](https://fortune.com/2026/10/15/pinterest-predicts-2026-trends-accuracy-brooches-funhaus/)) and treated brooches as one of the clearest hits. [VERIFY: Fortune's exact verdicts on the other trends, and whether its read matches my scores; say plainly where we agree and where we don't.]
+
+[PAYWALL: free preview ends here. Paid with preview, Carmen 16 Dec 2026]
 
 [BREAKER]
 
@@ -141,6 +145,7 @@ PATTERNS USED (for Carmen, not for pasting)
 - Subtitle: payoff, says what the reader gets (event, scorecard, method), about 25 words.
 - Opening: bold line, then your own scene slot (it's critical. layout), "This one is for you if" bullets.
 - Structure: same mini-template for each 2027 trend (what it is, Pinterest's number, what other data says); housekeeping box; breakers between sections (post-format.md).
+- Paywall: teaser of what's behind it in the housekeeping box (Leandra Cohen, "great sweaters now").
 - Ending: concrete comment prompt with a promise to check next year (series sequel idea, Anna Newton / Grace Atwood), DFB ending block, subscribe.
 - Tags (for the post pack): pinterest predicts, pinterest predicts 2027, pinterest trends, trend forecasting, 2027 trends, fashion trends 2027, beauty trends 2027, brooch trend, jelly blush, maxi slip skirt, plaid trend, gorpcore, google trends, fashion data, how to spot a trend.
 
@@ -149,6 +154,6 @@ NOTES FOR CARMEN (delete before publishing)
 2. Blocked from this session: newsroom.pinterest.com, business.pinterest.com, fortune.com. Every [VERIFY] figure came from search results that quote those pages, so Grok needs to confirm each one at the source (or you can allow those hosts for this environment).
 3. Section 2 waits on the Google Trends exports (list sent with this draft).
 4. Your threshold paragraph in "How I Decide" is built from your checklist and long-term checks drafts; please confirm it's how you'd say it.
-5. Paid or free? The slot was the brand strategy deep dive; tell me if it carries a paywall and where.
+5. Paid with free preview (Carmen, 16 Dec). The paywall sits after the 2026 scorecard, before the 2027 list, so the free part ends on the scorecard verdict. Move the [PAYWALL] marker if you'd rather cut earlier.
 6. Images later: Pinterest press kit (Words + Pixels asset link, password in the 10 Dec email) and your dinner photos.
 -->
