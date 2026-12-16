@@ -67,7 +67,7 @@ Hashtags: #gucci #luxuryfashion #fashionbusiness #fashiondata #dior
 
 **Angle:** Gucci's before and after the price cut, on DFB's own search chart, and the honest answer that the price tag hasn't moved the line yet.
 
-**Brain note:** Before and after + retention device **"But there's a better way"** (2e: the mid-Reel turn to Chanel, a second, stronger data point that shows what does move the line) (2b: Df2a3KTiUNq, plus DgvLDWIAN40, Ben's Gucci Reel, views hidden). DFB's before and after is a Google search chart that starts long before the price cut, which neither original has. The Chanel line is the DFB twist: a house that did turn its search line round, and not with a price cut. Length: about 70 s, shorter than the pattern's 120 to 130 s, because DFB's talking-head Reels do best around 40 s. Measure against DFB's median brand Reel.
+**Brain note:** Before and after + retention device **"But there's a better way"** (2e: the mid-Reel turn back to Gucci's own April spike, which shows what does move the line) (2b: Df2a3KTiUNq, plus DgvLDWIAN40, Ben's Gucci Reel, views hidden). DFB's before and after is a Google search chart that starts long before the price cut, which neither original has. The DFB twist is Gucci's own spring spike: the line can move, and the price cut didn't move it. Length: about 60 s, shorter than the pattern's 120 to 130 s, because DFB's talking-head Reels do best around 40 s. Measure against DFB's median brand Reel.
 
 **Hooks to test (Carmen, 14 Dec; body stays identical, swap only the first line, post as Trial Reels):**
 
@@ -75,19 +75,19 @@ Hashtags: #gucci #luxuryfashion #fashionbusiness #fashiondata #dior
 - B (This won't work unless): "Gucci's price cut won't work unless one thing changes first."
 - C (personal confession, only if true for Carmen): "I swear I said I was done with Gucci, and then they cut the prices…"
 
-The original hook is dropped because "Not really" gave the answer away at 3 s and depends on the Trends pull. With any of A, B or C, the Reel continues from "Here's Gucci on Google since the start of 2024". With B, the close should pay it off: "the one thing is the product, not the price tag".
+The original hook is dropped because "Not really" gave the answer away at 3 s and depends on the Trends pull. With any of A, B or C, the Reel continues from "Here's Gucci on Google since 2024". With B, the close should pay it off: "the one thing is giving people something to look at, not a lower price".
 
 | Beat (from the pattern) | Time | Voiceover | On-screen text | Visual |
 |---|---|---|---|---|
-| Hook, question with an instant answer | 0 to 5s | Gucci cut its prices this autumn, so did anyone actually start searching for Gucci more? Not really, and I'll show you the chart. | Gucci cut its prices. Did anyone search for it more? | Carmen to camera, chart teased at 3s |
-| Before | 5 to 20s | Here's Gucci on Google since the start of 2024 [NEEDS DATA: what the line does, e.g. "drifting down every quarter"], and it matches the stores, because visits to the Gucci stores that are tracked fell twenty-two percent last year and another seventeen percent this year. | Gucci store visits: -22% in 2025, -17% in 2026 | Carmen's Gucci search line, 2024 to Oct 2026, in pink |
-| The change | 20 to 32s | Then, this autumn, Gucci did something the big houses almost never do, it cut prices, while Saint Laurent and Bottega Veneta, in its own group, kept raising theirs. | Gucci: prices down / its sister brands: up | Vertical marker on the chart at the price cut |
-| After | 32 to 45s | And since the cut, the line has [NEEDS DATA: what searches did in the weeks after the cut], and Kering's shares closed at a hundred and sixty-seven euros on Friday, near their lowest in ten years. | [NEEDS DATA: Gucci searches since the cut] / Kering: €167 (11 Dec) | Chart continues past the marker |
-| The twist | 45 to 60s | Now compare that with Chanel, which trailed Dior on Google for fifty-seven weeks in a row after hiring Matthieu Blazy, and then came out on top in twenty-three of the forty-seven weeks of 2026, without cutting a single price. | Chanel vs Dior on Google: 0 of 57 weeks, then 23 of 47 | Carmen's Chanel vs Dior chart |
-| Can it turn around? | 60 to 70s | So can Gucci turn it around? I think it can, but the chart says it'll be the product that does it, not the price tag. What would make you search for Gucci again? | Can Gucci turn it around? | Carmen to camera |
+| Hook A (withheld answer) | 0 to 5s | Gucci cut its prices while its own sister brands raised theirs, so I checked whether anyone actually noticed. | Did anyone notice Gucci's price cut? | Carmen to camera |
+| Before | 5 to 20s | Here's Gucci on Google since 2024, and for two whole years the line barely moves. Then this spring [WHAT HAPPENED], and in April searches hit their highest point in three years, more than three times January's level. | Gucci on Google: April 2026 is the three-year high (100) | Carmen's Gucci search line, Jan 2024 to Dec 2026, monthly, in pink |
+| The change | 20 to 38s | And then it faded, and by October Gucci was searched less than at any point in three years, which matches the stores, where it lost seventeen percent of its visitors this year. So in November Gucci cut its prices, while Saint Laurent and Bottega Veneta, in its own group, kept raising theirs. | October: three-year low (25) / Store visits -17% / Gucci: prices down, its sister brands: up | Line falls to October, marker at November (price cut) |
+| After | 38 to 44s | And the searches didn't move, they're lower than in November of the last two years. | November searches: 2024 33 / 2025 31 / 2026 28 | Line stays flat after the marker |
+| The twist | 44 to 54s | But there's a better way, and Gucci already proved it this spring: people come looking when it gives them something to look at, not when it gets cheaper. | April's spike vs November's price cut | Carmen's Gucci search line, back to the April peak |
+| Can it turn around? | 54 to 60s | So can Gucci turn it around? I think April says yes. What would make you search for Gucci again? | Can Gucci turn it around? | Carmen to camera |
 
-**Full script (read-through, about 175 words with placeholders filled):**
-Gucci cut its prices this autumn, so did anyone actually start searching for Gucci more? Not really, and I'll show you the chart. Here's Gucci on Google since the start of 2024 [NEEDS DATA], and it matches the stores, because visits to the Gucci stores that are tracked fell twenty-two percent last year and another seventeen percent this year. Then, this autumn, Gucci did something the big houses almost never do, it cut prices, while Saint Laurent and Bottega Veneta, in its own group, kept raising theirs. And since the cut, the line has [NEEDS DATA], and Kering's shares closed at a hundred and sixty-seven euros on Friday, near their lowest in ten years. Now compare that with Chanel, which trailed Dior on Google for fifty-seven weeks in a row after hiring Matthieu Blazy, and then came out on top in twenty-three of the forty-seven weeks of 2026, without cutting a single price. So can Gucci turn it around? I think it can, but the chart says it'll be the product that does it, not the price tag. What would make you search for Gucci again?
+**Full script, v2 with hook A (16 Dec, approved by Carmen to go in the doc; about 160 words, about 60 s):**
+Gucci cut its prices while its own sister brands raised theirs, so I checked whether anyone actually noticed. Here's Gucci on Google since 2024, and for two whole years the line barely moves. Then this spring [WHAT HAPPENED], and in April searches hit their highest point in three years, more than three times January's level. And then it faded, and by October Gucci was searched less than at any point in three years, which matches the stores, where it lost seventeen percent of its visitors this year. So in November Gucci cut its prices, while Saint Laurent and Bottega Veneta, in its own group, kept raising theirs. And the searches didn't move, they're lower than in November of the last two years. But there's a better way, and Gucci already proved it this spring: people come looking when it gives them something to look at, not when it gets cheaper. So can Gucci turn it around? I think April says yes. What would make you search for Gucci again?
 
 
 **Quotable close:** It'll be the product that turns Gucci around, not the price tag.
@@ -95,19 +95,19 @@ Gucci cut its prices this autumn, so did anyone actually start searching for Guc
 **Comment prompt:** What would make you search for Gucci again?
 
 **Caption:**
-I pulled Gucci's Google searches from before the price cut to now, and put Chanel's comeback next to it.
-One house cut prices, the other changed the story, guess which line moved.
+I pulled three years of Gucci's Google searches, from its spring spike to the price cut.
+Guess which one people actually noticed.
 Full breakdown on my Substack, link in bio.
 
-Hashtags: #gucci #chanel #luxuryfashion #fashiondata #googletrends
+Hashtags: #gucci #luxuryfashion #fashiondata #googletrends #fashionbusiness
 
 **Data check:**
 
-- ⚠️ NEEDS DATA: Gucci worldwide Google searches, weekly, 1 Jan 2024 to 13 Dec 2026 (Carmen's own Trends pull), and the exact week of the price cut for the marker. **The hook's "Not really" depends on this chart.** If searches did go up after the cut, the hook and close have to change, I'll rewrite them.
+- ✅ Gucci on Google (Carmen's pull, 16 Dec: "gucci", worldwide, monthly, 1 Jan 2024 to 16 Dec 2026, Google's 0 to 100 scale where 100 is April 2026): 2024 and 2025 sit between 27 and 39; March 2026 49, April 100, May 88; October 2026 25, the lowest month in the pull; November 2026 28, against 31 in November 2025 and 33 in November 2024; December 2026 is partial (to 16 Dec). "More than three times January's level" is 100 against 28. ⚠️ [WHAT HAPPENED] in April: cause not confirmed (lead only: Lyst Index Q1 2026 had Gucci back in its top five after a show; a fake "Gucci diapers" story went viral on 1 April). ⚠️ Search term or "Gucci, Fashion house" topic: confirm with Carmen.
 - ⚠️ Date of the price cut: coverage varies (Inc. and others report cuts of up to 30% on some styles, one outlet dates a bag cut to between July and November). The script only says "this autumn"; confirm the date from the original before fixing the marker.
 - ✅ Store visits, HSBC survey: as in Reel 1.
 - ✅ Kering closed at €166.70 on 11 Dec 2026 (Euronext's historical data, via search; MarketScreener shows €167.52 for the same day, so the script rounds to €167). "Near ten-year lows" is Reuters, 11 Dec.
-- ✅ Chanel 57 weeks behind Dior, then ahead in 23 of the 47 weeks of 2026: Carmen's own Google Trends count, "Sorry Prada, Chanel went human first" pack (drafts/chanel-human-first-reels.md), no public link.
+- Chanel moved out of Reel 2 on 16 Dec (it stays in Reel 4).
 - Cut and why: Ben's Kering backstory (group brands, Gucci's share of revenue, the designer exit) isn't used, the before and after is DFB's search chart instead.
 
 ---
