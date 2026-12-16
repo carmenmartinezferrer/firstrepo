@@ -5,6 +5,35 @@ public data automatically, plus one Stats screenshot from her every 15 days. **D
 Substack session cookie: it gives full account access (publishing, settings, subscriber emails),
 breaks often, and is against Substack's rules. She decided against it.
 
+## Grok's weekly Substack exports (main source from 16 Dec 2026)
+
+Grok's Data analyst saves Substack's own exports to **DFB > Inbox** (Drive folder `1yn5hJQy6o8zgYiRneoTp3OmvFiMHhNs0`)
+every week, so the kit no longer waits for a screenshot or an owner-reported number:
+- `subscriber-export-<date>.csv`: Substack's full subscriber list. **It holds readers' emails and names.**
+- `posts_stats_raw_unrounded_<date>.csv`: one row per post (email_recipients, open_rate, total_views, signups).
+
+Every refresh:
+1. Find the newest of each with `search_files` (`parentId = '1yn5hJQy6o8zgYiRneoTp3OmvFiMHhNs0'`, title contains
+   `subscriber-export` / `posts_stats_raw_unrounded`, newest first) and download them with
+   `download_file_content` into the scratchpad, **never into the repo**.
+2. Run `python3 -I media-kit/read_substack_exports.py --subscribers <file> --posts <file> --asof <export date>`.
+   It reads only Type, Country and Start date from the subscriber list and prints: subscribers (author
+   excluded), paid subscribers, top countries, 90-day avg. open rate and views per post (plain means, whole
+   numbers), the top newsletter of the last 90 days and the latest email recipients.
+3. Delete the downloaded subscriber export straight after the run. Never print, quote, commit or upload
+   any email, name or row from it.
+4. Into the kit: `substack.tiles` subscribers, avg. open rate and avg. views/post; the current month's
+   `substack.growth` bar (label it with the export date if the month isn't over); `substack.countries`;
+   `stats_history.csv` (source "Substack subscriber export <date>"). Replace `substack.top` only if the new
+   one has more views and the owner agrees.
+5. If either export is older than 14 days, say so and keep the last values; don't guess.
+6. Followers are in no export: keep the owner-reported value (>12K) until she gives a new one.
+
+Values on 16 Dec 2026 (subscriber export 16 Dec, post stats 15 Dec): 10,089 subscribers (44 paid); 90-day
+open rate 28%, 3,847 views per post (19 posts); top newsletter of the last 90 days "Stop Calling Everything a
+Trend: The Paris FW Colour Index", 5,193 views, 29% open rate; countries US 26%, GB 11%, IN 8%, FR 5%, AU 4%,
+other 46%.
+
 ## A. Public data: `media-kit/fetch_substack.py`
 - Needs `substack.com` and `thedatafashionbrief.substack.com` in the environment's allowed domains
   (these apply to new sessions only).
