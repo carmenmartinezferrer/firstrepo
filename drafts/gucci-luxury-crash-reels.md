@@ -14,6 +14,47 @@
 
 ---
 
+## v3, 16 Dec 2026: every Reel now answers WHY (current version, replaces the v2 scripts below)
+
+Carmen, 16 Dec: none of the v2 scripts said why. The Reels that work for the creators the Scout tracks state the fact, give the easy explanation, then the real reason, in so many words ("because…"). v3 rebuilds all four around a sourced why. Hooks A, B and C below still apply; only the body changed.
+
+How v3 is built (from the Scout's top transcripts and the open-loop rules): hook with tension in the first 3 s; the fact with one number; "the easy explanation is…"; "but here's what's really going on" with the why and its number; what it means for the viewer; a two-option or opinion question to close. The why is always said out loud with "because".
+
+### Reel 1 v3: Verdict and receipts, Gucci price cuts. The why: Dior gave people something new to want; Gucci offered a few percent off to people who were priced out.
+
+(about 191 words, about 73 s)
+
+Kering's shares are near a ten-year low, and Gucci has started cutting its prices, but I don't think a discount fixes what's actually wrong. Gucci lost seventeen percent of its store visitors this year, while Dior's went up eleven. Now, the easy explanation is that luxury got too expensive, and that's half true, because the most famous luxury bags went up fifty to seventy percent between 2019 and 2025, and around fifty million people stopped buying luxury in just two years. But if price were the whole story, Dior would be losing people too, and it isn't. So here's what I think is really going on. When a bag costs that much, you don't buy it because it's a bit cheaper, you buy it because you want it, and this year Dior gave people something new to want, Jonathan Anderson's first collections, with more pieces at entry prices. Gucci's cut, when HSBC checked, was a few percent, which won't win back someone who was priced out and won't excite someone who wants something new. So would a cheaper Gucci bag get you back in the store, or would a new one?
+
+### Reel 2 v3: Before and after, Gucci price cut on Google. The why: people search for what's new, not what's cheaper; a discount only works once you're already in the shop.
+
+(about 191 words, about 73 s)
+
+Gucci cut its prices while its own sister brands raised theirs, so I checked whether anyone actually noticed, and the answer tells you exactly what Gucci's problem is. Here's Gucci on Google since 2024, and for two whole years the line barely moves. Then Demna's first show for Gucci landed at the end of February, and by April searches hit their highest point in three years, more than three times January's level. Then it faded, and by October Gucci was searched less than at any point in three years. So in November Gucci cut its prices, and the line didn't move, it's lower than in November of the last two years. And that's the why, because nobody googles a brand because it got a bit cheaper, they google it because it gave them something new to look at, which Gucci did in April and then didn't follow up. A discount is something you notice once you're already in the shop, not the thing that gets you there. So can Gucci turn it around? I think April says yes, but with product, not price. What would make you search for Gucci again?
+
+### Reel 3 v3: Animated mechanism, the luxury share-price crash. The why: luxury grew by raising prices, that stopped working, so investors now only pay for the houses people still want.
+
+(about 209 words, about 80 s)
+
+Kering's shares are near a ten-year low, and people are still paying full price for luxury, so how are both true? Kering, the group that owns Gucci, closed at a hundred and sixty-seven euros a share on 11 December, almost eighty percent below its 2021 high, while on Lyst, one of the biggest fashion shopping sites, full-price luxury sales grew thirty-four percent this year. Here's the why. For years luxury grew by raising prices, the most famous bags went up fifty to seventy percent between 2019 and 2025, and investors paid for these shares as if that could go on forever. Then around fifty million people stopped buying luxury in two years, and the price trick stopped working. So now investors only pay for the houses people still want at full price, and more than half of Kering's profit comes from one house, Gucci, which lost seventeen percent of its store visitors this year while Dior's got busier. The money didn't leave luxury, it moved house, and Kering owns the house it left. So the share price is telling you the old way of growing is over, and the shopping is telling you who's winning the new one. Personally, I trust the shopping, but which one would you trust?
+
+### Reel 4 v3: Name the behaviour, house-picking. The why: prices rose so much that every purchase became a big decision, so shoppers judge houses instead of staying loyal.
+
+(about 205 words, about 79 s)
+
+People aren't quitting luxury, they're house-picking, and I found it in three completely different sets of numbers. House-picking is when the money stays in luxury but moves from one house to another. In the stores, visits to Dior went up eleven percent this year while Gucci's fell seventeen. On Lyst, full-price luxury sales grew thirty-four percent, so nobody's sitting around waiting for the sale. And in my own Google check, Chanel came out on top of Dior in almost half the weeks of 2026, after trailing it every single week for over a year, so the winner changes depending on where you look. But why is this happening now? Because luxury got so expensive, the most famous bags went up fifty to seventy percent in six years, that every purchase turned into a big decision, and when you're spending that much you stop being loyal to a logo and start shopping like a judge, you go to whichever house feels the most new and the most you right now. That's why a new designer can move a house so fast, in either direction. So next time a brand tells you its bad year is just the market, ask why the house next door is busier.
+
+### v3 data check (new figures only; everything else as in the v2 data checks below)
+
+- ✅ "The most famous luxury bags went up fifty to seventy percent between 2019 and 2025": Bain and Altagamma study, Nov 2025, like-for-like prices of iconic bags, via AP (News4Jax, 20 Nov 2025) and DesignRush. Industry-wide, not Gucci-specific, and the scripts never say it's Gucci's figure.
+- ✅ "Around fifty million people stopped buying luxury in two years": Bain press release, Nov 2024 (consumers who opted out of or were forced out of luxury goods over the previous two years). It's 2023 to 2024, which is why Reel 3 says "then".
+- ✅ "Jonathan Anderson's first collections": LVMH Letter to shareholders, July 2026, credits Q2 growth to "the success of Jonathan Anderson's first designs for Christian Dior". "More pieces at entry prices": Retail Insight Network (Anderson's debut collections included more accessible price points, in store from January).
+- Opinion, not data: "you buy it because you want it", "nobody googles a brand because it got a bit cheaper", "a discount is something you notice once you're already in the shop", "investors paid for these shares as if that could go on forever", "shopping like a judge". These are Carmen's reads of the numbers and are said as such.
+- Not used (couldn't verify): the GG Marmont "+75% since 2019" figure, and "80% of luxury growth came from price rises". Neither surfaced in a primary source.
+- Still open: Dior +11% (Reels 1 and 4 say it, Reel 3 shows it).
+
+---
+
 ## Reel 1: Verdict and receipts, Gucci price cuts (brand)
 
 **Angle:** Gucci is fixing a desire problem with a price tag, and the numbers say the customer left the house, not luxury.
