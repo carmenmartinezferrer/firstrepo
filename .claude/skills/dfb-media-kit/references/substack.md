@@ -7,8 +7,9 @@ breaks often, and is against Substack's rules. She decided against it.
 
 ## Grok's weekly Substack exports (main source from 16 Dec 2026)
 
-Grok's Data analyst saves Substack's own exports to **DFB > Inbox** (Drive folder `1yn5hJQy6o8zgYiRneoTp3OmvFiMHhNs0`)
-every week, so the kit no longer waits for a screenshot or an owner-reported number:
+Substack's own exports land in **DFB > Inbox** (Drive folder `1yn5hJQy6o8zgYiRneoTp3OmvFiMHhNs0`), so the kit no
+longer waits for a screenshot or an owner-reported number. The post stats come weekly from Grok's Data analyst
+(1, 8 and 15 Dec 2026); the subscriber export has so far appeared on 30 Nov, 1 Dec and 16 Dec 2026, not weekly:
 - `subscriber-export-<date>.csv`: Substack's full subscriber list. **It holds readers' emails and names.**
 - `posts_stats_raw_unrounded_<date>.csv`: one row per post (email_recipients, open_rate, total_views, signups).
 
