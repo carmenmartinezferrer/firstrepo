@@ -90,6 +90,22 @@ Five ways to keep people watching, saved by Carmen for when she's short of ideas
 
 Test: from 14 Dec 2026 the ledger records the device(s) used next to the pattern. After the 4-week pattern test, compare average watch time by device as well as by pattern (small samples flagged).
 
+## 2f. The why rule (Carmen, 16 Dec 2026)
+
+Carmen: "none of them say the why". Every DFB Reel must say out loud **why** the thing is happening, not only what happened. Stating facts and stopping is what a news account does; DFB is a data analyst's account, so the why is the product.
+
+How the Scout's best explainers do it (structure only, from the transcripts of 29 Nov and 13 Dec 2026: Jemima's Dior vs Prada Reel, her Mako and Coperni Reels, Miranda's human-washing and effort-signalling Reels):
+
+1. Tension in the first 3 seconds (a verdict, a paradox or a question the viewer wants answered).
+2. The fact, with one number.
+3. The easy explanation people already believe, said plainly.
+4. The turn: the real reason, introduced as the creator's own read, then said with "because".
+5. Proof for the why: one sourced number or named example, or an analogy from another world.
+6. What it means for the viewer or for brands.
+7. A two-option or opinion question to close.
+
+DFB rules on top: the why must be sourced or clearly said as Carmen's opinion ("I think"), never presented as fact without a source; if the data can't explain it, say so in the Reel. Check every script for a spoken "because" before handing it over. First applied to the Gucci and luxury crash Reels, v3 (drafts/gucci-luxury-crash-reels.md, 16 Dec 2026).
+
 ## 2d. The 4-week pattern test (Carmen, 14 Dec 2026)
 
 From **14 Dec 2026 to 10 Jan 2027** every DFB Reel uses one of the six patterns in 2b and is logged in the ledger below with its pattern. On **Mon 11 Jan 2027** the DFB Analyst compares the patterns on DFB's own numbers:
