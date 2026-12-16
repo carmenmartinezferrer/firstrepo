@@ -237,6 +237,9 @@ Hashtags: #luxuryfashion #dior #chanel #gucci #fashiondata
 - Kering, Letter to shareholders, March 2022 (2021 high €792): https://www.kering.com/api/download-file/?path=Letter_to_shareholders_March_2022_be0decf9d6.pdf
 - Placera, Deutsche Bank downgrades Hermès and LVMH, 7 Dec 2026: https://placera.se/nyheter/deutsche-sanker-lyxjattarna-2026-12-07
 - Investing.com, "Deutsche Bank cuts Hermes, LVMH targets as luxury outlook darkens": https://ng.investing.com/news/stock-market-news/deutsche-bank-cuts-hermes-lvmh-targets-as-luxury-outlook-darkens-2846288
+- AP via News4Jax, Demna's first Gucci show, 27 Feb 2026: https://www.news4jax.com/entertainment/2026/02/27/kate-moss-closes-demnas-first-gucci-show-in-a-plunging-gown-and-branded-thong/
+- Hypebeast, Gucci FW26 Demna debut: https://hypebeast.com/2026/2/gucci-fw26-demna-debut-collection-runway-show-info
+- Carmen's Gucci Google Trends pull, "gucci", worldwide, monthly, Jan 2024 to 16 Dec 2026, no public link
 - Carmen's Chanel vs Dior Google Trends count, "Sorry Prada, Chanel went human first" (3 Dec 2026), no public link
 - DFB Weekly Shifts, week of 13 Dec 2026 (Drive), no public link
 - Pattern inspiration, no data used: Ben Gallagher, https://www.instagram.com/reel/DgvLDWIAN40/ , https://www.instagram.com/reel/Dg4mojniJNO/ , https://www.instagram.com/reel/Dg78PndRaaY/ ; Scout Reels behind the patterns: https://www.instagram.com/reel/DgLMVXAokfo/ , https://www.instagram.com/reel/DfSg5xKIM5Q/ , https://www.instagram.com/reel/DfZ_rATiOYS/ , https://www.instagram.com/reel/Df2a3KTiUNq/
