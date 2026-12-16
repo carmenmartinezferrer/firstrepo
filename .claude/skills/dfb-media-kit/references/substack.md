@@ -28,7 +28,7 @@ Every refresh:
    `stats_history.csv` (source "Substack subscriber export <date>"). Replace `substack.top` only if the new
    one has more views and the owner agrees.
 5. If either export is older than 14 days, say so and keep the last values; don't guess.
-6. Followers are in no export: keep the owner-reported value (>12K) until she gives a new one.
+6. Followers are in no export: keep the owner-reported value until she gives a new one. Latest: **15.5K Substack followers, reported by the owner on 16 Dec 2026** (was >12K).
 
 Values on 16 Dec 2026 (subscriber export 16 Dec, post stats 15 Dec): 10,089 subscribers (44 paid); 90-day
 open rate 28%, 3,847 views per post (19 posts); top newsletter of the last 90 days "Stop Calling Everything a
@@ -77,7 +77,7 @@ The owner can export these from her Substack dashboard into the same Drive folde
 - `..._growth_sources_<date>.csv`: daily visitors and new subscribers by traffic source. There's no
   personal data, but it's big, so summarise it with a subagent. It's not on the kit; it's useful
   for the owner (Notes bring ~48% of new subscribers).
-- Substack **followers** aren't in any export: keep the owner-reported value (>12K) until she
+- Substack **followers** aren't in any export: keep the owner-reported value (15.5K since 16 Dec 2026, was >12K) until she
   gives a new one.
 - Values on 27 Sep 2026: 7,341 subscribers; 90-day open rate 27.7%, 3,125 views/post (all-time
   31.8% and 2,518); top newsletter "How To Break Into Fashion Data Analytics (The Honest Way)",
