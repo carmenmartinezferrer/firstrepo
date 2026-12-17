@@ -14,7 +14,7 @@ What last year's list got wrong and right, and the 2027 trends my data says will
 
 ## SUBSTACK BODY
 
-**Every year Pinterest releases the Pinterest Predicts forecast for the next year, and says its reports come true 90% of the time, so I had to check its 2026 fashion and beauty calls against my own analysis: eight of 14 clearly came true, four partly did, and only two didn’t happen.**
+**Every year Pinterest releases Pinterest Predicts, its forecast for the next year, and says its forecasts come true 90% of the time, so I had to check its 2026 fashion and beauty calls against my own analysis: eight of 14 clearly came true, four partly did, and only two didn’t happen.**
 
 I love it when a brand invites you into its universe, and of course I love Pinterest. I think Pinterest represents me a lot: it sits at the intersection of creativity and tech, and it knows how to tell stories. So I had the pleasure of being at The After Hours Supper Club at The Standard in London on 9 December (like whatttt? If I think about it, a year ago I didn’t even have this account), with the slumber party dinner, the room service theme and the embroidered pillowcase with my initials... I met Heather Clark, Head of Fashion and Luxury, again and talked to her, and also the UK and Ireland Managing Director and some other people gathered around that table. But we were there to talk about the 2027 trends that will dominate the space, and I was eager to hear them.
 
