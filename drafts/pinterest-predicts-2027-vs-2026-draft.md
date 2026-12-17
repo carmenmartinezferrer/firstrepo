@@ -1,163 +1,206 @@
-<!--
-DRAFT 2, TEXT ONLY, rewritten with the dfb-substack skill (opening on the number, 800 to 1,500 words, Next week sign-off). PAID WITH FREE PREVIEW (Carmen, 16 Dec). Thursday 17 Dec 2026 slot (replaces the brand strategy deep dive). Regular Substack post (dfb-substack), post-format.md markers included so the post pack is quick once approved.
-No charts, no images until Carmen approves the text. Images later: Pinterest press kit only (never board pins) and Carmen's own dinner photos.
-Section 2 scored 17 Dec from Claude's own Google Trends pull (Grok's "done" was the Pinterest 2026 check Doc; no Grok GT exports in DFB > Inbox). Worldwide, web search, weekly, 29 Dec 2024 to 6 Dec 2026 (partial week of 13 Dec dropped). Two pulls of five terms, barrel jeans in both, stitched on barrel jeans; small terms also pulled alone for their own growth. Raw CSVs in drafts/pinterest-predicts-charts/. Carmen, 17 Dec: every printed number and chart comes from Google Trends (named) or Pinterest. Trendalytics is her private cross-check only: never named, none of its figures, stages or wording in the piece; a line like "a second platform I check agrees" only if Carmen confirms it. Pinterest 2026 figures and Fortune verified by Grok at source, 17 Dec.
--->
+# Post pack: Pinterest Predicts piece (17 Dec 2026)
 
-# Pinterest Says It's Right 90% of the Time, So I Checked Its 2026 Predictions
+**For DFB Publisher: make a Substack DRAFT only, never publish. Post type: paid with free preview, the paywall goes exactly where the [PAYWALL] marker is.**
 
-## I went to the 2027 launch dinner, then scored last year's fashion and beauty calls against a year of Google searches (one of eight held)
+Files in this folder: chart-1.png to chart-4.png and image-1.png to image-7.png, placed where the [CHART n] and [IMAGE n] markers are. Caption under every image: the credit written in its marker.
 
-**Pinterest says its trend forecasts come true 90% of the time, and when I checked its 2026 fashion and beauty calls against a year of Google searches, one of eight grew and stayed.**
+## SUBSTACK TITLE
 
-[YOUR SCENE: the After Hours Supper Club at The Standard on 9 December, the slumber party dinner, the pillowcase, and what you thought sitting there with a spreadsheet brain. Yours, not mine.]
+I went to Pinterest's 2027 trends dinner, then checked them
 
-This one is for you if:
+## SUBSTACK SUBTITLE
 
-- **you saw the Pinterest Predicts 2027 list this month** and wondered how much of it will actually happen,
-- **you bought a brooch in February** (no judgement, I'll show you why half the internet did too),
-- **you've asked me what my threshold is** before I call something a trend,
-- **you work in buying, merchandising or marketing** and need to know which forecast numbers are safe to put in a deck.
+What last year's list got wrong and right, and the 2027 trends my data says will stick
+
+## SUBSTACK BODY
+
+**Pinterest says its trend forecasts come true 90% of the time, so I had to check its 2026 fashion and beauty calls against my own analysis: eight of 14 clearly came true, four partly did, and only two didn’t happen.**
+
+I love it when a brand invites you into its universe, and of course I love Pinterest. I think Pinterest represents me a lot: it sits at the intersection of creativity and tech, and it knows how to tell stories. So I had the pleasure of being at The After Hours Supper Club at The Standard in London on 9 December (like whatttt? If I think about it, a year ago I didn’t even have this account), with the slumber party dinner, the room service theme and the embroidered pillowcase with my initials... I met Heather Clark, Head of Fashion and Luxury, again and talked to her, and also the UK and Ireland Managing Director and some other people gathered around that table. But we were there to talk about the 2027 trends that will dominate the space, and I was eager to hear them.
 
 [BOX]
-**Where the numbers come from.** Pinterest's figures are Pinterest's own, from its 2026 report and the 2027 press release. The scores are mine, using Google Trends, so the check comes from outside Pinterest and Pinterest isn't marking its own homework. Runway figures are my own tagging. Every source is linked at the bottom.
 
-**Free and paid.** Pinterest's method and the full 2026 scorecard are free. Paid subscribers also get the 2027 list checked against my runway data, how I decide something is a trend, and my verdict on whether to trust Pinterest Predicts.
+**In this post you’ll find**
+
+- Pinterest’s 2026 trends and which ones really became a thing
+- Pinterest’s main 2027 trends, cross-referenced with my data
+- Pinterest’s methodology and my methodology
+- What I would do with the findings
+
 [/BOX]
 
-[SUBSCRIBE BUTTON: If you like your trend forecasts with a receipt attached, subscribe and I'll keep checking them for you]
+And as a data analyst who works in fashion, I had to check those predictions against my own data. I am not Pinterest and I don’t have its huge sample, it’s only me, my laptop and my critical thinking, but I’ll reason why I think each one will last or won’t (all the Pinterest figures are its own, from the 2026 report and the 2027 press release).
 
-[BREAKER]
+The short version: lace, romance, 80s glamour, poets, animal prints, blue and nostalgia all happened, brooches and khaki happened on the runway more than in real life, and jelly blush and mismatched nails didn’t happen. One thing to know first: Pinterest measures Pinterest, and I measured the runway, Google, X and Reddit.
 
-## Where the 90% comes from
+**How I checked them and before reading.** A trend is a whole look, not one keyword, so for each one I looked at three things: whether it was on the runway (my own tagging), whether searches for the pieces that make up the look grew in 2026 against 2025, how people talk about it and how often it gets mentioned, and what I had already measured in my own reports during the year. If the signals agree, it **came true**. If only some do, or it grew and then cooled, it **partly** did. If nothing moved, it **didn’t happen** (full method at the bottom).
 
-In Pinterest's own words, its forecast "draws on Pinterest Intelligence to connect more than 80 billion monthly searches with the ideas people save, shop and curate (before they hit the mainstream!) with 90% accuracy over the last seven years". A year ago the same claim was 88% over six years, measured on searches, saves and outbound clicks from July 2018 to July 2025, and neither version says what "came true" means, how much a search has to rise, or for how long. A hit rate without a definition is a marketing line rather than a measurement, and I'd say the same about my own work if I published a percentage without the rule behind it.
-
-The method itself is clever, though. Pinterest looks at what people search, save and click through to buy, and picks the terms growing fastest before they hit the mainstream (for 2026 it compared normalised, English-language searches worldwide from September 2024 to August 2025 with the year before, and said Gen Z drove 67% of the list). What you get in the release is growth with no starting point: the 2027 edition gives every trend nine numbers (three for searches, three for saves, three for outbound clicks), 189 percentages across 21 trends, without one volume or the dates the growth was measured over, so "jelly plaid nails +3,570%" could be a real wave or ten saves becoming 367, and you can't tell which.
+[SUBSCRIBE BUTTON: If you like your trend forecasts with a receipt attached, subscribe and I’ll keep checking them for you]
 
 [BREAKER]
 
 ## Did 2026 come true?
 
-The 2026 report, published on 9 December 2025, had 21 trends. I took the eight fashion and beauty calls I could turn into something people actually type, put them all on one Google Trends scale for 2025 and 2026, and scored them with the same rule.
+Pinterest’s 2026 report had 21 trends. These are the 14 that touch fashion and beauty, what happened to each one, and why.
 
-| Pinterest's 2026 trend | Pinterest's own number | Term I checked | Score |
-|---|---|---|---|
-| Laced Up | "lace doily" +105%, "lace belt" +55% | lace top | **Took off** |
-| Brooched | "brooch for men suit" +90%, "brooch aesthetic" +110% | brooch | **Spiked and faded** |
-| Khaki Coded | "brown linen shirt" +100%, "field jacket outfit men" +65%, "pleated trousers" +30% | khaki pants | **Spiked and faded** |
-| Laced Up (beauty) | "lace nails" +215%, "lace makeup" +120% | lace nails | **Stayed niche** |
-| Glamoratti | "80s luxury" +225%, "baggy suit" +90% | baggy suit | **Stayed niche** |
-| Gimme Gummy | "jelly blush" +130% | jelly blush | **Didn't happen** |
-| Vamp Romantic | "gothic coffin nails" +180%, "dark romantic makeup" +160%, "vampire beauty" +90% | vampire makeup | **Didn't happen** |
-| Glitchy Glam | "nails with different colors on each hand" +125% | mismatched nails | **Didn't happen** |
+[CHART 1]
 
-[CHART 1: the eight terms plus barrel jeans, Google Trends, one 0 to 100 scale, January 2025 to December 2026. Subtitle: Google search interest, 100 = the busiest week of the most searched term in the chart]
+### Came true
 
-**My rule.** A trend took off if its searches from January to November 2026 averaged at least 50% more than the same months of 2025 and were still above last year in the last eight weeks. It spiked and faded if it rose and then fell back to last year's level, it stayed niche if it grew but never got above 10 on the shared scale, and it didn't happen if 2026 was flat or lower. Barrel jeans sit on the chart as the benchmark, because I've tracked them all year (they peaked at 58 and grew 144%).
+[IMAGE 1: collage "2026: came true". Credit: Images: Pinterest, Pinterest Predicts 2026]
 
-**Lace is the one clear hit.** Lace top searches averaged 186% more than in 2025 and were still 73% above last year in the last eight weeks, so it grew and it stayed, and it even outgrew my benchmark. Lace nails grew 268% on their own scale, but next to lace top they barely register (a peak of 3 against 84), which is real growth from a tiny base.
+- **Laced Up:** lace was the biggest winner of [my AW26 fashion month report](https://thedatafashionbrief.substack.com/p/stop-calling-everything-a-trend-this), up 300% in searches during the shows, lace top searches were up 186% across 2026, and it was in 4% of the Paris SS27 looks I tagged, across 7 houses. **Why:** it showed up everywhere at once, runway, couture and beauty, and it’s easy to wear. On X, posts about lace nails more than doubled (50 in 2025, 108 in 2026), and 65% of a sample of 23 were positive.
+- **Glamoratti:** more is more. In the same AW26 report fur was up 76% and the suit up 60%, and across 2026 searches for chunky belts were up 95% and funnel necks up 241%. **Why:** it’s the maximalism I’ve been writing about all year, the reaction to years of quiet luxury (31% of the Paris SS27 looks I tagged carried embellishment).
+- **Vamp Romantic:** searches for “romance” were up 170% when I wrote [Romance is trending](https://thedatafashionbrief.substack.com/p/romance-is-trending-and-is-a-reaction) in February, sheer was up 259% during AW26, and “dark romantic” searches were up 80% across 2026. Deep purple came with it: purple was 10% of [New York’s SS27 colour](https://thedatafashionbrief.substack.com/p/the-colour-index-new-york-fashion) and plum searches are up 60%. **Why:** in an AI-coded, emotionally flat moment, people crave feeling, and the dark side of romance is part of that.
+- **Opera Aesthetic:** the same romance story, moved to parties: drapery, roses, drama. Opera gloves searches were up 69% across 2026. **Why:** romance has been the trend of the year, and opulence is how it shows up when you’re hosting.
+- **Poetcore:** nobody searches “poetcore”, because it isn’t a thing you search, but it’s been the year of poets and of going back to analog: searches for poetry books were up 130%, fountain pens up 105% and poet shirts up 110%, and wired earphones overtook AirPods in searches in March ([I counted](https://thedatafashionbrief.substack.com/p/i-counted-more-wired-earbuds-than)). Wired earphones are up 80% on last year, Substack is up 40% and “2010 blog” is up 250% in Google searches. And Pinterest’s own 2027 list doubles down on it: “physical media aesthetic” searches are up 65%, “journaling party” saves up 250% and “writing retreat” clicks up 785%, under a theme it calls going from URL to IRL. **Why:** people are tired of screens, so blogs, letters and Substack itself are back.
+- **Wilderkind:** deer has been the print of the year. Deer print searches were up 239% across 2026 and were still three times last year’s level in December, with animal print overall up 67%, plus flowers everywhere on Matthieu Blazy’s dreamy catwalks. **Why:** it’s the nature side of the romantic mood, soft and a bit fairytale.
+- **Cool Blue:** blue has been the colour of the year. Blue searches are up 33% and cobalt up 30% in my [FW27 report](https://thedatafashionbrief.substack.com/p/stop-calling-everything-a-trend-the-64a), blue and pink together made up 20% of [Copenhagen’s SS27 palette](https://thedatafashionbrief.substack.com/p/copenhagen-ss27-colour-is-back-quiet-luxury), and “icy blue” itself grew 50% and held. **Why:** colour is back after years of neutrals, and blue is the easiest one to wear.
+- **Throwback Kid:** vintage kids clothes searches doubled, from a small base, and the nostalgia goes way beyond kids: adults are buying toys for themselves, and it even has a name, kidulting. US toy sales to adults grew 25% in the first half of 2026, faster than the toy industry as a whole (17%), according to [Circana](https://www.circana.com/post/us-toy-industry-posts-strongest-first-half-in-six-years-circana-reports), whose earlier report this year had women behind more than half of the industry’s growth, and brands went back to childhood for their Christmas ads. **Why:** nostalgia is comfort.
 
-**Brooches are the surprise**, because Fortune called them Pinterest's clearest win. Brooch searches did average 40% more in 2026, but almost all of that is one week in February when the term hit 100, and by the last eight weeks they were 5% below last year, so people looked all at once and then went back to normal. Khaki pants did the same on a spring timetable, up 75% across the year thanks to an April peak and back to last year's level (4% above) by November.
+### Partly
 
-**Baggy suits stayed niche**, up 177% on their own scale and still 31% above last year at the end, but never above 7 on the shared one, and **three didn't happen on Google at all**: jelly blush, Pinterest's headline beauty number, was 7% down on 2025 and 15% down over the last eight weeks, vampire makeup only moves at Halloween and this October matched last October, and mismatched nails had too few searches to register in most weeks.
+[IMAGE 2: collage "2026: partly". Credit: Images: Pinterest, Pinterest Predicts 2026]
 
-So, on my rule, **one of eight took off and held, two spiked and faded, two stayed niche and three didn't happen.** A second platform I check agrees on the ends of the list, with lace growing fastest, jelly blush falling and mismatched nails barely searched at all. It isn't a perfectly fair fight, since Pinterest measures Pinterest and I measured Google, four of my terms are the plain words a shopper would type rather than Pinterest's own phrases, and eight calls are a small slice of 21 trends, but it shows how much "came true" depends on what you count, and that a big Pinterest percentage can sit on top of a term almost nobody searches for.
+- **Brooched:** on the runway, yes (Matthieu Blazy’s Chanel SS27, and Valentino), and on the red carpet too, where the talk on X peaked around the Oscars. In searches, brooches jumped for three weeks in February and ended the year level with 2025. **Why:** it’s still an occasion piece, so designers and stylists got there before the rest of us.
+- **Khaki Coded:** green and olive was the biggest real colour in my Paris SS27 decode (8% of the palette, and 24% of Lacoste’s, mostly khaki), but khaki pants searches peaked in April and were back to normal by November. **Why:** the colour stuck, the utility look was seasonal.
+- **Scent Stacking:** perfume layering searches were up 60% across 2026, with the biggest peaks in gifting season and spring, and then cooled. **Why:** we’re going back to small things that make us feel something, and in a cost of living crisis the small luxury is the one people can still afford, the lipstick index all over again.
+- **Extra Celestial:** futuristic and Y2K, yes: Y2K fashion searches were up 46% and opalescent up 53% across 2026, although both cooled by the end of the year, and alien makeup is still mostly a Halloween costume. **Why:** the Y2K revival is real (see the wired earphones), the alien part is niche.
 
-> **In The Press**
-> Fortune ran a version of this check in October ([Fortune, 15 October 2026](https://fortune.com/2026/10/15/pinterest-predicts-2026-trends-accuracy-brooches-funhaus/)) and called brooches "one of Pinterest's clearest wins", citing British Vogue on brooches at Giorgio Armani, Ralph Lauren and Tory Burch for autumn/winter 2026. It only looked closely at brooches and FunHaus (the circus-themed home trend), though, and gave no verdict on the 88%. My data agrees with Fortune on the February peak and disagrees on the verdict, because by the autumn brooch searches were back below last year.
+[CHART 2]
 
-[PAYWALL: free preview ends here. Paid with preview, Carmen 16 Dec 2026]
+### Didn’t happen
+
+[IMAGE 3: collage "2026: didn't happen". Credit: Images: Pinterest, Pinterest Predicts 2026]
+
+- **Gimme Gummy:** jelly blush was Pinterest’s headline beauty number (up 130%), and on Google it was 7% down on 2025. **Why:** it was a product people tried once (on Reddit’s makeup forums, posts about it fell from 25 to 4). By the last eight weeks of the year searches were 15% down, and although the people who post about it on X like it (61% of a sample of 23 were positive), there were only 153 posts all year.
+- **Glitchy Glam:** mismatched nails barely registered in searches in either year.
+
+**The tally: of 14 fashion and beauty calls, eight came true, four partly did and two didn’t happen.** So 12 of 14 moved the way Pinterest said they would, which is not far from its 90%!!!
+
+## So what’s Pinterest’s methodology?
+
+In Pinterest’s own words, its forecast “draws on Pinterest Intelligence to connect more than 80 billion monthly searches with the ideas people save, shop and curate (before they hit the mainstream!) with 90% accuracy over the last seven years”. It picks the terms growing fastest in searches, saves and clicks against the year before, and a human team checks them, as Heather told me at the dinner. What I would change is that the release gives you growth with no starting point: 189 percentages across 21 trends for 2027, without one volume or the dates behind them, so “jelly plaid nails +3,570%” could be a real wave or ten saves becoming 367, a spike rather than a steady trend. Which brings me to 2027.
 
 [BREAKER]
 
 ## The 2027 list, through my data
 
-Of the 21 trends for 2027, eight are about what we wear or put on our faces, and only two line up with something I've measured myself, which matters, because two independent sources agreeing is a much stronger claim than one.
+In my [FW27 trend report](https://thedatafashionbrief.substack.com/p/stop-calling-everything-a-trend-the-64a) my three themes for next year were craft, maximalism and gorpcore, so of Pinterest’s 21 trends for 2027 I picked 3 that I’ve been following closely and measured myself, because two independent sources agreeing is a much stronger claim than one.
 
-**Extradressed** is 2010s blogger street style (beaded clutches, chunky rings, a sequin skirt with a going-out top), with "2010s fashion" searches up 125% and "maxi slip skirt" clicks up 130%. This is the one I'd bet on, because 31% of all the Paris SS27 looks I tagged carried embellishment (ruffles, fringe, sequins, beading, embroidery, feathers and the rest), at every one of the 16 houses and at Dior in 70% of its looks, so the runway is already dressed for it and Pinterest says people are starting to want it.
+### Extradressed
 
-**Royalberry** is purple and red worn together, with "purple top red skirt" saves up 75% and "red and purple outfit" clicks up 95%. Half of it is in my data, since red was 9% of New York's SS27 colour, the seventh biggest, and much higher at Tommy Hilfiger (16%), Conner Ives (12%) and Altuzarra (10%), but I haven't measured the two worn together, so the pairing is still Pinterest's call.
+[IMAGE 4: collage "extradressed: the mood". Credit: Images: via Pinterest]
 
-The other six are Pinterest's call alone for now: **Wing Woman** (feathers, and yes, pigeon makeup saves up 270%), **Plaidstruck** (the 3,570% jelly plaid nails), **Preppy Trekker** (rugby shirts with hiking layers, "striped rugby shirt outfit" searches up 185%), **Cyber Grime** (chrome eyeliner clicks up 520%), **Back Story** (waist chains, "waist beads designs" searches up 435%) and **Pixiedusted** (face glitter and fairy sparkle). None of that is wrong, it just hasn't got a second source yet. Feathers are inside my embellishment number, but I can't separate them from the sequins and fringe, so I won't pretend that's a second source.
+2010s blogger street style (beaded clutches, chunky rings, a sequin skirt with a going-out top), with “2010s fashion” searches up 125% and “maxi slip skirt” clicks up 130%. This is the one I’d bet on, and it’s my maximalism theme: 31% of all the Paris SS27 looks I tagged carried embellishment (ruffles, fringe, sequins, beading, embroidery, feathers and the rest), at every one of the 16 houses and at Dior in 70% of its looks, so the runway is already dressed for it and Pinterest says people are starting to want it. Ruffles (12% of all looks) and fringe (8%) are the two biggest types, so they’re the safest way into the trend.
+
+[CHART 3]
+
+[CHART 4]
+
+One honest caveat: on X, the 2010s blogger phrases (maxi slip skirt, beaded clutch, 2010s blogger) were actually quieter this year, 456 posts in 2025 against 213 in 2026, so the runway is ahead of the conversation here.
+
+[IMAGE 5: collage "wing woman: the mood". Credit: Images: via Pinterest]
+
+For me, **Wing Woman** sits inside this maximalism theme too, with feathers (and yes, pigeon makeup saves up 270%) and lots of colour, and I’ve been talking about it for ages. On the runway feathers are still small, in 2% of Paris looks and mostly at Valentino (12% of its looks). On X, feather and pigeon makeup posts edged up from 539 to 581, with the busiest month in March 2026.
+
+[PAYWALL: free preview ends here]
+
+### Preppy Trekker
+
+[IMAGE 6: collage "preppy trekker: the mood". Credit: Images: Pinterest, Pinterest Predicts 2027]
+
+Rugby shirts with hiking layers, with “striped rugby shirt outfit” searches up 185% and “gorpcore jacket” clicks up 175%. It’s what I called Veiled Performance in my [FW27 report](https://thedatafashionbrief.substack.com/p/stop-calling-everything-a-trend-the-64a): gorpcore growing up and bringing an umbrella, past the sports-prep peak and into sleek utility, nylon, drawstrings and hoods, with unpredictable weather pushing rain jackets into everyday wardrobes. In my Paris tagging it’s still a one-house story, nylon and technical fabric were in 4% of all looks and 26% of Lacoste’s, and PVC was Chloé alone, so the clothes are early, but the colours aren’t: moss green searches are up 60% on last year. On X, almost nobody is talking about rugby shirts with gorpcore yet (3 posts in 2026), so the prep twist is still a Pinterest signal.
+
+### Royalberry, and the colour I’d add: pink
+
+[IMAGE 7: collage "royalberry: the mood". Credit: Images: via Pinterest]
+
+Purple and red worn together, with “purple top red skirt” saves up 75% and “red and purple outfit” clicks up 95%. Royalberry is already a thing: red was 9% of New York’s SS27 colour, the seventh biggest, and much higher at Tommy Hilfiger (16%), Conner Ives (12%) and Altuzarra (10%), and people are divided about it: on X, posts about wearing purple and red together rose from 96 to 116, and of a sample of 31, 52% were positive ([“Low-key red and purple together goes hard”](https://x.com/_lad1esman217_/status/1922705034057330907)) and 26% negative ([“Wearing purple and red together was the first mistake”](https://x.com/AnneLeonardPta/status/2089964838575321480)).
+
+But the one I have to add is pink, because pink is the colour to keep an eye on. In my Paris SS27 decode it was only 5% of the palette, but it reached 11 of the 16 houses and was in 8% of all looks across 13 houses, concentrated at Isabel Marant (16% of its palette) and Valentino (13%), with ballet pink the shade connecting the most houses (17 looks across six).
+
+### The rest of the list
+
+**Plaidstruck** I would put into my craft aesthetic as well, since plaid is one of the heritage craft fabrics in my [FW27 report](https://thedatafashionbrief.substack.com/p/stop-calling-everything-a-trend-the-64a) (the 3,570% is for jelly plaid nails, and on Reddit’s nail forums 88% of a sample of 16 plaid nail posts were positive). The other three are Pinterest’s call alone for now: **Cyber Grime** (chrome eyeliner clicks up 520%), **Back Story** (waist chains, “waist beads designs” searches up 435%) and **Pixiedusted** (face glitter and fairy sparkle). None of that is wrong, it just hasn’t got a second source yet.
 
 [BREAKER]
 
-## How I decide something is a trend
-
-Several of you asked what my threshold is, and whether there's ever enough data to say it. I tag every look from the biggest shows against a fixed list (garment, fit, fabric, colour, detail), so each candidate gets two numbers, how many houses showed it and how much of each collection it took up. Then I put the candidates on one Google Trends scale for a full year, head to head, because something can look huge on its own and barely register next to its rival (in New York the midi skirt was in every house, but slip dress searches ran higher in 50 of the last 53 weeks). Then I look for a second source that measured it differently (retail tracking, sales results or another platform), and I wait to see whether it survives the spike, because a jump after the shows tells you people looked and the weeks afterwards tell you whether anyone stayed.
-
-So my threshold is this: something that shows up across several houses, holds on the same scale as its rival, is confirmed by an independent source and is still there once the spike has passed is a trend, and something that passes only one of those is a moment. [CARMEN: is this your threshold as you'd say it?]
-
-Is there always enough data? No, and I'd rather tell you than round it up. My runway tagging is mostly one season deep, my own search pulls are usually Google only, and anything I can't measure (a drawstring, a funnel neck, a pigeon) goes in the unverified pile.
-
 ## Should you trust Pinterest Predicts?
 
-Pinterest sees things I can't: 80 billion searches a month, saves and clicks that get closer to desire than a Google search does (which is the point some of you made about younger people searching on social apps), and intent months before anything reaches a shop floor, which is why it can name pigeon makeup before anyone else would dare. What it doesn't publish is any check outside Pinterest, no starting volumes, no runway, no sales and no definition of "came true". My method is slower and smaller, but every number in it can be checked by someone else, and when two sources disagree I can tell you instead of averaging it away.
+Pinterest sees things I can’t: 80 billion searches a month, saves and clicks that get closer to desire than a Google search does (the point some of you made about younger people searching on social apps), and intent months before anything reaches a shop floor. What it doesn’t publish is any check outside Pinterest: no starting volumes, runway, sales or definition of “came true”. My method is slower and smaller, but anyone can check every number in it.
 
-So use Pinterest for the early signal and a year of searches before you spend money on anything. On 2026 it was good at spotting the direction (lace, brooches, khaki and power suits all moved) and much less reliable on whether it lasted, which is the gap between "people started looking" and "people kept looking". For 2027 I'd act on Extradressed and wait on Plaidstruck until someone shows me the number behind that 3,570%.
+So yes, with one condition. On 2026 Pinterest was right about the direction almost every time, and where it missed, it was on single products (jelly blush) rather than moods. Use it for the early signal, and check the specific piece against the runway and a year of searches before you spend money on it.
 
-Next week: [NEEDS: next topic].
+## What I’d do with this
 
-Which 2027 prediction are you secretly hoping comes true, and which one are you already rolling your eyes at? Tell me in the comments, I read all of them, and I'll check the winner against the data this time next December.
+Always focus on the wider theme, never on a specific trend.
+
+- **If you buy for a brand:** go deep on embellishment for 2027. Extradressed is the one call where Pinterest and the runway already agree (31% of Paris SS27 looks, at every house). Build colour stories around pink and around purple with red, and keep the gorpcore-prep pieces to a small test, because the clothes are still a one-house story.
+- **If you buy for yourself:** one embellished piece (a beaded bag, a sequin skirt, a colourful cummerbund) or something pink, ballet pink being the shade most houses agreed on. I would always start shopping by looking at composition: natural fibers always are a priority for me and it’s showing also on the data. Preppy Trekker is more about styling than shopping: a striped rugby shirt over what you already hike in.
+- **If you want to be early:** Royalberry, purple and red together, which people are already arguing about online, feathers (Wing Woman), and plaid nails, the cheapest way to try a 2027 trend that might not last.
+
+## My methodology, the full version and why it’s important
+
+As a data analyst, a clear methodology is 70% of the job. Two analysts can look at the same dataset, apply different methods and see different things, so nobody can tell you it’s wrong as long as your method makes sense and you explain it. I like to start simple and fair, then add layers of complexity, so the results aren’t skewed.
+
+For The Data Fashion Brief, I tag every look from the biggest shows (garment, fit, fabric, colour, detail), so each candidate gets two numbers: how many houses showed it and how much of each collection it took up. Then I put the candidates on one Google Trends scale for a full year, head to head, because something can look huge alone and barely register next to its rival (in New York the midi skirt was in every house, but slip dress searches ran higher in 50 of the last 53 weeks). I cross-check TikTok, Instagram and Pinterest, wait to see whether it survives the spike, and finish with sentiment analysis: scraping Reddit, X or comments to see how people actually feel about it.
+
+Then comes common sense and gut (you can’t be a good data analyst without them): zebra print will NEVER be a long-lasting trend, so I would never push it, but I can talk about the spike in animal print, with zebra and deer on the rise.
+
+My threshold: something that shows up across several houses, holds against its rival, is confirmed by an independent source and is still there after the spike is a trend, and something that passes only one of those is a moment. And no, there isn’t always enough data: my tagging is mostly one season deep, my own search pulls are usually Google only, and anything I can’t measure (a drawstring, a funnel neck, a pigeon) goes in the unverified pile.
+
+And Pinterest’s method in a bit more detail: for the 2026 report it compared English-language searches worldwide from September 2024 to August 2025 with the year before, adjusted for seasons, and said Gen Z drove 67% of the list. The 2027 release gives every trend nine numbers, three each for searches, saves and outbound clicks (clicks from a pin through to a shop). A year ago its accuracy claim was 88% over six years, measured on searches, saves and outbound clicks from July 2018 to July 2025.
+
+Which 2027 prediction are you secretly hoping comes true, and which one are you already rolling your eyes at? Tell me in the comments, I read all of them, and I’ll check the winner against the data this time next December.
 
 [DFB ENDING: copy the closing block from https://substack.com/home/post/p-227064404 word for word]
 
-[SUBSCRIBE BUTTON: Subscribe and I'll bring the receipts for the 2027 list next December]
+[SUBSCRIBE BUTTON: Subscribe and I’ll bring the receipts for the 2027 list next December]
 
-## Methodology
+**Sources**
 
-Pinterest's figures are as Pinterest published them: the 2026 numbers from the Pinterest Predicts 2026 report (9 December 2025), the 2027 numbers from the Pinterest Predicts 2027 press release (embargoed to 8 December 2026). Each Pinterest figure is a year-on-year change in searches, saves or outbound clicks on Pinterest, with no starting volume given.
+- Pinterest Predicts 2026 report: https://business.pinterest.com/pinterest-predicts/
+- Pinterest Predicts 2027 press release, sent to me by Pinterest's press team (no public link)
+- Google Trends, searches in 2026 against 2025 (my own pulls): https://trends.google.com
+- My own runway tagging of Paris SS27 and New York SS27 (no public link)
+- X and Reddit post counts and sentiment samples (my own research, no public link)
+- Circana, US toy industry first half 2026: https://www.circana.com/post/us-toy-industry-posts-strongest-first-half-in-six-years-circana-reports
+- My AW26 fashion month report: https://thedatafashionbrief.substack.com/p/stop-calling-everything-a-trend-this
+- Romance is trending: https://thedatafashionbrief.substack.com/p/romance-is-trending-and-is-a-reaction
+- I counted more wired earbuds: https://thedatafashionbrief.substack.com/p/i-counted-more-wired-earbuds-than
+- The Colour Index, New York Fashion Week: https://thedatafashionbrief.substack.com/p/the-colour-index-new-york-fashion
+- Copenhagen SS27: https://thedatafashionbrief.substack.com/p/copenhagen-ss27-colour-is-back-quiet-luxury
+- My FW27 trend report: https://thedatafashionbrief.substack.com/p/stop-calling-everything-a-trend-the-64a
 
-The 2026 scores are my own, using my usual trend validation method: each Pinterest prediction is turned into a term people actually search, checked over a year against the year before, and compared head to head with a benchmark trend I already track (barrel jeans). Search figures are Google Trends, worldwide web search, weekly, from the week of 29 December 2024 to the week of 6 December 2026, pulled on 17 December 2026 (the unfinished last week is left out). The nine terms were pulled in two groups of five with barrel jeans in both, and the second group was rescaled to the first using barrel jeans, so every term sits on the same 0 to 100 scale. Because the smallest terms round to 0 or 1 on that shared scale, their growth figures (lace nails, jelly blush, baggy suit, vampire makeup, mismatched nails) come from pulling each one on its own, and the shared scale is only used to judge size. A trend took off if its January to November 2026 average was at least 50% above January to November 2025 and it stayed above last year in the last eight weeks, spiked and faded if it rose and fell back to last year's level, stayed niche if it grew but never went above 10 on the shared scale, and didn't happen if 2026 was flat or lower. Google search is one platform, so these scores say whether a trend reached people searching on Google, not whether it sold. Vampire makeup searches peak every October with Halloween, so that term is compared like for like, October against October.
+## SUBSTACK TAGS
 
-The runway figures are my own tagging of Paris Fashion Week SS27, 16 houses and 997 looks, and New York Fashion Week SS27, 13 houses.
+Pinterest Predicts, trends 2027, fashion trends, trend forecasting, fashion data
 
-## Sources
+## INSTAGRAM CAPTION
 
-- Pinterest Predicts 2027 press release, sent by Words + Pixels on behalf of Pinterest, 3 and 10 December 2026, embargo lifted 8 December 2026 (Carmen's inbox, no public link; public version to add: [LINK TO PINTEREST 2027 NEWSROOM PAGE])
-- Pinterest Predicts 2027 page: https://business.pinterest.com/en-gb/pinterest-predicts/
-- Pinterest Newsroom, "Pinterest Predicts: Nonconformity, self-preservation, and escapism drive 21 trends for 2026", 9 December 2025: https://newsroom.pinterest.com/en-gb/news/pinterest-predicts-nonconformity-self-preservation-and-escapism-drive-21-trends-for-2026/
-- Pinterest Predicts 2026 trend report (PDF): https://business.pinterest.com/en-gb/pdf/pinterest-predicts/2026-trend-report/
-- Pinterest Predicts 2026 trend pages, e.g. Brooched: https://business.pinterest.com/en-gb/pinterest-predicts/2026/brooched/
-- Fortune, Sarah Glodek, "Pinterest says its trend forecasts are 88% accurate. Here's how its 2026 predictions actually played out", 15 October 2026: https://fortune.com/2026/10/15/pinterest-predicts-2026-trends-accuracy-brooches-funhaus/
-- PPC Land, "Pinterest's 2027 forecast: 21 trends, 189 numbers and no time frame": https://ppc.land/pinterests-2027-forecast-21-trends-189-numbers-and-no-time-frame/
-- Google Trends, worldwide web search, weekly, 29 December 2024 to 6 December 2026, pulled 17 December 2026, for brooch, khaki pants, lace top, lace nails, jelly blush, baggy suit, vampire makeup, mismatched nails and barrel jeans (DFB's pulls, no public link; scoring is DFB's own)
-- The Data Fashion Brief, Paris Fashion Week SS27 runway tagging, 16 houses, 997 looks (Carmen's own data, no public link)
-- The Data Fashion Brief, New York Fashion Week SS27 runway tagging, 13 houses (Carmen's own data, no public link)
-- The Data Fashion Brief, NYFW SS27 trend report and colour index (links to add)
+Pinterest says its trend forecasts come true 90% of the time, so after going to its 2027 trends dinner in London I went home and checked last year's list against my own data.
 
-<!--
-PATTERNS USED (for Carmen, not for pasting)
-- Title: first-person "I did X" shape plus a number (Elie, "I stayed at a Parisian palace, here's..."), with the 90% as the hook.
-- Subtitle: payoff, says what the reader gets (event, scorecard, method), about 25 words.
-- Opening: bold line, then your own scene slot (it's critical. layout), "This one is for you if" bullets.
-- Structure: same mini-template for each 2027 trend (what it is, Pinterest's number, what other data says); housekeeping box; breakers between sections (post-format.md).
-- Paywall: teaser of what's behind it in the housekeeping box (Leandra Cohen, "great sweaters now").
-- Ending: concrete comment prompt with a promise to check next year (series sequel idea, Anna Newton / Grace Atwood), DFB ending block, subscribe.
-- Tags (for the post pack): pinterest predicts, pinterest predicts 2027, pinterest trends, trend forecasting, google trends, 2027 trends, fashion trends 2027, beauty trends 2027, brooch trend, jelly blush, maxi slip skirt, plaid trend, gorpcore, fashion data, how to spot a trend.
+Of its 14 fashion and beauty calls for 2026, eight came true, four partly did and two didn't happen. Lace, romance, poets, deer print and blue were real, brooches lived on the runway more than in real life, and jelly blush was something people tried once.
 
+For 2027, the one I'd bet on is Extradressed: 31% of the Paris SS27 looks I tagged already carried embellishment.
 
-TITLE ALTERNATIVES
-- I Went to Pinterest's 2027 Trends Dinner, Then Checked Whether Its 2026 Trends Came True
-- Pinterest Predicts vs My Spreadsheet: Which 2026 Trends Actually Happened (And What to Watch in 2027)
+The full check, with the 2027 trends I'd back and the ones I wouldn't yet, is on my Substack (link in bio).
 
-THINGS TO CHECK
-- Your dinner scene (slot at the top) and the threshold paragraph.
-- "Next week:" topic.
-- Khaki pants ended 4% above last year; scored as back at last year's level (spiked and faded).
-- The brooch aside ("you bought a brooch in February") is mine, change it if it isn't you.
+#pinterestpredicts #trends2027 #fashiondata #trendforecasting #fashiontrends
 
-ILLUSTRATION IDEAS (gouache, white background, black and pink #D6447A only)
-1. After "Did 2026 come true?": a crystal ball with a tiny Google search bar inside it, labelled "came true?".
-2. Next to the brooch paragraph: one brooch on a lapel with a pink spike line behind it that drops off, labelled "February".
-3. At "How I decide": three stacked checks, a runway, a search line and a second source, labelled "trend" at the top.
+## NOTES FOR CARMEN (not for the post)
 
-NOTES FOR CARMEN (delete before publishing)
-1. "90% accurate": found, in Pinterest's exact words, in the 2027 press release in your inbox (3 and 10 Dec). The public copy on Pinterest's own site needs its link, I couldn't open Pinterest's sites from here.
-2. Pinterest's 2026 figures and the Fortune text are now checked at source by Grok (Doc "Pinterest 2026 check", 17 Dec). Your bare terms khaki pants, lace top, vampire makeup and mismatched nails are NOT Pinterest's published terms (the table shows Pinterest's own nearest terms), so the scorecard tests whether the broader look took off, not Pinterest's exact phrase. I dropped the older 80% accuracy claim because nobody has confirmed where it's printed.
-3. Section 2 is scored from my own Google Trends pull (17 Dec); raw files in drafts/pinterest-predicts-charts/. Borderline call to check: khaki pants ended 4% above last year, which I scored as back at last year's level (spiked and faded). If you'd like a line saying a second platform you check agrees or disagrees, tell me the wording; nothing from it is in the piece otherwise.
-4. Your threshold paragraph in "How I Decide" is built from your checklist and long-term checks drafts; please confirm it's how you'd say it.
-5. Paid with free preview (Carmen, 16 Dec). The paywall sits after the 2026 scorecard, before the 2027 list, so the free part ends on the scorecard verdict. Move the [PAYWALL] marker if you'd rather cut earlier.
-6. Images later: Pinterest press kit (Words + Pixels asset link, password in the 10 Dec email) and your dinner photos.
--->
+- The "Next week" line was removed because the topic wasn't set. Add it in the Substack draft if you want it.
+- Glitchy Glam has no "why" (you deleted mine).
+- Chart order in the post: chart-1 is the bars (three that came true and one that didn't), chart-2 is lace against brooches, chart-3 is embellishment by house, chart-4 is embellishment by type.
+- Images 4, 5 and 7 are your saved pins, credited "Images: via Pinterest".
+
+## Patterns used
+
+- Title in two connected clauses, sentence case, 59 characters so it fits the email subject.
+- Bold one-line opening with the result, then Carmen's own scene (the dinner).
+- "In this post you'll find" box and a subscribe button straight after the intro.
+- The same mini-template for every trend: bold name, one or two numbers, then a bold "Why".
+- Short methodology primer near the top, full methodology at the bottom.
+- Ending with a comment question, the DFB ending block and a second subscribe button.
