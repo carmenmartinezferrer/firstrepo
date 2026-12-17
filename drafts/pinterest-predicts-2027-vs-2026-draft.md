@@ -1,7 +1,7 @@
 <!--
 DRAFT 1, TEXT ONLY. PAID WITH FREE PREVIEW (Carmen, 16 Dec). Thursday 17 Dec 2026 slot (replaces the brand strategy deep dive). Regular Substack post (dfb-substack), post-format.md markers included so the post pack is quick once approved.
 No charts, no images until Carmen approves the text. Images later: Pinterest press kit only (never board pins) and Carmen's own dinner photos.
-Section 2 scores are PENDING Grok's search check (Doc "Pinterest 2026 check" in DFB > Inbox). Carmen, 17 Dec: NO mention of Trendalytics anywhere in this piece, it belongs to a different piece. The scorecard is her own method. Charts say "search data". Every [VERIFY] is a figure I found through search results but could not open at the source, because newsroom.pinterest.com, business.pinterest.com and fortune.com are blocked from this session.
+Section 2 scores are PENDING Grok's Google Trends exports in DFB > Inbox (8 terms plus barrel jeans as anchor, Worldwide, web search, 1 Jan 2025 to 13 Dec 2026). Carmen, 17 Dec: every printed number and chart comes from Google Trends (named) or Pinterest. Trendalytics is her private cross-check only: never named, none of its figures, stages or wording in the piece; a line like "a second platform I check agrees" only if Carmen confirms it. Every [VERIFY] is a figure I found through search results but could not open at the source, because newsroom.pinterest.com, business.pinterest.com and fortune.com are blocked from this session.
 -->
 
 # Pinterest Says It's Right 90% of the Time, So I Checked Its 2026 Predictions
@@ -20,7 +20,7 @@ This one is for you if:
 - **you work in buying, merchandising or marketing** and need to know which forecast numbers you can put in a deck.
 
 [BOX]
-**Where the numbers come from.** Pinterest's numbers are Pinterest's own, from its 2026 report and the 2027 press release. The "did it happen" scores are mine, built with the same method I use for every trend I write about (explained further down), with search data from outside Pinterest, so Pinterest isn't marking its own homework. Runway figures are my own tagging. Every source is linked at the bottom.
+**Where the numbers come from.** Pinterest's numbers are Pinterest's own, from its 2026 report and the 2027 press release. The "did it happen" scores are mine, built with the same method I use for every trend I write about (explained further down), using Google Trends, so the check comes from outside Pinterest and Pinterest isn't marking its own homework. Runway figures are my own tagging. Every source is linked at the bottom.
 
 **What's free and what's for paid subscribers.** Pinterest's method and the full 2026 scorecard are free for everyone. Paid subscribers also get the 2027 fashion and beauty list checked against my own runway data (the one call two sources agree on, and the ones I'd wait on), how I decide something is a trend, and my verdict on whether to trust Pinterest Predicts.
 [/BOX]
@@ -41,7 +41,7 @@ The method itself is genuinely clever, though. Pinterest looks at what people se
 
 ## Did 2026 Come True?
 
-The 2026 report, published on 9 December 2025, had 21 trends across fashion, beauty, home, food and travel. I took the eight fashion and beauty calls I could pin to a term people would actually type, looked each one up in the same search data for 2026 against 2025, and scored them all with the same rule (below the table).
+The 2026 report, published on 9 December 2025, had 21 trends across fashion, beauty, home, food and travel. I took the eight fashion and beauty calls I could pin to a term people would actually type, put all of them on the same Google Trends scale for 2025 and 2026, head to head, and scored them all with the same rule (below the table).
 
 | Pinterest's 2026 trend | What it predicted | Pinterest's own number | Term I checked | Score |
 |---|---|---|---|---|
@@ -54,9 +54,9 @@ The 2026 report, published on 9 December 2025, had 21 trends across fashion, bea
 | Vamp Romantic | dark, gothic romantic beauty | no Pinterest number found yet [VERIFY] | vampire makeup | [PENDING] |
 | Glitchy Glam | deliberately imperfect makeup and nails | no number found yet [VERIFY] | mismatched nails | [PENDING] |
 
-[CHART 1: the eight terms plus barrel jeans as a benchmark. If the volumes sit on one comparable scale, plot them head to head; if not, plot each term's own year-on-year growth and say so in the subtitle. Chart title and subtitle say "search data", never the platform name.]
+[CHART 1: the eight terms plus barrel jeans, Google Trends, one 0 to 100 scale, January 2025 to December 2026. Subtitle states the unit: Google search interest, 100 = the peak of the most searched term in the chart]
 
-**How I scored them** (my rule, the same one I apply to any trend). A trend **took off** if its searches grew at least 50% on last year and were still above last year at the latest reading, so it grew and it stayed. It **spiked and faded** if it rose during 2026 and was back at or below last year's level by the latest reading. It **stayed niche** if it grew but its search volume stayed tiny next to barrel jeans, which means real growth from a very small base. It **didn't happen** if 2026 ran flat or below 2025. Where there's no search data for a term, the table says **no data** rather than guessing. Barrel jeans are in the check because I've tracked them all year in my denim work, so they give every term something familiar to be measured against. [PENDING: if the volumes turn out not to be comparable across terms, the niche test drops out and I say plainly that I compared each term's own growth.]
+**How I scored them** (my rule, the same one I apply to any trend). A trend **took off** if its Google searches from January to November 2026 averaged at least 50% more than the same months of 2025 and were still above last year in the last eight weeks, so it grew and it stayed. It **spiked and faded** if it rose during 2026 and was back at or below last year's level by the last eight weeks. It **stayed niche** if it grew but never got above [THRESHOLD, set once the data is in] on the shared scale, which next to barrel jeans means real growth from a tiny base. It **didn't happen** if 2026 ran flat or below 2025. Barrel jeans are on the chart because I've tracked them all year in my denim work, so every term has something familiar to be measured against.
 
 [PENDING SEARCH DATA: one or two sentences per trend, the biggest hit and the clearest miss first, then the final tally, "X of 8 took off", compared with Pinterest's 90% claim, with the caveat that eight fashion and beauty calls are a small sample of 21.]
 
@@ -116,7 +116,7 @@ Which 2027 prediction are you secretly hoping comes true, and which one are you 
 
 Pinterest's figures are as Pinterest published them: the 2026 numbers from the Pinterest Predicts 2026 report (9 December 2025), the 2027 numbers from the Pinterest Predicts 2027 press release (embargoed to 8 December 2026). Each Pinterest figure is a year-on-year change in searches, saves or outbound clicks on Pinterest, with no starting volume given.
 
-The 2026 scores are my own, using my usual trend validation method: each Pinterest prediction is turned into a term people actually search, checked over a year against the year before, and compared head to head with a benchmark trend I already track (barrel jeans). The search volumes and year-on-year growth for the eight terms and the benchmark come from [PENDING: name the search source, Carmen to confirm], [PENDING: date range, country and whether social data was included, from Grok's "Pinterest 2026 check" Doc]. A trend took off if its searches grew at least 50% on last year and were still above last year at the latest reading, spiked and faded if it rose and then fell back to last year's level, stayed niche if it grew from a very small volume next to barrel jeans, and didn't happen if 2026 was flat or lower. [PENDING: if the volumes are not on one comparable scale across terms, I compared each term's own growth only, and this sentence says so.] Terms with no search data are marked as such. These scores say whether a trend reached people searching, not whether it sold. Vampire makeup searches peak every October with Halloween, so that term is compared like for like, October against October.
+The 2026 scores are my own, using my usual trend validation method: each Pinterest prediction is turned into a term people actually search, checked over a year against the year before, and compared head to head with a benchmark trend I already track (barrel jeans). Search figures are Google Trends, worldwide web search, 1 January 2025 to 13 December 2026, every term plotted on the same 0 to 100 scale with barrel jeans in every pull so terms from different pulls can be compared. A trend took off if its January to November 2026 average was at least 50% above January to November 2025 and it stayed above last year in the last eight weeks, spiked and faded if it rose and fell back to last year's level, stayed niche if it grew but stayed below [THRESHOLD] on the shared scale, and didn't happen if 2026 was flat or lower. Google search is one platform, so these scores say whether a trend reached people searching on Google, not whether it sold. Vampire makeup searches peak every October with Halloween, so that term is compared like for like, October against October.
 
 The runway figures are my own tagging of Paris Fashion Week SS27, 16 houses and 997 looks, and New York Fashion Week SS27, 13 houses.
 
@@ -129,7 +129,7 @@ The runway figures are my own tagging of Paris Fashion Week SS27, 16 houses and 
 - Pinterest, "How Pinterest predicts": https://business.pinterest.com/uk/pinterest-predicts/about [VERIFY: the 80% claim]
 - Fortune, "Pinterest says its trend forecasts are 88% accurate. Here's how its 2026 predictions actually played out", 15 October 2026: https://fortune.com/2026/10/15/pinterest-predicts-2026-trends-accuracy-brooches-funhaus/
 - PPC Land, "Pinterest's 2027 forecast: 21 trends, 189 numbers and no time frame": https://ppc.land/pinterests-2027-forecast-21-trends-189-numbers-and-no-time-frame/
-- Search volumes for the eight 2026 terms and barrel jeans, [PENDING: source name], "Pinterest 2026 check" (no public link); scoring is DFB's own
+- Google Trends, worldwide web search, 1 January 2025 to 13 December 2026, for brooch, khaki pants, lace top, lace nails, jelly blush, baggy suit, vampire makeup, mismatched nails and barrel jeans (DFB's pulls, no public link; scoring is DFB's own)
 - The Data Fashion Brief, Paris Fashion Week SS27 runway tagging, 16 houses, 997 looks (Carmen's own data, no public link)
 - The Data Fashion Brief, New York Fashion Week SS27 runway tagging, 13 houses (Carmen's own data, no public link)
 - The Data Fashion Brief, NYFW SS27 trend report and colour index (links to add)
@@ -142,12 +142,12 @@ PATTERNS USED (for Carmen, not for pasting)
 - Structure: same mini-template for each 2027 trend (what it is, Pinterest's number, what other data says); housekeeping box; breakers between sections (post-format.md).
 - Paywall: teaser of what's behind it in the housekeeping box (Leandra Cohen, "great sweaters now").
 - Ending: concrete comment prompt with a promise to check next year (series sequel idea, Anna Newton / Grace Atwood), DFB ending block, subscribe.
-- Tags (for the post pack): pinterest predicts, pinterest predicts 2027, pinterest trends, trend forecasting, 2027 trends, fashion trends 2027, beauty trends 2027, brooch trend, jelly blush, maxi slip skirt, plaid trend, gorpcore, fashion data, how to spot a trend.
+- Tags (for the post pack): pinterest predicts, pinterest predicts 2027, pinterest trends, trend forecasting, google trends, 2027 trends, fashion trends 2027, beauty trends 2027, brooch trend, jelly blush, maxi slip skirt, plaid trend, gorpcore, fashion data, how to spot a trend.
 
 NOTES FOR CARMEN (delete before publishing)
 1. "90% accurate": found, in Pinterest's exact words, in the 2027 press release in your inbox (3 and 10 Dec). The public copy on Pinterest's own site needs its link, I couldn't open Pinterest's sites from here.
 2. Blocked from this session: newsroom.pinterest.com, business.pinterest.com, fortune.com. Every [VERIFY] figure came from search results that quote those pages, so Grok needs to confirm each one at the source (or you can allow those hosts for this environment).
-3. Section 2 waits on Grok's search check (Doc "Pinterest 2026 check" in DFB > Inbox, not there yet at 09:30 on 17 Dec).
+3. Section 2 waits on Grok's Google Trends exports in DFB > Inbox. If you'd like a line saying a second platform you check agrees or disagrees, tell me the wording; nothing from it is in the piece otherwise.
 4. Your threshold paragraph in "How I Decide" is built from your checklist and long-term checks drafts; please confirm it's how you'd say it.
 5. Paid with free preview (Carmen, 16 Dec). The paywall sits after the 2026 scorecard, before the 2027 list, so the free part ends on the scorecard verdict. Move the [PAYWALL] marker if you'd rather cut earlier.
 6. Images later: Pinterest press kit (Words + Pixels asset link, password in the 10 Dec email) and your dinner photos.
