@@ -28,6 +28,7 @@ spec.json is a list of charts. Kinds:
   {"kind": "bars", "name": "chart-4", "title": "...", "subtitle": "...", "note": "...", "source": "...",
    "bars": [{"label": "2024", "sub": "full year", "value": -4}, ...]}
    Positive bars pink, negative bars black with the value written inside ("down 4%").
+   Optional chart-level "plain": true writes shares without the plus sign ("70%" instead of "+70%").
 
   {"kind": "timeline", "name": "chart-5", "title": "...", "subtitle": "...", "note": "...", "source": "...",
    "lead_name": "Chanel", "compare_name": "Other brands", "start": "2025-11-15", "end": "2026-12-15",
@@ -114,7 +115,7 @@ def bars(c):
     for o, x in zip(b, xs):
         v = o["value"]; h = abs(v) * sc; y = base - h if v > 0 else base
         s += f'<rect x="{x-bw/2}" y="{y}" width="{bw}" height="{h}" fill="{o.get("colour", PINK if v > 0 else BLACK)}"/>'
-        s += (f'<text x="{x}" y="{y-12}" text-anchor="middle" class="val">+{v}%</text>' if v > 0 else f'<text x="{x}" y="{y+h/2+8}" text-anchor="middle" class="val w">down {abs(v)}%</text>')
+        s += (f'<text x="{x}" y="{y-12}" text-anchor="middle" class="val">{"" if c.get("plain") else "+"}{v}%</text>' if v > 0 else (f'<text x="{x}" y="{y+h/2+8}" text-anchor="middle" class="val w">down {abs(v)}%</text>' if h >= 34 else f'<text x="{x}" y="{y+h+28}" text-anchor="middle" class="val">down {abs(v)}%</text>'))
         s += f'<text x="{x}" y="{base+gap}" text-anchor="middle" class="blab">{o["label"]}</text><text x="{x}" y="{base+gap+20}" text-anchor="middle" class="bsub">{o.get("sub","")}</text>'
     return page(c["title"], c["subtitle"], "", f'<svg viewBox="0 0 900 {base+gap+40}" width="900" height="{base+gap+40}">{s}</svg>', c["note"], c["source"])
 
