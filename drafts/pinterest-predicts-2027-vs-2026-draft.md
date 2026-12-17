@@ -1,7 +1,7 @@
 <!--
 DRAFT 1, TEXT ONLY. PAID WITH FREE PREVIEW (Carmen, 16 Dec). Thursday 17 Dec 2026 slot (replaces the brand strategy deep dive). Regular Substack post (dfb-substack), post-format.md markers included so the post pack is quick once approved.
 No charts, no images until Carmen approves the text. Images later: Pinterest press kit only (never board pins) and Carmen's own dinner photos.
-Section 2 scores are PENDING Grok's Google Trends exports in DFB > Inbox (8 terms plus barrel jeans as anchor, Worldwide, web search, 1 Jan 2025 to 13 Dec 2026). Carmen, 17 Dec: every printed number and chart comes from Google Trends (named) or Pinterest. Trendalytics is her private cross-check only: never named, none of its figures, stages or wording in the piece; a line like "a second platform I check agrees" only if Carmen confirms it. Every [VERIFY] is a figure I found through search results but could not open at the source, because newsroom.pinterest.com, business.pinterest.com and fortune.com are blocked from this session.
+Section 2 scores are PENDING Grok's Google Trends exports in DFB > Inbox (8 terms plus barrel jeans as anchor, Worldwide, web search, 1 Jan 2025 to 13 Dec 2026). Carmen, 17 Dec: every printed number and chart comes from Google Trends (named) or Pinterest. Trendalytics is her private cross-check only: never named, none of its figures, stages or wording in the piece; a line like "a second platform I check agrees" only if Carmen confirms it. Pinterest 2026 figures and Fortune verified by Grok at source, 17 Dec.
 -->
 
 # Pinterest Says It's Right 90% of the Time, So I Checked Its 2026 Predictions
@@ -33,9 +33,9 @@ This one is for you if:
 
 In Pinterest's own words, its annual forecast "draws on Pinterest Intelligence to connect more than 80 billion monthly searches with the ideas people save, shop and curate (before they hit the mainstream!) with 90% accuracy over the last seven years". That sentence is from the 2027 press release, and it's the "90% accurate" claim you may have seen quoted at the launch, so I'm giving it to you exactly as Pinterest wrote it.
 
-What I find more interesting than the 90% is that the number keeps moving. The 2026 report said 88% over six years [VERIFY: newsroom.pinterest.com 2026 release], and an older Pinterest business page said 80% [VERIFY: which page and which years], which could simply be a forecaster getting better, but none of the versions I've read says what "came true" means, how much a search has to rise, for how long, or who decides. A hit rate without a definition is a marketing line, not a measurement, and I'd say the same about my own work if I published a percentage without the rule behind it.
+What I find more interesting than the 90% is that the number keeps moving. A year ago, the 2026 report said it "has proven over the past six years to be 88% accurate", based on searches, saves and outbound clicks from July 2018 to July 2025, which could simply be a forecaster getting better, but neither version says what "came true" means, how much a search has to rise, for how long, or who decides. A hit rate without a definition is a marketing line, not a measurement, and I'd say the same about my own work if I published a percentage without the rule behind it.
 
-The method itself is genuinely clever, though. Pinterest looks at what people search for, save and click through to buy, compares a year of that behaviour with the year before (September 2024 to August 2025 for the 2026 report [VERIFY], September 2025 to August 2026 for 2027 [VERIFY]), and picks the terms that grew before they hit the mainstream. For 2027 every trend comes with nine numbers, three searches, three saves and three outbound clicks, so the press release carries 189 percentages across 21 trends and not one starting volume. "Jelly plaid nails +3,570%" sounds enormous, and it might be, or it might be ten saves becoming 367, and the release doesn't let you tell the difference.
+The method itself is genuinely clever, though. Pinterest looks at what people search for, save and click through to buy, and picks the terms growing fastest before they hit the mainstream. For 2026 it compared normalised, English-language searches worldwide from September 2024 to August 2025 with the year before, and named the generation driving each one (Gen Z, it says, drove 67% of the list). For 2027 every trend comes with nine numbers, three searches, three saves and three outbound clicks, so the press release carries 189 percentages across 21 trends, without a single starting volume and without the dates the growth was measured over. "Jelly plaid nails +3,570%" sounds enormous, and it might be, or it might be ten saves becoming 367, and the release doesn't let you tell the difference.
 
 [BREAKER]
 
@@ -45,14 +45,14 @@ The 2026 report, published on 9 December 2025, had 21 trends across fashion, bea
 
 | Pinterest's 2026 trend | What it predicted | Pinterest's own number | Term I checked | Score |
 |---|---|---|---|---|
-| Brooched | vintage pins and brooches, especially on men | "brooch for men suit" +90% [VERIFY] | brooch | [PENDING] |
-| Khaki Coded | adventure-ready khaki streetwear | no number found yet [VERIFY] | khaki pants | [PENDING] |
-| Laced Up | lace and doilies on everything | "lace nails" +215% [VERIFY] | lace top | [PENDING] |
-| Laced Up (beauty) | lace nail art | as above | lace nails | [PENDING] |
-| Gimme Gummy | jelly textures in beauty | "jelly blush" +130% [VERIFY] | jelly blush | [PENDING] |
-| Glamoratti | 80s luxury, power suits, gold | "baggy suit" +90%, "80s luxury" +225% [VERIFY] | baggy suit | [PENDING] |
-| Vamp Romantic | dark, gothic romantic beauty | no Pinterest number found yet [VERIFY] | vampire makeup | [PENDING] |
-| Glitchy Glam | deliberately imperfect makeup and nails | no number found yet [VERIFY] | mismatched nails | [PENDING] |
+| Brooched | vintage pins and brooches, especially on men | "brooch for men suit" +90%, "brooch aesthetic" +110% | brooch | [PENDING] |
+| Khaki Coded | rugged, utility khaki | "brown linen shirt" +100%, "field jacket outfit men" +65%, "pleated trousers" +30% (no khaki term) | khaki pants | [PENDING] |
+| Laced Up | lace and doilies on everything | "lace doily" +105%, "lace belt" +55% | lace top | [PENDING] |
+| Laced Up (beauty) | lace nail art and makeup | "lace nails" +215%, "lace makeup" +120% | lace nails | [PENDING] |
+| Gimme Gummy | jelly textures in beauty | "jelly blush" +130% | jelly blush | [PENDING] |
+| Glamoratti | 80s luxury, power suits, gold | "80s luxury" +225%, "baggy suit" +90% | baggy suit | [PENDING] |
+| Vamp Romantic | dark, gothic romantic beauty | "gothic coffin nails" +180%, "dark romantic makeup" +160%, "vampire beauty" +90% | vampire makeup | [PENDING] |
+| Glitchy Glam | deliberately imperfect makeup and nails | "nails with different colors on each hand" +125% | mismatched nails | [PENDING] |
 
 [CHART 1: the eight terms plus barrel jeans, Google Trends, one 0 to 100 scale, January 2025 to December 2026. Subtitle states the unit: Google search interest, 100 = the peak of the most searched term in the chart]
 
@@ -60,9 +60,8 @@ The 2026 report, published on 9 December 2025, had 21 trends across fashion, bea
 
 [PENDING SEARCH DATA: one or two sentences per trend, the biggest hit and the clearest miss first, then the final tally, "X of 8 took off", compared with Pinterest's 90% claim, with the caveat that eight fashion and beauty calls are a small sample of 21.]
 
-[IN THE PRESS, PENDING VERIFY]
 > **In The Press**
-> Fortune ran the same exercise in October ([Fortune, 15 October 2026](https://fortune.com/2026/10/15/pinterest-predicts-2026-trends-accuracy-brooches-funhaus/)) and treated brooches as one of the clearest hits. [VERIFY: Fortune's exact verdicts on the other trends, and whether its read matches my scores; say plainly where we agree and where we don't.]
+> Fortune ran a version of this check in October ([Fortune, 15 October 2026](https://fortune.com/2026/10/15/pinterest-predicts-2026-trends-accuracy-brooches-funhaus/)) and called brooches "one of Pinterest's clearest wins", citing British Vogue on brooches at Giorgio Armani, Ralph Lauren and Tory Burch for autumn/winter 2026. It only looked closely at brooches and FunHaus, though, and didn't give a verdict on the 88% claim, so the rest of the fashion and beauty list hadn't been scored in public until now. [PENDING GT: say whether my brooch score agrees with Fortune's.]
 
 [PAYWALL: free preview ends here. Paid with preview, Carmen 16 Dec 2026]
 
@@ -123,11 +122,11 @@ The runway figures are my own tagging of Paris Fashion Week SS27, 16 houses and 
 ## Sources
 
 - Pinterest Predicts 2027 press release, sent by Words + Pixels on behalf of Pinterest, 3 and 10 December 2026, embargo lifted 8 December 2026 (Carmen's inbox, no public link; public version to add: [LINK TO PINTEREST 2027 NEWSROOM PAGE])
-- Pinterest Predicts 2027 business page: https://business.pinterest.com/en-us/content/pinterest-predicts/ [VERIFY]
+- Pinterest Predicts 2027 page: https://business.pinterest.com/en-gb/pinterest-predicts/
 - Pinterest Newsroom, "Pinterest Predicts: Nonconformity, self-preservation, and escapism drive 21 trends for 2026", 9 December 2025: https://newsroom.pinterest.com/en-gb/news/pinterest-predicts-nonconformity-self-preservation-and-escapism-drive-21-trends-for-2026/
-- Pinterest Predicts 2026 trend report (PDF): https://business.pinterest.com/pdf/pinterest-predicts/2026-trend-report/
-- Pinterest, "How Pinterest predicts": https://business.pinterest.com/uk/pinterest-predicts/about [VERIFY: the 80% claim]
-- Fortune, "Pinterest says its trend forecasts are 88% accurate. Here's how its 2026 predictions actually played out", 15 October 2026: https://fortune.com/2026/10/15/pinterest-predicts-2026-trends-accuracy-brooches-funhaus/
+- Pinterest Predicts 2026 trend report (PDF): https://business.pinterest.com/en-gb/pdf/pinterest-predicts/2026-trend-report/
+- Pinterest Predicts 2026 trend pages, e.g. Brooched: https://business.pinterest.com/en-gb/pinterest-predicts/2026/brooched/
+- Fortune, Sarah Glodek, "Pinterest says its trend forecasts are 88% accurate. Here's how its 2026 predictions actually played out", 15 October 2026: https://fortune.com/2026/10/15/pinterest-predicts-2026-trends-accuracy-brooches-funhaus/
 - PPC Land, "Pinterest's 2027 forecast: 21 trends, 189 numbers and no time frame": https://ppc.land/pinterests-2027-forecast-21-trends-189-numbers-and-no-time-frame/
 - Google Trends, worldwide web search, 1 January 2025 to 13 December 2026, for brooch, khaki pants, lace top, lace nails, jelly blush, baggy suit, vampire makeup, mismatched nails and barrel jeans (DFB's pulls, no public link; scoring is DFB's own)
 - The Data Fashion Brief, Paris Fashion Week SS27 runway tagging, 16 houses, 997 looks (Carmen's own data, no public link)
@@ -146,7 +145,7 @@ PATTERNS USED (for Carmen, not for pasting)
 
 NOTES FOR CARMEN (delete before publishing)
 1. "90% accurate": found, in Pinterest's exact words, in the 2027 press release in your inbox (3 and 10 Dec). The public copy on Pinterest's own site needs its link, I couldn't open Pinterest's sites from here.
-2. Blocked from this session: newsroom.pinterest.com, business.pinterest.com, fortune.com. Every [VERIFY] figure came from search results that quote those pages, so Grok needs to confirm each one at the source (or you can allow those hosts for this environment).
+2. Pinterest's 2026 figures and the Fortune text are now checked at source by Grok (Doc "Pinterest 2026 check", 17 Dec). Your bare terms khaki pants, lace top, vampire makeup and mismatched nails are NOT Pinterest's published terms (the table shows Pinterest's own nearest terms), so the scorecard tests whether the broader look took off, not Pinterest's exact phrase. I dropped the older 80% accuracy claim because nobody has confirmed where it's printed.
 3. Section 2 waits on Grok's Google Trends exports in DFB > Inbox. If you'd like a line saying a second platform you check agrees or disagrees, tell me the wording; nothing from it is in the piece otherwise.
 4. Your threshold paragraph in "How I Decide" is built from your checklist and long-term checks drafts; please confirm it's how you'd say it.
 5. Paid with free preview (Carmen, 16 Dec). The paywall sits after the 2026 scorecard, before the 2027 list, so the free part ends on the scorecard verdict. Move the [PAYWALL] marker if you'd rather cut earlier.
