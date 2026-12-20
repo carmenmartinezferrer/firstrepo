@@ -35,22 +35,29 @@ def render(name,secs,draw):
     subprocess.run(["ffmpeg","-y","-loglevel","error","-r",str(FPS),"-i",f"{TMP}/%04d.png","-c:v","libx264","-pix_fmt","yuv420p","-crf","18",f"{OUT}/{name}.mp4"],check=True)
     draw(secs).save(f"{OUT}/{name}-still.png")
 
-# 1 sizes, diverging horizontal bars
+# 1 sizes, diverging horizontal bars, labels on the opposite side of the axis
 def c1(t):
-    im,d=frame_base("Plus sizes fell while the smaller sizes grew","% change in US clothing sales, 12 months to October 2026, against the year before","Source: Circana, via MarketWatch, 7 Dec 2026")
-    cx=540; s=62
-    d.line([cx,700,cx,1420],fill=GREY,width=3)
-    rows=[("Plus sizes",-6,PINK,0.5,950),("Sizes below 18",3,BLACK,2.4,1230)]
+    im,d=frame_base("Plus sizes fell while the smaller sizes grew","% change in US clothing sales, 12 months to October 2026, against the year before","Source: Circana, via MarketWatch, 7 Dec 2026. Regular (missy) sizes are below a US 18")
+    cx=540; s=62; bh=120
+    d.line([cx,720,cx,1460],fill=GREY,width=3)
+    rows=[(["Plus sizes","(US 18 and up)"],-6,PINK,0.5,860),(["Regular sizes","(below US 18)"],3,BLACK,2.4,1180)]
     for lab,v,col,start,y in rows:
         p=prog(t,start,1.5); L=abs(v)*s*p
-        d.text((90,y-90),lab,font=F(SANS,44),fill=INK)
-        if v<0: d.rectangle([cx-L,y,cx,y+110],fill=col)
-        else: d.rectangle([cx,y,cx+L,y+110],fill=col)
+        f1,f2=F(SANS,44),F(SANS,34)
+        ty=y+bh/2-48
+        if v<0:
+            d.text((cx+28,ty),lab[0],font=f1,fill=INK); d.text((cx+28,ty+54),lab[1],font=f2,fill=MUTED)
+            d.rectangle([cx-L,y,cx,y+bh],fill=col)
+        else:
+            d.text((cx-28-d.textlength(lab[0],font=f1),ty),lab[0],font=f1,fill=INK)
+            d.text((cx-28-d.textlength(lab[1],font=f2),ty+54),lab[1],font=f2,fill=MUTED)
+            d.rectangle([cx,y,cx+L,y+bh],fill=col)
         if p>0.02:
             val=round(abs(v)*p); txt=("-" if v<0 else "+")+f"{val}%"
             f=F(SANS,64); tw=d.textlength(txt,font=f)
-            if v<0: d.text((cx-L+24,y+18),txt,font=f,fill=(255,255,255)) if L>tw+48 else None
-            else: d.text((cx+L+24,y+18),txt,font=f,fill=INK)
+            if v<0:
+                if L>tw+48: d.text((cx-L+24,y+24),txt,font=f,fill=(255,255,255))
+            else: d.text((cx+L+24,y+24),txt,font=f,fill=INK)
     return im
 render("01-sizes-circana",7,c1)
 
@@ -104,16 +111,18 @@ def c4(t):
 render("04-destination-xl",7,c4)
 
 # 5 size volatility: before one size, now a moving range (illustration)
-SIZES=["XS","S","M","L","XL","1X","2X","3X"]
+SIZES=["XS","S","M","L","XL","XXL","XXXL","XXXXL"]
 LIGHT=tuple(int(BG[k]+(PINK[k]-BG[k])*0.35) for k in range(3))
 def tags(d,y,lit,alpha=1):
     for i,s in enumerate(SIZES):
-        x=90+i*114
+        x=90+i*113
         fill,out,tc=BG,INK,INK
         if lit.get(i)=="main": fill,out,tc=PINK,PINK,(255,255,255)
         elif lit.get(i)=="spread": fill,out,tc=LIGHT,PINK,INK
-        d.rounded_rectangle([x,y,x+100,y+100],radius=18,fill=fill,outline=out,width=3)
-        f=F(SANS,36); d.text((x+50-d.textlength(s,font=f)/2,y+30),s,font=f,fill=tc)
+        d.rounded_rectangle([x,y,x+104,y+100],radius=18,fill=fill,outline=out,width=3)
+        fs=36
+        while d.textlength(s,font=F(SANS,fs))>88: fs-=2
+        f=F(SANS,fs); d.text((x+52-d.textlength(s,font=f)/2,y+50-fs*0.55),s,font=f,fill=tc)
 def c5(t):
     im=Image.new("RGB",(W,H),BG); d=ImageDraw.Draw(im)
     y=340
