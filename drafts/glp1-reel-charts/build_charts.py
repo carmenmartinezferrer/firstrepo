@@ -218,3 +218,35 @@ def c2c(t):
     camx=X0*prog(t,0.6,1.4)
     return V.crop((int(camx),0,int(camx)+W,H))
 render("02c-circana-43-of-glp1-homes",7,c2c)
+
+# 7 Vogue Business SS27: donut of looks by model size (Carmen's screenshot of Vogue Business's chart)
+def c7(t):
+    im,d=frame_base("Plus-size models walked under 1% of SS27 looks","% of womenswear runway looks by model size, spring/summer 2027 shows","Source: Vogue Business analysis of Vogue Runway data. Mid-size is US 6 to 12 (UK 10 to 16), plus-size is US 14+ (UK 18+)")
+    cx,cy,R,r=540,1030,280,170
+    segs=[(95.9,BLACK),(3.6,GREY),(0.5,PINK)]
+    total=100*prog(t,0.4,2.2)
+    acc=0
+    d.ellipse([cx-R,cy-R,cx+R,cy+R],fill=(230,228,225))
+    for v,col in segs:
+        a0=acc; a1=min(acc+v,total)
+        if a1>a0: d.pieslice([cx-R,cy-R,cx+R,cy+R],start=-90+3.6*a0,end=-90+3.6*a1,fill=col)
+        acc+=v
+    d.ellipse([cx-r,cy-r,cx+r,cy+r],fill=BG)
+    if total>1:
+        ctext(d,cx,cy-84,f"{round(min(total,95.9))}%",F(SERIF,110),BLACK)
+        ctext(d,cx,cy+44,"straight-size",F(SANS,38),INK)
+    a=prog(t,2.8,0.6)
+    if a>0:
+        c=lambda col: tuple(int(BG[k]+(col[k]-BG[k])*a) for k in range(3))
+        # callout to the plus-size sliver near 12 o'clock
+        ang=math.radians(-90+3.6*99.75); px,py=cx+R*math.cos(ang),cy+R*math.sin(ang)
+        d.line([px,py-4,px+110,py-44],fill=c(PINK),width=5)
+        d.text((px+122,py-70),"Plus-size, under 1%",font=F(SANS,40),fill=c(PINK))
+        ly=1360
+        for i,(col,lab,v) in enumerate([(BLACK,"Straight-size (US 0 to 4)","96%"),(GREY,"Mid-size (US 6 to 12)","4%"),(PINK,"Plus-size (US 14+)","under 1%")]):
+            y=ly+i*56
+            d.rectangle([180,y+6,216,y+42],fill=c(col))
+            d.text((236,y),lab,font=F(SANS,38),fill=c(INK))
+            d.text((900-d.textlength(v,font=F(SANS,38)),y),v,font=F(SANS,38),fill=c(INK))
+    return im
+render("07-runway-vogue-business-ss27",7,c7)
