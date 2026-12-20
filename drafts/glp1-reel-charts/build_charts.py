@@ -20,7 +20,6 @@ def wrap(d,s,f,maxw):
     lines.append(cur); return lines
 def frame_base(title,sub,source,alpha=1):
     im=Image.new("RGB",(W,H),BG); d=ImageDraw.Draw(im)
-    d.rectangle([90,300,260,312],fill=PINK)
     y=340
     for ln in wrap(d,title,F(SERIF,82),900): d.text((90,y),ln,font=F(SERIF,82),fill=BLACK); y+=92
     y+=14
@@ -78,7 +77,6 @@ def c3(t):
     im=Image.new("RGB",(W,H),BLACK); d=ImageDraw.Draw(im)
     a=prog(t,0,0.5)
     col=lambda c: tuple(int(17+(x-17)*a) for x in c)
-    d.rectangle([90,700,260,712],fill=col(PINK))
     y=760
     for ln in ["\u201cA real","turning point\u201d"]:
         d.text((90,y),ln,font=F(SERIF,120),fill=col((255,255,255))); y+=140
@@ -101,7 +99,7 @@ def c4(t):
     a=prog(t,3.2,0.6)
     if a>0:
         c=tuple(int(BG[k]+(PINK[k]-BG[k])*a) for k in range(3))
-        ctext(d,750,690,"down $85M",F(SERIF,70),c)
+        ctext(d,750,690,"down 11%",F(SERIF,70),c)
     return im
 render("04-destination-xl",7,c4)
 
@@ -110,7 +108,6 @@ SIZES=["XS","S","M","L","XL","1X","2X","3X"]
 random.seed(4); hops=[random.randrange(len(SIZES)) for _ in range(40)]
 def c5(t):
     im=Image.new("RGB",(W,H),BG); d=ImageDraw.Draw(im)
-    d.rectangle([90,560,260,572],fill=PINK)
     d.text((90,600),"Sizes keep changing,",font=F(SERIF,90),fill=BLACK)
     d.text((90,700),"so what do you stock?",font=F(SERIF,90),fill=BLACK)
     hi=hops[int(t/0.45)%len(hops)] if t>0.8 else -1
