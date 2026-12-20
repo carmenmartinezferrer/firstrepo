@@ -250,3 +250,44 @@ def c7(t):
             d.text((900-d.textlength(v,font=F(SANS,38)),y),v,font=F(SANS,38),fill=c(INK))
     return im
 render("07-runway-vogue-business-ss27",7,c7)
+
+# 8 Vogue Business line chart since FW23: London and New York (all points labelled in Vogue Business's chart)
+SEAS=["FW23","SS24","FW24","SS25","FW25","SS26","FW26","SS27"]
+LDN=[7.3,11.2,12.1,13.1,7.2,9.5,7.3,4.1]
+NYC=[6.3,6.4,3.9,6.3,3.3,2.5,2.3,3.5]
+def r_half(v): return int(math.floor(v+0.5))
+def c8(t):
+    im,d=frame_base("London went from 13% to 4% in two years","% of womenswear looks on mid-size or plus-size models, by fashion week","Source: Vogue Business analysis of Vogue Runway data. Mid-size is US 6 to 12, plus-size is US 14+")
+    x0,x1,yb,yt=170,980,1400,720
+    X=lambda i: x0+(x1-x0)*i/7
+    Y=lambda v: yb-(yb-yt)*v/15
+    for g in [0,5,10,15]:
+        y=Y(g)
+        for xx in range(x0,x1,24): d.line([xx,y,xx+12,y],fill=(215,212,208),width=2)
+        d.text((x0-20-d.textlength(f"{g}%",font=F(SANS,30)),y-18),f"{g}%",font=F(SANS,30),fill=MUTED)
+    for i,s in enumerate(SEAS):
+        ctext(d,X(i),yb+22,s,F(SANS,28),INK)
+    p=7*prog(t,0.4,3.6)
+    for vals,col,w in [(NYC,BLACK,6),(LDN,PINK,8)]:
+        pts=[]
+        for i in range(8):
+            if i<=p: pts.append((X(i),Y(vals[i])))
+        k=int(p)
+        if k<7 and p>k:
+            f=p-k; pts.append((X(k)+(X(k+1)-X(k))*f, Y(vals[k]+(vals[k+1]-vals[k])*f)))
+        if len(pts)>1: d.line(pts,fill=col,width=w,joint="curve")
+        for i in range(min(k+1,8)):
+            cx,cy=X(i),Y(vals[i]); d.ellipse([cx-9,cy-9,cx+9,cy+9],fill=col)
+    # labels at start, London peak, and the end
+    def lab(i,vals,col,dy,dx=0):
+        if p>=i: ctext(d,X(i)+dx,Y(vals[i])+dy,f"{r_half(vals[i])}%",F(SANS,36),col)
+    lab(0,LDN,PINK,-56,20); lab(3,LDN,PINK,-56); lab(7,LDN,PINK,-56)
+    lab(0,NYC,BLACK,16,34); lab(7,NYC,BLACK,16)
+    a=prog(t,4.2,0.5)
+    if a>0:
+        c=lambda col: tuple(int(BG[k]+(col[k]-BG[k])*a) for k in range(3))
+        ly=yb+90
+        d.line([x0,ly+22,x0+50,ly+22],fill=c(PINK),width=8); d.text((x0+64,ly),"London",font=F(SANS,38),fill=c(INK))
+        d.line([x0+300,ly+22,x0+350,ly+22],fill=c(BLACK),width=6); d.text((x0+364,ly),"New York",font=F(SANS,38),fill=c(INK))
+    return im
+render("08-runway-london-new-york-since-fw23",8,c8)
