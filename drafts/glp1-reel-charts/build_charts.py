@@ -161,7 +161,6 @@ def c5(t):
             arrow(d,320,1290,600,yc,prog(t,st,0.4))
             last=(i==3 and t>st+0.4) or (i<3 and st+0.4<t<st+1.0)
             tag(d,720,yc,lab,prog(t,st+0.35,0.25),last)
-    d.text((90,1620),"Illustration, not data",font=F(SANS,30),fill=MUTED)
     return im
 render("05-size-volatility",7,c5)
 
