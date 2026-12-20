@@ -103,25 +103,43 @@ def c4(t):
     return im
 render("04-destination-xl",7,c4)
 
-# 5 volatility card
+# 5 size volatility: before one size, now a moving range (illustration)
 SIZES=["XS","S","M","L","XL","1X","2X","3X"]
-random.seed(4); hops=[random.randrange(len(SIZES)) for _ in range(40)]
+LIGHT=tuple(int(BG[k]+(PINK[k]-BG[k])*0.35) for k in range(3))
+def tags(d,y,lit,alpha=1):
+    for i,s in enumerate(SIZES):
+        x=90+i*114
+        fill,out,tc=BG,INK,INK
+        if lit.get(i)=="main": fill,out,tc=PINK,PINK,(255,255,255)
+        elif lit.get(i)=="spread": fill,out,tc=LIGHT,PINK,INK
+        d.rounded_rectangle([x,y,x+100,y+100],radius=18,fill=fill,outline=out,width=3)
+        f=F(SANS,36); d.text((x+50-d.textlength(s,font=f)/2,y+30),s,font=f,fill=tc)
 def c5(t):
     im=Image.new("RGB",(W,H),BG); d=ImageDraw.Draw(im)
-    d.text((90,600),"Sizes keep changing,",font=F(SERIF,90),fill=BLACK)
-    d.text((90,700),"so what do you stock?",font=F(SERIF,90),fill=BLACK)
-    hi=hops[int(t/0.45)%len(hops)] if t>0.8 else -1
-    for i,s in enumerate(SIZES):
-        a=prog(t,0.1*i,0.4)
-        if a<=0: continue
-        col_,row=i%4,i//4
-        x=90+col_*230; y=950+row*180
-        fill=PINK if i==hi else BG
-        outline=PINK if i==hi else INK
-        d.rounded_rectangle([x,y,x+200,y+130],radius=24,fill=fill,outline=outline,width=4)
-        ctext(d,x+100,y+38,s,F(SANS,52),(255,255,255) if i==hi else INK)
+    y=340
+    for ln in wrap(d,"Planning sizes just got harder",F(SERIF,82),900): d.text((90,y),ln,font=F(SERIF,82),fill=BLACK); y+=92
+    d.text((90,y+14),"Illustration: the sizes one shopper buys in a year",font=F(SANS,38),fill=INK)
+    # before
+    d.text((90,700),"Before",font=F(SERIF,56),fill=BLACK)
+    d.text((90,768),"One shopper, one size, easy to plan",font=F(SANS,36),fill=INK)
+    tags(d,830,{6:"main"})
+    # now
+    a=prog(t,1.2,0.5)
+    if a>0:
+        d.text((90,1030),"Now",font=F(SERIF,56),fill=BLACK)
+        d.text((90,1098),"The same shopper, moving between sizes",font=F(SANS,36),fill=INK)
+        order=[6,5,4,3]; n=int(1+3*prog(t,1.8,2.4))
+        hi=order[min(n-1,3)]
+        lit={i:"spread" for i in order[:n]}; lit[hi]="main"
+        tags(d,1160,lit)
+    b=prog(t,4.6,0.6)
+    if b>0:
+        c=tuple(int(BG[k]+(INK[k]-BG[k])*b) for k in range(3))
+        for i,ln in enumerate(wrap(d,"US adults taking a GLP-1 drug to lose weight went from 3% in 2024 to 11% in 2026, so more shoppers now sit in that moving range",F(SANS,40),900)):
+            d.text((90,1340+i*52),ln,font=F(SANS,40),fill=c)
+    d.text((90,1560),"Illustration, not data. Share of adults: Gallup, 2026",font=F(SANS,30),fill=MUTED)
     return im
-render("05-size-volatility",6,c5)
+render("05-size-volatility",8,c5)
 
 # 6 runway waffle
 def c6(t):
