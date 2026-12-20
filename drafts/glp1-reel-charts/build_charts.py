@@ -37,28 +37,27 @@ def render(name,secs,draw):
 
 # 1 sizes, diverging horizontal bars, labels on the opposite side of the axis
 def c1(t):
-    im,d=frame_base("Plus sizes fell while the smaller sizes grew","% change in US clothing sales, 12 months to October 2026, against the year before","Source: Circana, via MarketWatch, 7 Dec 2026. Regular (missy) sizes are below a US 18. EU and letter sizes are approximate and vary by brand")
-    cx=540; s=62; bh=120
-    d.line([cx,720,cx,1460],fill=GREY,width=3)
-    rows=[(["Plus sizes","US 18 and up","EU 50+, XXL+"],-6,PINK,0.5,860),(["Regular sizes","below US 18","EU 34 to 48, XS to XL"],3,BLACK,2.4,1180)]
+    im,d=frame_base("Plus sizes fell, smaller sizes grew","% change in US clothing sales, last 12 months","Source: Circana via MarketWatch")
+    cx=540; s=66; bh=150
+    d.line([cx,700,cx,1440],fill=GREY,width=3)
+    rows=[(["Plus sizes","XXL and up"],-6,PINK,0.5,820),(["Regular sizes","XS to XL"],3,BLACK,2.4,1160)]
     for lab,v,col,start,y in rows:
         p=prog(t,start,1.5); L=abs(v)*s*p
-        f1,f2=F(SANS,44),F(SANS,34)
-        ty=y+bh/2-70
+        f1,f2=F(SANS,50),F(SANS,38)
+        ty=y+bh/2-52
         if v<0:
-            d.text((cx+28,ty),lab[0],font=f1,fill=INK); d.text((cx+28,ty+54),lab[1],font=f2,fill=MUTED); d.text((cx+28,ty+96),lab[2],font=f2,fill=MUTED)
+            d.text((cx+30,ty),lab[0],font=f1,fill=INK); d.text((cx+30,ty+60),lab[1],font=f2,fill=MUTED)
             d.rectangle([cx-L,y,cx,y+bh],fill=col)
         else:
-            d.text((cx-28-d.textlength(lab[0],font=f1),ty),lab[0],font=f1,fill=INK)
-            d.text((cx-28-d.textlength(lab[1],font=f2),ty+54),lab[1],font=f2,fill=MUTED)
-            d.text((cx-28-d.textlength(lab[2],font=f2),ty+96),lab[2],font=f2,fill=MUTED)
+            d.text((cx-30-d.textlength(lab[0],font=f1),ty),lab[0],font=f1,fill=INK)
+            d.text((cx-30-d.textlength(lab[1],font=f2),ty+60),lab[1],font=f2,fill=MUTED)
             d.rectangle([cx,y,cx+L,y+bh],fill=col)
         if p>0.02:
             val=round(abs(v)*p); txt=("-" if v<0 else "+")+f"{val}%"
-            f=F(SANS,64); tw=d.textlength(txt,font=f)
+            f=F(SERIF,80); tw=d.textlength(txt,font=f)
             if v<0:
-                if L>tw+48: d.text((cx-L+24,y+24),txt,font=f,fill=(255,255,255))
-            else: d.text((cx+L+24,y+24),txt,font=f,fill=INK)
+                if L>tw+48: d.text((cx-L+26,y+22),txt,font=f,fill=(255,255,255))
+            else: d.text((cx+L+26,y+22),txt,font=f,fill=INK)
     return im
 render("01-sizes-circana",7,c1)
 
