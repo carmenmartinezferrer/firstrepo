@@ -1,0 +1,151 @@
+import os, subprocess, shutil, math, random
+from PIL import Image, ImageDraw, ImageFont
+REPO="/home/user/firstrepo"
+OUT=f"{REPO}/drafts/glp1-reel-charts"; os.makedirs(OUT,exist_ok=True)
+TMP="/tmp/claude-0/s/399049307632/scratchpad/charts/frames"
+SERIF=f"{REPO}/reference-articles/DMSerifDisplay-Regular.ttf"
+SANS=f"{REPO}/carousel/creative-director-exits/fonts/Questrial.ttf"
+W,H,FPS=1080,1920,30
+PINK=(214,68,122); INK=(34,34,34); BG=(247,246,244); BLACK=(17,17,17); GREY=(185,182,178); MUTED=(90,90,90)
+F=lambda p,s: ImageFont.truetype(p,s)
+def ease(t): t=max(0,min(1,t)); return 1-(1-t)**3
+def prog(t,a,d): return ease((t-a)/d)
+def ctext(d,x,y,s,f,fill): d.text((x-d.textlength(s,font=f)/2,y),s,font=f,fill=fill)
+def wrap(d,s,f,maxw):
+    words=s.split(); lines=[]; cur=""
+    for w in words:
+        t=(cur+" "+w).strip()
+        if d.textlength(t,font=f)<=maxw: cur=t
+        else: lines.append(cur); cur=w
+    lines.append(cur); return lines
+def frame_base(title,sub,source,alpha=1):
+    im=Image.new("RGB",(W,H),BG); d=ImageDraw.Draw(im)
+    d.rectangle([90,300,260,312],fill=PINK)
+    y=340
+    for ln in wrap(d,title,F(SERIF,82),900): d.text((90,y),ln,font=F(SERIF,82),fill=BLACK); y+=92
+    y+=14
+    for ln in wrap(d,sub,F(SANS,38),900): d.text((90,y),ln,font=F(SANS,38),fill=INK); y+=48
+    for i,ln in enumerate(wrap(d,source,F(SANS,30),900)): d.text((90,1560+i*40),ln,font=F(SANS,30),fill=MUTED)
+    return im,d
+def render(name,secs,draw):
+    if os.path.exists(TMP): shutil.rmtree(TMP)
+    os.makedirs(TMP)
+    n=int(secs*FPS)
+    for i in range(n):
+        im=draw(i/FPS); im.save(f"{TMP}/{i:04d}.png")
+    subprocess.run(["ffmpeg","-y","-loglevel","error","-r",str(FPS),"-i",f"{TMP}/%04d.png","-c:v","libx264","-pix_fmt","yuv420p","-crf","18",f"{OUT}/{name}.mp4"],check=True)
+    draw(secs).save(f"{OUT}/{name}-still.png")
+
+# 1 sizes, diverging horizontal bars
+def c1(t):
+    im,d=frame_base("Plus sizes fell while the smaller sizes grew","% change in US clothing sales, 12 months to October 2026, against the year before","Source: Circana, via MarketWatch, 7 Dec 2026")
+    cx=540; s=62
+    d.line([cx,700,cx,1420],fill=GREY,width=3)
+    rows=[("Plus sizes",-6,PINK,0.5,950),("Sizes below 18",3,BLACK,2.4,1230)]
+    for lab,v,col,start,y in rows:
+        p=prog(t,start,1.5); L=abs(v)*s*p
+        d.text((90,y-90),lab,font=F(SANS,44),fill=INK)
+        if v<0: d.rectangle([cx-L,y,cx,y+110],fill=col)
+        else: d.rectangle([cx,y,cx+L,y+110],fill=col)
+        if p>0.02:
+            val=round(abs(v)*p); txt=("-" if v<0 else "+")+f"{val}%"
+            f=F(SANS,64); tw=d.textlength(txt,font=f)
+            if v<0: d.text((cx-L+24,y+18),txt,font=f,fill=(255,255,255)) if L>tw+48 else None
+            else: d.text((cx+L+24,y+18),txt,font=f,fill=INK)
+    return im
+render("01-sizes-circana",7,c1)
+
+# 2a/2b Gallup
+def gallup(show2):
+    def dr(t):
+        im,d=frame_base("Adults taking a GLP-1 drug to lose weight","% of US adults, Gallup survey","Source: Gallup, 2026")
+        base=1380; s=62
+        d.line([120,base,960,base],fill=GREY,width=3)
+        bars=[("2024",3,BLACK,0.4 if not show2 else -5),("2026",11,PINK,0.4)] if show2 else [("2024",3,BLACK,0.4)]
+        for i,(lab,v,col,start) in enumerate(bars):
+            x=330 if i==0 else 750
+            p=prog(t,start,1.5); h=v*s*p
+            d.rectangle([x-130,base-h,x+130,base],fill=col)
+            ctext(d,x,base+20,lab,F(SANS,44),INK)
+            if p>0.02: ctext(d,x,base-h-90,f"{round(v*p)}%",F(SANS,72),INK)
+        return im
+    return dr
+render("02a-gallup-2024",5,gallup(False))
+render("02b-gallup-2026",6,gallup(True))
+
+# 3 quote card
+def c3(t):
+    im=Image.new("RGB",(W,H),BLACK); d=ImageDraw.Draw(im)
+    a=prog(t,0,0.5)
+    col=lambda c: tuple(int(17+(x-17)*a) for x in c)
+    d.rectangle([90,700,260,712],fill=col(PINK))
+    y=760
+    for ln in ["\u201cA real","turning point\u201d"]:
+        d.text((90,y),ln,font=F(SERIF,120),fill=col((255,255,255))); y+=140
+    d.text((90,y+40),"Kristen Classi-Zummo, apparel adviser, Circana",font=F(SANS,38),fill=col((200,200,200)))
+    d.text((90,1560),"Source: MarketWatch, 7 Dec 2026",font=F(SANS,30),fill=col((150,150,150)))
+    return im
+render("03-quote-turning-point",4,c3)
+
+# 4 DXL
+def c4(t):
+    im,d=frame_base("Destination XL sales fell by $85 million","Net sales, $ millions, by financial year (2025 ended January 2026)","Source: Destination XL annual report. The company says GLP-1 drugs likely weighed on demand")
+    base=1400; s=0.7
+    d.line([120,base,960,base],fill=GREY,width=3)
+    for i,(lab,v,col,start) in enumerate([("2024",805,BLACK,0.4),("2025",720,PINK,1.6)]):
+        x=330 if i==0 else 750
+        p=prog(t,start,1.3); h=v*s*p
+        d.rectangle([x-130,base-h,x+130,base],fill=col)
+        ctext(d,x,base+20,lab,F(SANS,44),INK)
+        if p>0.02: ctext(d,x,base-h-84,f"${round(v*p)}M",F(SANS,64),INK)
+    a=prog(t,3.2,0.6)
+    if a>0:
+        c=tuple(int(BG[k]+(PINK[k]-BG[k])*a) for k in range(3))
+        ctext(d,750,690,"down $85M",F(SERIF,70),c)
+    return im
+render("04-destination-xl",7,c4)
+
+# 5 volatility card
+SIZES=["XS","S","M","L","XL","1X","2X","3X"]
+random.seed(4); hops=[random.randrange(len(SIZES)) for _ in range(40)]
+def c5(t):
+    im=Image.new("RGB",(W,H),BG); d=ImageDraw.Draw(im)
+    d.rectangle([90,560,260,572],fill=PINK)
+    d.text((90,600),"Sizes keep changing,",font=F(SERIF,90),fill=BLACK)
+    d.text((90,700),"so what do you stock?",font=F(SERIF,90),fill=BLACK)
+    hi=hops[int(t/0.45)%len(hops)] if t>0.8 else -1
+    for i,s in enumerate(SIZES):
+        a=prog(t,0.1*i,0.4)
+        if a<=0: continue
+        col_,row=i%4,i//4
+        x=90+col_*230; y=950+row*180
+        fill=PINK if i==hi else BG
+        outline=PINK if i==hi else INK
+        d.rounded_rectangle([x,y,x+200,y+130],radius=24,fill=fill,outline=outline,width=4)
+        ctext(d,x+100,y+38,s,F(SANS,52),(255,255,255) if i==hi else INK)
+    return im
+render("05-size-volatility",6,c5)
+
+# 6 runway waffle
+def c6(t):
+    im,d=frame_base("Who walked the spring 2026 runways","% of looks by model size, New York, London, Milan and Paris","Source: Vogue Business size inclusivity report, spring/summer 2026 (9,038 looks)")
+    sq,gap=54,10; x0=540-(10*sq+9*gap)//2; y0=640
+    n=int(round(100*prog(t,0.4,2.4)))
+    for k in range(100):
+        r,c=k//10,k%10; x=x0+c*(sq+gap); y=y0+r*(sq+gap)
+        if k<n: col=BLACK if k<97 else (GREY if k<99 else PINK)
+        else: col=(230,228,225)
+        d.rectangle([x,y,x+sq,y+sq],fill=col)
+    a=prog(t,2.9,0.5)
+    if a>0:
+        ly=y0+10*(sq+gap)+24
+        items=[(BLACK,"Very small (US 0 to 4)","97%"),(GREY,"Regular size","2%"),(PINK,"Plus-size","1%")]
+        for i,(col,lab,v) in enumerate(items):
+            y=ly+i*62
+            c=tuple(int(BG[k]+(col[k]-BG[k])*a) for k in range(3)); tc=tuple(int(BG[k]+(INK[k]-BG[k])*a) for k in range(3))
+            d.rectangle([x0,y+6,x0+40,y+46],fill=c)
+            d.text((x0+60,y),lab,font=F(SANS,40),fill=tc)
+            d.text((x0+10*(sq+gap)-gap-d.textlength(v,font=F(SANS,40)),y),v,font=F(SANS,40),fill=tc)
+    return im
+render("06-runway-vogue-business",7,c6)
+print("done")
