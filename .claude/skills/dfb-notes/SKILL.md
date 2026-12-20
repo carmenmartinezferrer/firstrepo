@@ -170,6 +170,14 @@ Gap: the Notes history sheet stops at 30 Nov, so December Notes can't be scored 
 since 14 Dec it also backfills new subscribers and followers per Note from 1 Nov).
 Small sample: one week of swipe rows, 6 of them fashion; treat as early signals.
 
+**Week of 14 Dec 2026** (swipe file rows for 14 Dec, against the Notes queue Results for 14 to 20 Dec; shapes only)
+
+1. **Short practical lists beat long data Notes.** Carmen's "5 tips to get into fashion data" list (16 Dec, short arrows, no numbers) got 24 likes, 2 restacks and 3 new subscribers, while the long growth Notes that week (GLP-1, Gucci footfall, Lululemon, search by look) got 0 to 2 likes each. In the swipe file the long Notes that did well were opinions about the niche itself, not data recaps (Derek Guy, c-412075241, 851 likes). Use it: keep data Notes to one number and one stance; put the rest in the post.
+2. **Ask the audience for help or a verdict.** Elie's honest "should I write outside my niche?" question (c-415028033) drew 59 replies; Carmen's own question Notes drew the most replies of her week (5 on Mon 14 Dec, 4 on Tue 15 Dec) on 1 to 2 likes. Use it: one Note a week asks readers to decide something about DFB itself.
+3. **Seasonal behind-the-scenes, with a small joke.** The fashion personal Notes that week were festive home moments with a light, self-deprecating line (Anna Newton, c-413630153; Plum Sykes, c-411630065). Carmen's personal "favourite part of this job" Note (17 Dec) got 9 likes and 3 replies, her best after the tips list. Use it: in holiday weeks, swap one growth slot a day for a personal Note.
+
+Small sample: one week; Result columns often say "not shown", so likes are a partial read.
+
 ## Reference patterns (from the Reference library)
 
 Grok's Reference library sheet (DFB > Inbox) collects best-selling Substacks. When a Notes pattern there is
