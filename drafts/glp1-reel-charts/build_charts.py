@@ -124,28 +124,46 @@ def tags(d,y,lit,alpha=1):
         fs=36
         while d.textlength(s,font=F(SANS,fs))>88: fs-=2
         f=F(SANS,fs); d.text((x+52-d.textlength(s,font=f)/2,y+50-fs*0.55),s,font=f,fill=tc)
+def person(d,cx,cy,col=BLACK):
+    d.ellipse([cx-36,cy-110,cx+36,cy-38],fill=col)
+    d.rounded_rectangle([cx-62,cy-24,cx+62,cy+110],radius=50,fill=col)
+def arrow(d,x1,y1,x2,y2,p,col=PINK,w=7):
+    if p<=0: return
+    xe,ye=x1+(x2-x1)*p,y1+(y2-y1)*p
+    d.line([x1,y1,xe,ye],fill=col,width=w)
+    ang=math.atan2(ye-y1,xe-x1); L=26; s=15
+    bx,by=xe-L*math.cos(ang),ye-L*math.sin(ang)
+    d.polygon([(xe,ye),(bx+s*math.sin(ang),by-s*math.cos(ang)),(bx-s*math.sin(ang),by+s*math.cos(ang))],fill=col)
+def tag(d,cx,cy,label,a,filled):
+    if a<=0: return
+    w,h=220,96
+    fill=PINK if filled else LIGHT
+    fill=tuple(int(BG[k]+(fill[k]-BG[k])*a) for k in range(3)); out=tuple(int(BG[k]+(PINK[k]-BG[k])*a) for k in range(3))
+    tc=tuple(int(BG[k]+((255 if filled else 34)-BG[k])*a) for k in range(3))
+    d.rounded_rectangle([cx-w//2,cy-h//2,cx+w//2,cy+h//2],radius=20,fill=fill,outline=out,width=4)
+    f=F(SANS,44); d.text((cx-d.textlength(label,font=f)/2,cy-26),label,font=f,fill=tc)
 def c5(t):
     im=Image.new("RGB",(W,H),BG); d=ImageDraw.Draw(im)
     y=340
     for ln in wrap(d,"Planning sizes just got harder",F(SERIF,82),900): d.text((90,y),ln,font=F(SERIF,82),fill=BLACK); y+=92
-    d.text((90,700),"Before",font=F(SERIF,56),fill=BLACK)
-    tags(d,790,{6:"main"})
-    a=prog(t,1.0,0.5)
-    if a>0:
-        d.text((90,1010),"Now",font=F(SERIF,56),fill=BLACK)
-        cxs=[90+i*113+52 for i in range(len(SIZES))]
-        pr=prog(t,1.8,2.4)
-        tip=cxs[6]+(cxs[3]-cxs[6])*pr
-        idx=6-int(round(3*pr))
-        lit={i:"spread" for i in range(idx,7)}; lit[idx]="main"
-        tags(d,1170,lit)
-        if pr>0.01:
-            ay=1130
-            d.line([cxs[6],ay,tip,ay],fill=PINK,width=7)
-            d.polygon([(tip-4,ay),(tip+22,ay-16),(tip+22,ay+16)],fill=PINK)
-    d.text((90,1560),"Illustration, not data",font=F(SANS,30),fill=MUTED)
+    # before: one person, one arrow, one size
+    d.text((90,610),"Before",font=F(SERIF,56),fill=BLACK)
+    person(d,230,800)
+    arrow(d,320,800,600,800,prog(t,0.3,0.5))
+    tag(d,720,800,"XXXL",prog(t,0.7,0.3),True)
+    # now: same person, arrows to several sizes, biggest to smallest
+    if t>1.3:
+        d.text((90,990),"Now",font=F(SERIF,56),fill=BLACK)
+        person(d,230,1290)
+        sizes=["XXXL","XXL","XL","L"]; ys=[1120,1235,1350,1465]
+        for i,(lab,yc) in enumerate(zip(sizes,ys)):
+            st=1.6+i*0.6
+            arrow(d,320,1290,600,yc,prog(t,st,0.4))
+            last=(i==3 and t>st+0.4) or (i<3 and st+0.4<t<st+1.0)
+            tag(d,720,yc,lab,prog(t,st+0.35,0.25),last)
+    d.text((90,1620),"Illustration, not data",font=F(SANS,30),fill=MUTED)
     return im
-render("05-size-volatility",8,c5)
+render("05-size-volatility",7,c5)
 
 # 6 runway waffle
 def c6(t):
