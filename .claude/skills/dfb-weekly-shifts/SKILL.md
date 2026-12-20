@@ -46,6 +46,8 @@ Exactly **5**. The series name is **shifts**, never "signals".
 
 **A shift is a change in behaviour, not a reading of one event.** Test every shift line: does it describe something now true of the industry or the customer that wasn't before? "The hire is the tell" fails. "A creative director no longer gets time to build" passes. "The Chinese shopper hasn't stopped buying, she has moved down the price ladder" passes. If the line only explains this week's news, it isn't the shift yet; keep asking what changed.
 
+**Pick by the shift, not by the news (Carmen, 20 Dec 2026: "these are not shifts, they are news").** On 20 Dec the five were chosen by how big the week's events were (Inditex passing LVMH, Nike's quarter, the Armani sale), the headlines named the event, and the shift was squeezed into the last line. Carmen rejected the pack. The order of work is: list the week's candidate stories (10 to 15), write the one-sentence shift for each (what is now true of the industry or the customer that wasn't before), rank the shifts by how much of the industry they change (every luxury house's plan beats one company's quarter, one company's quarter beats one store opening), pick the top five, and only then write the headline, which states the shift, and the proof line, which is this week's news with the number. Put the whole ranked list, with the one-line shift for each candidate and why the rest were left out, in Behind the scenes under "The week's shifts, ranked": Carmen asked to see it. A story with no shift behind it (a flagship opening, a sub-brand revival, a fund's return) is news and stays out, however big it is.
+
 **Reference set (8 Nov 2026, as Carmen stated them after the carousel review).** Match this level:
 - Kering: a creative director no longer gets time to build. Vaccarello had ten years, McGirr three, Piccioli under eighteen months. Kering gives a vision 18 months to sell, then buys back the one that did (Rose worked with Demna at Balenciaga 2015 to 2018).
 - American brands: the Chinese shopper hasn't stopped buying, she has moved down the price ladder. The growth now goes to $200, not €2,000.
@@ -96,7 +98,7 @@ Subtitle: <Under 160 characters, hard limit. Name the week's biggest names or th
 
 <Intro paragraph, first line of the post body, Carmen's standing text from 30 Nov 2026, used word for word, no list of the five shifts after it: "I'm a data strategist working in the fashion industry, and these are the five shifts I'm seeing in fashion this week, with the numbers behind each one. Every Monday I scrape the internet for you and, through my lens, pick the five shifts from the week in fashion that are worth knowing, so you can sip it with your coffee or prepare the key topics for the weeks ahead. The perfect catch-up to start your week.">
 
-**1. <Headline sentence = the verdict, max 10 words, bold, with the number.>** <The facts as a short story, in the order they happened, with the numbers. 60-90 words.>
+**1. <Headline sentence = the shift (what is now true that wasn't), then a colon and this week's proof with the number, bold. Example: "Investors have stopped waiting for luxury to come back: Zara's owner is now worth more than LVMH.">** <The facts as a short story, in the order they happened, with the numbers. 60-90 words.>
 
 **Why:** <the mechanism in one or two sentences.>
 
@@ -137,7 +139,7 @@ I'm a fashion data analyst.
 These are the 5 shifts I'm seeing in fashion right now.
 
 Slide 2
-1. <Headline = what happened, with the number, so it reads on its own: "Shein's sales in Europe fell 28% after the EU parcel fee". Under about 50 characters, two lines at the template size.>
+1. <Headline = the shift in plain words, under about 50 characters, two lines at the template size: "Investors stopped waiting for luxury to recover", "US luxury shoppers have left the department store". What happened and the number go in the body.>
 <Body: two sentences, about 30 words, what happened and who said it. Nothing the chart already shows.>
 **<Shift line: one sentence, about 15 words, the "so what" of the Substack paragraph.>**
 Chart: <2-3 numbers for native Canva bars or tiles, with source; mark the highlight>
@@ -165,7 +167,7 @@ Nothing else: no "My take", no "Data:" line, no extra hashtags. Lowercase hashta
 ```
 
 Rules:
-1. **Headline = what happened, in plain words, with the number (Carmen, 29 Nov 2026).** She rejected "Black Friday happened on the phone" as "not descriptive enough, I don't understand it": a verdict only works if the reader already knows the story. Write it like a news line a stranger would repeat: who, what, the number. "Luxury brands are running secret sales, up to 60% off." "30 big fashion houses have no successor." "Shein's sales in Europe fell 28% after the EU parcel fee." "The warm October hurt Burlington, not Abercrombie." "Black Friday: US online sales +13%, store visits -4%." Under about 50 characters so it stays on two lines at 70px. The verdict moves to the shift line. Test: does the headline make sense to someone who has not read the news this week?
+1. **Headline = the shift, in plain words, not the news (Carmen, 20 Dec 2026).** The 29 Nov rule (headline = what happened, with the number) produced news headlines on 20 Dec ("Nike's China sales fell 32%, its shares hit a 2013 low", "Armani sold 15%: L'Oréal gets 10% and a board seat") and Carmen rejected the whole pack: "these are not shifts, they are news". The headline names who now does what differently: "Investors stopped waiting for luxury to recover", "Nike is losing to small brands at both ends", "Americans now spend the extra on secondhand, not new", "US luxury shoppers have left the department store", "Armani's perfume maker is now its shareholder". The body carries what happened and the number. Her 29 Nov test still applies: it has to make sense to someone who has not read the news this week, so no verdicts that need the story ("Black Friday happened on the phone" was rejected as "not descriptive enough"); a shift headline passes because it says who and what, in words a stranger can repeat. Under about 50 characters so it stays on two lines at 70px.
 2. **Every slide ends on the shift line, in bold, introduced by "The shift:".** It is the "The shift:" sentence from the Substack paragraph, and it names a change in behaviour (section 2), never a reading of one event. "The shift: a creative director no longer gets time to build." "The shift: the Chinese shopper has moved down the price ladder." "The shift: the middle has no cushion left." "The shift: the Spanish shopper is now the customer Spanish brands can most afford to lose." It must work with the number covered up.
 3. **Body = two sentences, about 30 words, plus the shift line of about 15 words (Carmen, 29 Nov 2026: "the description shorter as well, not a lot of text").** What happened and who said it, in the order it happened; no number the chart or tiles already show. The reference is @mirandadoesbrands' "signals" carousels: big plain headline, the evidence as the visual, one short paragraph, nothing else on the slide. Cut any sentence that is not what happened or the take.
 4. **Never repeat the headline's idea as a number in the body.** That space is for the shift.
@@ -227,6 +229,7 @@ Format it as a table: `Time | Voiceover | On-screen text`. Then the full read-th
 - **Sources per shift:** outlet plus headline or newsletter subject (no URLs needed).
 - **Sources this week:** which of the eight outlets had usable material, whether Gmail was accessible, and which of her own posts were recapped.
 - **Worth digging into:** one line per shift, a research or long-form angle she could take further (Substack deep dive or FashionUnited piece).
+- **The week's shifts, ranked:** every candidate (10 to 15) as a one-line shift, biggest to smallest by how much of the industry it changes, the five chosen marked, and one clause on why each of the others was left out (Carmen, 20 Dec 2026).
 - **Nearly made it:** 2-3 stories that didn't qualify, one line each.
 
 ## 4. Save to Google Drive
