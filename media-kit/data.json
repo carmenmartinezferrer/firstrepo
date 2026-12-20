@@ -31,28 +31,28 @@
     "sub": "@thedatafashionbrief",
     "tiles": [
       [
-        ">36K",
+        ">39K",
         "followers"
       ],
       [
-        "10.15%",
+        "10.05%",
         "engagement rate"
       ],
       [
-        "2.31%",
+        "2.19%",
         "save rate"
       ],
       [
-        "1.25%",
+        "1.28%",
         "send rate"
       ],
       [
-        "27,769",
+        "29,332",
         "avg. views/post"
       ]
     ],
     "growth_title": [
-      ">36K followers",
+      ">39K followers",
       " since launching in January 2026"
     ],
     "growth": [
@@ -110,33 +110,33 @@
     "countries": [
       [
         "US",
-        19
+        21
       ],
       [
         "GB",
-        10
-      ],
-      [
-        "IN",
-        6
+        11
       ],
       [
         "AU",
         5
       ],
       [
-        "IT",
+        "IN",
         5
       ],
       [
+        "IT",
+        4
+      ],
+      [
         "Other",
-        55
+        54
       ]
     ],
     "period": [
-      "13 Nov – 13 Dec 2026: ",
-      "143,611 reach",
-      "483,810 views"
+      "20 Nov – 20 Dec 2026: ",
+      "136,311 reach",
+      "521,512 views"
     ],
     "top": {
       "label": "TOP POST",
@@ -332,33 +332,33 @@
     "gender": [
       [
         "Women",
-        88
+        89
       ],
       [
         "Men",
-        12
+        11
       ]
     ],
     "age": [
       [
         "18-24",
-        14
-      ],
-      [
-        "25-34",
-        36
-      ],
-      [
-        "35-44",
-        28
-      ],
-      [
-        "45-54",
         13
       ],
       [
+        "25-34",
+        34
+      ],
+      [
+        "35-44",
+        29
+      ],
+      [
+        "45-54",
+        15
+      ],
+      [
         "55-64",
-        5
+        6
       ]
     ]
   },
