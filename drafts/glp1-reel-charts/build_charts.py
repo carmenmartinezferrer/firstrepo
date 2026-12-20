@@ -170,3 +170,51 @@ def c6(t):
     return im
 render("06-runway-vogue-business",7,c6)
 print("done")
+
+# 2c camera move: start on the finished Gallup chart, slide to the 11% bar, arrow into Circana's 43%
+def bar_only():
+    im=Image.new("RGB",(W,H),BG); d=ImageDraw.Draw(im)
+    base=1380; s=62; x=750; h=11*s
+    d.rectangle([x-130,base-h,x+130,base],fill=PINK)
+    ctext(d,x,base-h-90,"11%",F(SANS,72),INK)
+    ctext(d,x,base+20,"of US adults",F(SANS,40),INK)
+    return im
+FULL=None; BAR=None
+def c2c(t):
+    global FULL,BAR
+    if FULL is None: FULL=gallup(True)(10); BAR=bar_only()
+    X0=560; VW=X0+W
+    fade=prog(t,0.6,0.8)
+    left=Image.blend(FULL,BAR,fade)
+    V=Image.new("RGB",(VW,H),BG); V.paste(left,(0,0)); d=ImageDraw.Draw(V)
+    ta=prog(t,1.3,0.6)
+    if ta>0:
+        c=lambda col: tuple(int(BG[k]+(col[k]-BG[k])*ta) for k in range(3))
+        y=340
+        for ln in wrap(d,"And in homes where someone takes one",F(SERIF,76),900):
+            d.text((X0+90,y),ln,font=F(SERIF,76),fill=c(BLACK)); y+=86
+        d.text((X0+90,y+14),"% of households with a current GLP-1 user",font=F(SANS,38),fill=c(INK))
+        d.text((X0+90,1560),"Source: Circana survey of households with a current GLP-1 user",font=F(SANS,30),fill=c(MUTED))
+    cx,cy,r,w=X0+700,1060,210,58
+    ap=prog(t,1.6,0.8)
+    if ap>0:
+        x1,x2=900,cx-r-50; ay=1060
+        xe=x1+(x2-x1)*ap
+        d.line([x1,ay,xe,ay],fill=PINK,width=8)
+        d.polygon([(xe+26,ay),(xe-6,ay-20),(xe-6,ay+20)],fill=PINK)
+    ra=prog(t,2.0,0.4)
+    if ra>0:
+        rc=tuple(int(BG[k]+(230-BG[k]+[0,-2,-5][k])*ra) for k in range(3))
+        d.ellipse([cx-r,cy-r,cx+r,cy+r],outline=rc,width=w)
+    rp=prog(t,2.4,1.4)
+    if rp>0:
+        d.arc([cx-r,cy-r,cx+r,cy+r],start=-90,end=-90+360*0.43*rp,fill=PINK,width=w)
+        ctext(d,cx,cy-74,f"{round(43*rp)}%",F(SERIF,128),BLACK)
+    a=prog(t,3.2,0.6)
+    if a>0:
+        col=tuple(int(BG[k]+(INK[k]-BG[k])*a) for k in range(3))
+        ctext(d,cx,cy+r+50,"bought clothes or shoes",F(SANS,44),col)
+        ctext(d,cx,cy+r+104,"because of it, in the last 3 months",F(SANS,44),col)
+    camx=X0*prog(t,0.6,1.4)
+    return V.crop((int(camx),0,int(camx)+W,H))
+render("02c-circana-43-of-glp1-homes",7,c2c)
