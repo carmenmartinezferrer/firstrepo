@@ -291,3 +291,35 @@ def c8(t):
         d.line([x0+300,ly+22,x0+350,ly+22],fill=c(BLACK),width=6); d.text((x0+364,ly),"New York",font=F(SANS,38),fill=c(INK))
     return im
 render("08-runway-london-new-york-since-fw23",8,c8)
+
+# 7b Vogue Business SS26 donut, to match the voiceover (97%): donut of looks by model size (Carmen's screenshot of Vogue Business's chart)
+def c7b(t):
+    im,d=frame_base("97% of runway looks were straight-size","% of womenswear runway looks by model size, spring/summer 2026 shows","Source: Vogue Business size inclusivity report, SS26 (9,038 looks). Mid-size is US 6 to 12 (UK 10 to 16), plus-size is US 14+ (UK 18+)")
+    cx,cy,R,r=540,1030,280,170
+    segs=[(97.1,BLACK),(2.0,GREY),(0.9,PINK)]
+    total=100*prog(t,0.4,2.2)
+    acc=0
+    d.ellipse([cx-R,cy-R,cx+R,cy+R],fill=(230,228,225))
+    for v,col in segs:
+        a0=acc; a1=min(acc+v,total)
+        if a1>a0: d.pieslice([cx-R,cy-R,cx+R,cy+R],start=-90+3.6*a0,end=-90+3.6*a1,fill=col)
+        acc+=v
+    d.ellipse([cx-r,cy-r,cx+r,cy+r],fill=BG)
+    if total>1:
+        ctext(d,cx,cy-84,f"{round(min(total,97.1))}%",F(SERIF,110),BLACK)
+        ctext(d,cx,cy+44,"straight-size",F(SANS,38),INK)
+    a=prog(t,2.8,0.6)
+    if a>0:
+        c=lambda col: tuple(int(BG[k]+(col[k]-BG[k])*a) for k in range(3))
+        # callout to the plus-size sliver near 12 o'clock
+        ang=math.radians(-90+3.6*99.55); px,py=cx+R*math.cos(ang),cy+R*math.sin(ang)
+        d.line([px,py-4,px+110,py-44],fill=c(PINK),width=5)
+        d.text((px+122,py-70),"Plus-size, about 1%",font=F(SANS,40),fill=c(PINK))
+        ly=1360
+        for i,(col,lab,v) in enumerate([(BLACK,"Straight-size (US 0 to 4)","97%"),(GREY,"Mid-size (US 6 to 12)","2%"),(PINK,"Plus-size (US 14+)","about 1%")]):
+            y=ly+i*56
+            d.rectangle([180,y+6,216,y+42],fill=c(col))
+            d.text((236,y),lab,font=F(SANS,38),fill=c(INK))
+            d.text((900-d.textlength(v,font=F(SANS,38)),y),v,font=F(SANS,38),fill=c(INK))
+    return im
+render("07b-runway-vogue-business-ss26-97",7,c7b)
