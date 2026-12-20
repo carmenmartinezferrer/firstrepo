@@ -33,6 +33,15 @@ Pick one of these shapes, and keep CLAUDE.md's rule that two connected clauses b
 Lowercase titles are a voice marker for it's critical. and Elie. Offer a lowercase option for personal and
 how-to posts; keep title case for data and paid posts unless Carmen asks.
 
+### Title principles Carmen saved (20 Dec 2026)
+
+From a creator's Reel Carmen saved for inspiration (another creator's claim, based on their own study of viral Substack posts; the numbers are theirs, unchecked). Four principles, in our words, to test on DFB titles:
+1. **Say what people secretly know but won't admit** (the uncomfortable truth readers already half-believe).
+2. **Challenge a belief everyone takes for granted** (DFB's version: the belief, then the number that breaks it).
+3. **Make something overwhelming feel achievable** (a big topic shrunk to a clear, doable promise).
+4. **Give something familiar an unfamiliar name** (rename a known behaviour so it feels new, the way "unsexy systems" reframes "tips").
+Rule of thumb: a title should make sense to a stranger scrolling past, not just to Carmen. Offer one title per principle when Carmen asks for title options, and say which principle each uses. Never reuse the creator's own example titles.
+
 ## Subtitles
 
 Add a twist or a payoff, never repeat the title. List concrete specifics (how many, which items, which
