@@ -10,6 +10,26 @@ Status: Carmen chose Reel 2 (Backstory with a late twist) on 15 Dec 2026. Saved 
 
 ---
 
+## Hook test (v5, 22 Dec 2026): three hooks, one shared body
+
+**Plan:** same body, three hooks of different types, posted as Instagram trial Reels so each reaches non-followers on its own. Compare 3-second hold and skip rate (app only), then follows per 1,000 reached. Post 23 or 24 Dec for the Christmas close. Log each in the Reel Brain ledger with its hook type.
+
+**Hook A: Record claim (Met Gala Reel type, 69x)**
+US toys just had their best first half in six years, and it wasn't kids who did it.
+
+**Hook B: Question, bust a belief (your 4 Dec post, nearly 2x your usual reach)**
+Why are grown women buying Hello Kitty again? That's what I asked last week, and 15 of you told me I got it wrong, because you never stopped!
+
+**Hook C: Paradox (Coperni Reel type, 9x)**
+Everyone's talking about AI and the future, and yet toys just had their best first half in six years, and it's grown-ups buying them.
+
+**Shared body (about 170 words, about 50 s with any hook):**
+Let's start with the numbers. According to Circana, toys bought for adults in the US grew 25% in the first half of 2026, faster than the toy market overall, which made grown-ups the biggest reason for that growth, and up to April, toys bought for women made up more than half of all the industry's growth, so if you're wrapping something cute this Christmas, you're in very good company. But why now? We've never been more obsessed with tech and the future, so by that logic we should all be buying gadgets, and yet the future has never felt less certain, with AI hackers, everyone online arguing about whether AI will end the world, and everything getting more and more polarised. So when tomorrow feels that scary, we reach for the one thing we already know the ending of, which is our childhood, and cute becomes the exact opposite of AI, soft, human and a little bit silly. Then Chanel took it to the runway, because Matthieu Blazy's cartoon rabbits and fruit-shaped bags are the luxury version of that exact same feeling. So long story short, we've got robots in every headline and rabbits on the Chanel runway, and that's not a coincidence. So be honest, what's the childlike thing you're secretly hoping to unwrap this Christmas?
+
+**Sources:** "best first half in six years": Retail Dive, https://www.retaildive.com/news/us-toy-industry-best-first-half-performance-six-years/828162/ · adults +25%, biggest contributor, market +17%: Circana via Retail Dive and eMarketer, https://www.emarketer.com/content/kidult-toy-sales-growth-adult-collectors-2026 · ⚠️ women more than half of growth to April: Circana via DTC Dispatch, https://dtcdispatch.com/2026/07/01/adult-women-and-kidults-are-fueling-a-toy-industry-boom-in-2026/ (confirm before posting) · 15 readers: Reader voice row 5 (no public link) · Chanel: Carmen's Chanel post · the why: Carmen's opinion.
+
+---
+
 ## Reel FINAL CANDIDATE (v4, 22 Dec 2026): Viral devices from the Scout Reels, consumer trend (kidult, brand-adjacent)
 
 **Pattern and topic (for the Posting calendar):** Verdict and receipts with Story devices (question hook, signposting, "should... and yet", quotable line, values question) · Consumer trend (kidult), brand-adjacent
