@@ -10,6 +10,27 @@ Status: Carmen chose Reel 2 (Backstory with a late twist) on 15 Dec 2026. Saved 
 
 ---
 
+## Reel FINAL CANDIDATE (v4, 22 Dec 2026): Viral devices from the Scout Reels, consumer trend (kidult, brand-adjacent)
+
+**Pattern and topic (for the Posting calendar):** Verdict and receipts with Story devices (question hook, signposting, "should... and yet", quotable line, values question) · Consumer trend (kidult), brand-adjacent
+
+**Retention devices (reel-brain.md 2e):** Bust a belief (the "again" correction), "should... and yet" turn on the why.
+
+**Built from the most-viewed Scout Reels (structure only, no wording):** DfZ_rATiOYS (91x median): hook with a judgement, signposting, "should have... and yet", short quotable line, values question. Dfpq01bC1FL (69x): stakes and stance in the first seconds, turn late. Length kept to about 55 s because DFB's median Reel watch time is 9 s and the jean Reel ran about 40 s.
+
+**Full script (about 200 words, about 55 s):**
+Why are grown women buying Hello Kitty again? That's what I asked last week, and 15 of you told me I got it wrong, because you never stopped! And honestly, the data says you're not just still buying, you're buying more than ever. Let's start with the numbers. According to Circana, toys bought for adults in the US grew 25% in the first half of 2026, faster than the toy market overall, which made grown-ups the biggest reason for that growth, and up to April, toys bought for women made up more than half of all the industry's growth. But why now? We've never been more obsessed with tech and the future, so by that logic we should all be buying gadgets, and yet the future has never felt less certain, with AI hackers, everyone online arguing about whether AI will end the world, and everything getting more and more polarised. So when tomorrow feels that scary, we reach for the one thing we already know the ending of, which is our childhood, and cute becomes the exact opposite of AI, soft, human and a little bit silly. Then Chanel took it to the runway, because Matthieu Blazy's cartoon rabbits and fruit-shaped bags are the luxury version of that exact same feeling. So long story short, we've got robots in every headline and rabbits on the Chanel runway, and that's not a coincidence. So be honest, is your Hello Kitty about nostalgia, or about being a little bit scared of the future?
+
+**Data check:**
+- ✅ Toys for adults +25%, faster than the market (+17%), biggest contributor to growth, H1 2026: Circana via Retail Dive and eMarketer.
+- ⚠️ Toys bought for women more than half of industry growth, January to April 2026: Circana, seen only in search results (DTC Dispatch https://dtcdispatch.com/2026/07/01/adult-women-and-kidults-are-fueling-a-toy-industry-boom-in-2026/ ; Denver7 https://www.denver7.com/life/money/toys-arent-just-for-kids-anymore-adults-are-fueling-a-sales-boom). Carmen to open and confirm the wording.
+- ✅ 15 readers corrected "again": Reader voice row 5.
+- ✅ Chanel under Blazy, cartoon rabbits and fruit-shaped bags: Carmen's Chanel post.
+- Opinion, no data: the why (AI, uncertainty, childhood), Carmen's own argument.
+- Removed: "biggest present for grown women is Hello Kitty" (no source found), "faster than for kids" (not in the data), Hello Kitty at 50 and "first marketed to preteen girls" (unverified).
+
+---
+
 ## Reel 1: Withheld answer, consumer trend (kidult, brand-adjacent)
 
 **Pattern and topic (for the Posting calendar):** Withheld answer · Consumer trend (kidult), brand-adjacent
