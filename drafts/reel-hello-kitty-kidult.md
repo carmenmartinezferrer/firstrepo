@@ -1,6 +1,6 @@
 # Reels draft: Hello Kitty and the kidult economy (text only, for Carmen to approve)
 
-Status: Carmen chose Reel 2 (Backstory with a late twist) on 15 Dec 2026. Saved to Drive, DFB > Reels: https://docs.google.com/document/d/1jnlIsZnRQnCn6wAWht3-Nl34hpYpqPyvnCqfD2ogKGk/edit . Not yet in the Posting calendar. Three items in the data check still to confirm before posting.
+Status: FINAL = v7 (22 Dec 2026), saved to DFB > Reels: https://docs.google.com/document/d/1QVhSEh4bYa3_eVHCKWd3bPJILMqsgWw6uoxHozwV07w/edit . Older versions below kept for reference. Women figure and the MAISON de SABRÉ agreement still to check before posting.
 
 **Core argument:** adults are now the engine of US toy growth. Circana's first half of 2026 shows toys bought for adults 18+ up 25% and adult-only households making 55% of US toy sales, and Chanel under Matthieu Blazy going childlike (cartoon rabbits, mushroom set, fruit-shaped bags) is the luxury version of the same feeling. Readers' correction shapes the framing: 15 readers pushed back on "again" in the 4 Dec Hello Kitty post, saying grown women never stopped buying it, so neither script calls it a comeback.
 
