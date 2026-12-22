@@ -10,6 +10,18 @@ Status: Carmen chose Reel 2 (Backstory with a late twist) on 15 Dec 2026. Saved 
 
 ---
 
+## Shared body, simplified by Carmen (v6, 22 Dec 2026)
+
+Use after Hook A, B or C (v5 below). On-screen source card: "Source: Circana, US toy sales, Jan to Jun 2026 (adults) and Jan to Apr 2026 (women)".
+
+Let's start with the numbers. Toys bought for adults in the US grew 25% in the first half of 2026, and more than half of all toy growth this year came from toys bought for women, so don't be surprised if the best gift under your tree this Christmas is something cute. But why now? The future has never felt less certain, with AI hackers, everyone online arguing about whether AI will end the world, and everything getting more and more polarised. So when tomorrow feels that scary, we reach for what feels familiar, which is our childhood, because the past is the one thing that can't surprise us, and cute becomes the exact opposite of AI, soft, human and a little bit silly. I think this is going to be one of the biggest themes of next year. So be honest, what's the childlike thing you're secretly hoping to unwrap this Christmas?
+
+Optional line (luxury proof, before "I think this is going to be…"): And Chanel gets it, because Matthieu Blazy's cartoon rabbits and fruit-shaped bags are the luxury version of that exact same feeling.
+
+⚠️ Women figure (Jan to Apr 2026, Circana via DTC Dispatch) still to confirm before posting.
+
+---
+
 ## Hook test (v5, 22 Dec 2026): three hooks, one shared body
 
 **Plan:** same body, three hooks of different types, posted as Instagram trial Reels so each reaches non-followers on its own. Compare 3-second hold and skip rate (app only), then follows per 1,000 reached. Post 23 or 24 Dec for the Christmas close. Log each in the Reel Brain ledger with its hook type.
