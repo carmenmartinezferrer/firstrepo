@@ -113,6 +113,7 @@ From **14 Dec 2026 to 10 Jan 2027** every DFB Reel uses one of the six patterns 
 - **Fair comparison:** note each Reel's topic (decode, colour, season trend, brand, career), because the Analyst found season indexes and decodes bring most of DFB's follows and brand posts convert poorly. Compare patterns within a topic where possible.
 - **Small samples:** one Reel is an example, two the minimum for a read. Say how many Reels each pattern had.
 - **Outcome:** Carmen keeps the patterns that beat DFB's median Reel and drops the ones that don't. Record the decision here with the date.
+- **Viral Reels study (Carmen, 23 Dec 2026):** the six patterns came from only three creators, so Grok's Reels Scout is running a one-off study of 10 fashion creators and decoders, 3 Viral and 2 Typical Reels each (prompt: `prompts/grok-reels-viral-study.md`; output in DFB > Inbox: `Viral Reels study, December 2026`, `Reels transcripts, viral study December 2026`, and rows in the Reel swipe file with Study = "Viral study Dec 2026"), due 7 Jan 2027. At the 11 Jan review, Claude decodes it: for each candidate pattern, count how often it appears in the Viral Reels against the Typical ones (only what the Viral ones do clearly more often counts), then rank the patterns and write them as **viral formula v2** in 2b, with example links. DFB's own test results decide which ones DFB keeps: a pattern that is viral elsewhere but loses on DFB's follows per 1,000 reached is noted, not adopted. Structures only, never wording.
 
 ## 3. DFB ledger (own results)
 
