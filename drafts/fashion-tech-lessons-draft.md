@@ -60,12 +60,21 @@ What’s the biggest thing this year taught you about your own work? Tell me in 
 
 [SUBSCRIBE BUTTON: Subscribe for more lessons, with the data to back them up]
 
-##
+## Sources
+
+- How I got into fashion data: https://thedatafashionbrief.substack.com/p/how-i-got-into-fashion-data
+- If you have a non linear career, you are probably on the right path: https://thedatafashionbrief.substack.com/p/if-you-have-a-non-linear-career-you
+- Romance is trending, and is a reaction (romance searches up 170%): https://thedatafashionbrief.substack.com/p/romance-is-trending-and-is-a-reaction
+- What Chanel knew a year early: https://thedatafashionbrief.substack.com/p/sorry-prada-chanel-went-human-first
+- I counted more wired earbuds than AirPods (wired overtook AirPods in March 2026): https://thedatafashionbrief.substack.com/p/i-counted-more-wired-earbuds-than
+- Carmen's own runway tagging, Paris SS27 (31% of looks with embellishment), no public link
+- Carmen's own experience and statements (no public link)
+- Structure reference only, no wording used: the Data But Make It Fashion year-end lessons piece Carmen pasted (no link in the paste)
 
 ## Patterns used
 
 - Title in two connected clauses, sentence case.
-- Bold one-line opening, then Carmen's own scene (still to add).
+- Bold one-line opening, then Carmen's own scene (back in Spain, looking at the year).
 - Two named sections, with the same mini-template for every lesson: a bold lesson line, the story or number behind it, and the link to the post it comes from.
 - Ending on a short reflection, a direct question to the reader, the DFB ending block and a second subscribe button.
 
@@ -73,4 +82,4 @@ What’s the biggest thing this year taught you about your own work? Tell me in 
 
 - Carmen's own statements, confirmed by her on 23 Dec 2026 and not checked by Claude: community of over 60k people, DFB set up as a company, the FashionUnited column, data strategy consulting for big brands.
 - Opinion, not sourced: cost of living pushing second-hand up, Ozempic and size volatility (written as "I think"), AI and cyber attacks in the news.
-- The employer is not named, as usual ("a luxury fashion company").
+- The current employer is not named ("one of the biggest fashion marketplaces", Carmen's wording).
