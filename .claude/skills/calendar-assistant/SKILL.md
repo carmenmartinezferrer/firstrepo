@@ -15,10 +15,12 @@ Carmen runs The Data Fashion Brief (DFB) and writes freelance pieces (e.g. Fashi
 - Properties:
   - `Name` (title) — short and scannable: "FashionUnited – Maximalism article"
   - `Date` — `date:Date:start`, optional `date:Date:end`, `date:Date:is_datetime` (0 all-day, 1 timed)
-  - `Type` — Deadline · Meeting · Event · Reminder · Personal · Content
+  - `Type` — Deadline · Meeting · Event · Reminder · Personal · Content · To-do
   - `Client` — FashionUnited · The Data Fashion Brief (add new options for new clients with `notion-update-data-source`)
   - `Status` — To do · In progress · Done
   - `Notes`, `Link`
+  - `Done` (checkbox) — ticked when a to-do is finished
+- **Weekly to-dos (Carmen, 23 Dec 2026):** anything she wants to do in a week and tick off (DFB or personal) goes into My Calendar with `Type` = To-do, `Date` = the day (or leave it empty for "sometime this week"), `Done` unticked. She ticks them in the **My week to-dos** view (shows the next 7 days plus anything overdue and unticked, so it carries over). When she says she did one, tick `Done` (and set `Status` Done). Bigger 2027 dreams go on her **Vision board 2027** page (https://app.notion.com/p/43f0faaa810781b5a826e6e9b46effe6, database `collection://43f0faaa-8107-81c4-beb4-000b7e53665f`: Dream, Area, When, Status, Why it matters, Image), not in My Calendar.
 - If the schema has drifted, `notion-fetch` the data source and use whatever it says.
 
 **Google Calendar (mirror)** — if Google Calendar tools are loaded in the session, also create an event on the connected account's primary calendar (Carmen's personal account, ccmartinezferrer@gmail.com): all-day for deadlines, timed for meetings and events, with the location filled in. Always add **datafashionbrief@gmail.com** as an attendee so the event also lands on the DFB calendar — Carmen asked for this as a standing rule. Never add any other attendee or send other invites unless she explicitly asks. Her Google calendar is deliberately kept on Spanish time (Europe/Madrid, one hour ahead of London) — don't suggest changing it. She lives in London, so for timed events always pass `timeZone: "Europe/London"` (unless she names another zone), and when reading events back convert Google's Madrid times to London time before telling her. Put the Notion page link in the event description. If the tools aren't loaded, just use Notion and don't nag about it more than once per chat.
