@@ -102,6 +102,9 @@ returns comment and DM text empty, so Claude can't read them. Grok fills the **R
 (`1UBs1sD-a_IuJmg7Gbjx9e0U9_C4d7LK0dVjIWU8WwSg`): a one-off backfill of all Instagram DMs and comments and all
 Substack comments, Chat and messages since the account started, then every Saturday. One row per genuine
 question, feedback or request, with the post it was on. No names, handles, emails or links that show one.
+Replies to Carmen's Substack Notes count too (Carmen, 23 Dec 2026). **Check the DM coverage every run:** on
+23 Dec the sheet held one Instagram DM for all of 2026, while Carmen gets many DMs asking for things, so if
+DM rows are missing or near zero, say so in the report and ask Grok why, never read it as "nobody DMs".
 
 **Analysing (Claude).** Weekly in the Sunday growth run (light: new rows, top themes, ideas for next week),
 and in full in every DFB Analyst run. Write a tab **Audience insights** in the Reader voice sheet:
