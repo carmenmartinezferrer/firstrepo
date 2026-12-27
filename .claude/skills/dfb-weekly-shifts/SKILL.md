@@ -166,18 +166,21 @@ The scheduled task's own text drives these steps; this is what worked and what C
 
 **Carmen's edits to the 29 Nov Post pack, now standing rules:** every figure rounded to a whole percent, and "L'Oréal moved on a 15% stake in Armani" became "reports that a L'Oréal-led group is in talks for the 15% of Armani that Giorgio Armani's will says must be sold" (see 3.1).
 
-### 3.3 Instagram Reel (about 45 seconds): keep the numbers
+### 3.3 Instagram Reel: the "5 Shifts" mini series (Carmen, 27 Dec 2026)
 
-**The voice says the shift, the screen shows the number.** Each beat's voiceover is the shift line (the behaviour change), spoken plainly; the on-screen text carries that shift's number. **One spoken number in the whole Reel**, the hard stat, placed at the peak (the last beat before the close). Everything else is shown, not said. It does not reuse the carousel's slide copy.
+The weekly Reel is an episode of an Instagram mini series, not a spoken copy of the carousel. Carmen approved the format on 27 Dec 2026 after a reader asked for the weeks to be connected; the first episode and its three Trial Reels are in `drafts/5-shifts-ep1-trial-reels.md`. The structure (a credential line, five stories each with a named receipt and a personal aside, a closing question) comes from one outside Reel she pasted, so it is on trial until the Reel Brain ledger has results: structure only, never that creator's wording.
 
-The old DFB Reels Formula (`formula.md`) is retired (Carmen, 14 Dec 2026). The weekly list Reel keeps the shape below, and its strongest shift is told with the **Verdict and receipts** pattern from `.claude/skills/dfb-reels/references/reel-brain.md`, section 2b (a verdict line, the number as proof). If Carmen wants a single-shift Reel instead of the list, write it with one of the five patterns there:
+- **Series name:** 5 Shifts. **Episode name and cover:** `5 Shifts, Ep. N: <the week's lead shift in a few words>`. Number the episodes in order from Ep. 1 (week of 28 Dec 2026).
+- **Fixed opener (voice, word for word):** "I'm a fashion data analyst, I read the fashion business press every week so you don't have to, and these are the 5 shifts I'm seeing right now." Frame 1 on screen is the series tag plus the week's sharpest number, so it works with the sound off.
+- **Shifts 1 to 4:** each is the shift, one named source or number, a spoken "because" (the why rule, reel-brain.md 2f), and one first-person aside. The asides are Carmen's opinions: write them as placeholders, never as invented shopping stories or facts about her, and say so in the doc. The first shift starts on a number.
+- **Shift 5 is always the update:** "Remember last week, when I told you…", then the new number on a shift from an earlier week. Only with genuinely new data; with none, one line says there is no new data yet. Pick it from the "check earlier shifts" sweep in section 1.
+- **Close:** an open question anyone can answer, or "comment NEWS" for the Substack link, whichever the Trial Reels show works better (the ledger decides; until then, the question).
+- **Length:** about 230 to 250 spoken words, 80 to 90 seconds, a 1/5 counter on screen with the source small under each number. Connected sentences, no fragments, no mirrored pairs.
+- **Caption:** leads with the episode number and points to the week's Substack post ("comment NEWS and I'll send you the link").
+- **Standing checks:** weight-loss-drug data is framed around health, never as a body target; searches are curiosity, not sales; framing words (again, comeback, never) are checked against the source; her employer is never named.
+- Log every episode in the Reel Brain ledger as "Verdict and receipts (five-item list)" with its device.
 
-- **Hook (0-3s):** "I'm a fashion data analyst, and these are the 5 shifts I'm seeing right now." Or a sharper tension-first line if the week has one. The on-screen hook text has to work with the sound off.
-- **Five beats (about 7s each):** one spoken sentence or two per shift, the shift itself, with its number on screen. **Order them so the attention peaks climb**: the beat with the spoken hard stat goes last.
-- **Close (last 3-5s):** one quotable line plus "follow for the data behind the drama" or a question to drive comments.
-- 110-130 spoken words in total. Short sentences. No greeting.
-
-Format it as a table: `Time | Voiceover | On-screen text`. Then the full read-through script and a 2-3 line caption.
+Format it as a table: `Beat | Time | Voiceover | On-screen text | Visual`. Then the full read-through with its word count, and the caption.
 
 ### 3.4 Behind the scenes (for Carmen only, last section of the doc)
 

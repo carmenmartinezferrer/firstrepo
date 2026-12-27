@@ -105,7 +105,7 @@ You don't need to name the skill. It loads when your message matches. Naming it 
   - "Weekly shifts for this week."
   - "This week in fashion data, the five shifts, save the doc."
   - "Run the weekly shifts but make shift 3 about the Hermès slowdown."
-- **You get:** one Google Doc with SUBSTACK (fixed title "This Week in Fashion Data: 5 Shifts #DD/MM", subtitle under 160 characters, 5 shifts of 90 to 120 words each with a "Why:" and a "The shift:" line, a Tags line), CAROUSEL (7 slides: headline = the verdict, body = number + mechanism + consequence, every slide ends on the shift line in bold, a chart line with 2 or 3 numbers), REEL (about 45 seconds: the voice says the shift, the screen shows the number), BEHIND THE SCENES, plus a 3 to 4 line report in chat.
+- **You get:** one Google Doc with SUBSTACK (fixed title "This Week in Fashion Data: 5 Shifts #DD/MM", subtitle under 160 characters, 5 shifts of 90 to 120 words each with a "Why:" and a "The shift:" line, a Tags line), CAROUSEL (7 slides: headline = the verdict, body = number + mechanism + consequence, every slide ends on the shift line in bold, a chart line with 2 or 3 numbers), REEL (an episode of the "5 Shifts" mini series, 80 to 90 seconds: fixed opener, four shifts each with a source, a because and an aside, then an update on a shift from an earlier week), BEHIND THE SCENES, plus a 3 to 4 line report in chat.
 - **What counts as a shift (from 9 Nov):** a change in behaviour, not a reading of one event. Who changed, what they now do, and the number that proves it. Never "signals". Never a price inferred from a neighbouring measure, and a market index is never a company's number.
 
 ### 2.5 `runway-colour-combos` (Instagram colour carousel)
