@@ -178,6 +178,14 @@ Small sample: one week of swipe rows, 6 of them fashion; treat as early signals.
 
 Small sample: one week; Result columns often say "not shown", so likes are a partial read.
 
+**Week of 21 Dec 2026** (swipe file rows for 21 Dec, against the Notes queue Results for 21 to 27 Dec; shapes only)
+
+1. **One line, one stance, one concrete detail.** The fashion rows that did best this week were single-sentence opinions anchored on one specific thing: a named designer piece and its price (Maria Milian, c-420809233), a named frustration with a vivid image (c-418184749), a product wish (Rachel Karten, c-420321462, 2,028 likes). Carmen's long brand takes the same week got 1 to 2 likes, though the Nike Note (23 Dec) brought 1 new subscriber. Use it: one Note a day is a single-line take built on one named brand, number or price.
+2. **A mini lesson that answers readers beats a data recap, for the second week running.** The fur coat seasonality tip (23 Dec), built on two readers' answers to the Google Trends dare, got 5 likes and 1 reply, Carmen's best Note of the week, after the tips list led the week before. Use it: keep the Wednesday career slot as a small "how to read the data" lesson drawn from a real reader question.
+3. **Holiday weeks: lighter queue, concrete questions.** Carmen approved 9 of the 28 queued Notes (none from 24 to 27 Dec), and the question that got replies asked for one concrete thing ("the one thing you wore the most this year", 4 replies). The fashion swipe rows in the holiday week were short personal lines carried by a photo (Viv Chen, c-420001751; Anna Newton, c-420152376). Use it: in holiday weeks keep one growth Note a day, make the rest personal or one-thing questions, and say in column H which slots are easy to drop.
+
+Small sample: one holiday week; most Results say "not shown" and 19 queued Notes were never approved, so treat as early signals.
+
 ## Reference patterns (from the Reference library)
 
 Grok's Reference library sheet (DFB > Inbox) collects best-selling Substacks. When a Notes pattern there is
