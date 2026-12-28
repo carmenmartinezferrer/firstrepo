@@ -1,6 +1,6 @@
 const {chromium}=require('playwright');const fs=require('fs');const {execSync}=require('child_process');
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});
-await p.goto('file://'+__dirname+'/anim.html');await p.evaluate(()=>document.fonts.load('30px Q').then(()=>document.fonts.load('30px S')));
+await p.goto('file://'+__dirname+'/anim.html');await p.evaluate(()=>document.fonts.load('30px Q'));
 await p.evaluate(()=>document.fonts.ready);
 const names={1:'1-christmas-went-to-tech',2:'2-boxing-day-went-quiet',3:'3-kering-valentino',4:'4-meta-glasses-banned',5:'5-update-louis-vuitton'};
 for(const n of [1,2,3,4,5]){fs.mkdirSync('f'+n,{recursive:true});

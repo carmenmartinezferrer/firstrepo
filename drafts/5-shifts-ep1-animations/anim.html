@@ -1,20 +1,18 @@
 <html><head><style>
 @font-face{font-family:Q;src:url(Questrial.ttf)}
-@font-face{font-family:S;src:url(DMSerifDisplay-Regular.ttf)}
-body{margin:0;background:#F7F6F4}
+body{margin:0;background:#fff}
 </style></head><body><canvas id=c width=1080 height=1920></canvas><script>
 const c=document.getElementById('c'),x=c.getContext('2d');
-const PINK='#D6447A',INK='#222',BG='#F7F6F4';
+const PINK='#D6447A',INK='#222',BG='#FFFFFF';
 const ease=p=>{p=Math.max(0,Math.min(1,p));return 1-Math.pow(1-p,3)};
 const seg=(t,a,b)=>ease((t-a)/(b-a));
 function wrap(txt,maxw){const w=txt.split(' ');let l='',o=[];for(const k of w){const n=l?l+' '+k:k;if(x.measureText(n).width>maxw&&l){o.push(l);l=k}else l=n}o.push(l);return o}
 function text(txt,px,py,font,col,maxw,lh,align){x.font=font;x.fillStyle=col;x.textAlign=align||'left';const ls=maxw?wrap(txt,maxw):[txt];lh=lh||0;ls.forEach((l,i)=>x.fillText(l,px,py+i*lh));return py+ls.length*lh}
 function frame(t,n,title,unit,source,update){
  x.globalAlpha=1;x.fillStyle=BG;x.fillRect(0,0,1080,1920);
- x.fillStyle=PINK;x.fillRect(90,290,seg(t,0,.5)*120,8);
  x.globalAlpha=seg(t,0,.5);
- text('5 SHIFTS  ·  EP 1  ·  '+n+'/5'+(update?'  ·  UPDATE':''),90,350,'34px Q',PINK);
- text(title,90,460,'92px S','#111',900,100);
+ text(n+'/5'+(update?'  Update':''),90,350,'38px Q',INK);
+ text(title,90,460,'500 84px Q','#111',900,96);
  x.globalAlpha=seg(t,.3,.9);
  text(unit,90,1450,'34px Q',INK,900,46);
  text(source,90,1590,'27px Q',INK,900,38);
@@ -35,7 +33,7 @@ const clips={
  d.forEach((r,i)=>{const cx=200+i*227,p=seg(t,.7+i*.25,2.2+i*.25),h=r[1]*sc*p;x.fillStyle=r[2];x.fillRect(cx-80,base,160,h);
   text('-'+Math.round(r[1]*p)+'%',cx,base+h+70,'500 64px Q',r[2],0,0,'center');
   x.font='30px Q';const ls=wrap(r[0],190);ls.forEach((l,k)=>text(l,cx,base-24-(ls.length-1-k)*36,'30px Q',INK,0,0,'center'));});
- x.globalAlpha=seg(t,3.4,4.0);text('65%',90,1330,'150px S',PINK);text('say they now wait for the January sales',400,1270,'40px Q',INK,560,50);x.globalAlpha=1;},
+ x.globalAlpha=seg(t,3.4,4.0);text('65%',90,1325,'500 140px Q',PINK);text('say they now wait for the January sales',400,1270,'40px Q',INK,560,50);x.globalAlpha=1;},
 3:t=>{frame(t,3,'Kering writes Valentino down','Kering\u2019s 30% stake in Valentino, in billions of euros: the price paid in July 2023 and the charge announced on 21 December 2026','Sources: Kering press release, 21 Dec 2026; FashionUnited');
  const base=1290,H=520,p=seg(t,.7,2.0),q=seg(t,2.8,4.2),h=H*p,off=H*(1.2/1.7);
  x.fillStyle='#ccc';x.fillRect(90,base,900,2);
@@ -45,10 +43,9 @@ const clips={
  x.globalAlpha=seg(t,3.0,3.8);text('\u20ac1.2bn',560,base-H+off/2,'500 110px Q',PINK);text('written off in 2026',560,base-H+off/2+60,'40px Q',INK);x.globalAlpha=1;},
 4:t=>{frame(t,4,'Meta glasses banned','Pairs of Meta camera glasses sold in 2025, as reported by their maker. The court order covers sales in the Netherlands only.','Sources: EssilorLuxottica full-year 2025 results; Associated Press and JURIST, 24 Dec 2026');
  const p=seg(t,.7,2.8),v=Math.round(7*p);
- text(v+'m'+(p>=1?'+':''),540,960,'340px S',PINK,0,0,'center');
+ text(v+'m'+(p>=1?'+':''),540,940,'500 320px Q',PINK,0,0,'center');
  x.globalAlpha=seg(t,.7,1.4);text('pairs sold in 2025',540,1040,'44px Q',INK,0,0,'center');
- const s=seg(t,3.4,3.9);x.globalAlpha=s;x.fillStyle='#111';x.fillRect(90,1120,900,210);x.fillStyle=PINK;x.fillRect(90,1120,900,8);
- text('Sales banned in the Netherlands',540,1205,'54px S','#fff',0,0,'center');text('Amsterdam court, 24 Dec 2026. Provisional ruling, Meta says it will appeal.',540,1270,'27px Q','#fff',0,0,'center');x.globalAlpha=1;},
+ x.globalAlpha=seg(t,3.4,3.9);text('Sales banned in the Netherlands',540,1210,'500 56px Q','#111',0,0,'center');text('Amsterdam court, 24 Dec 2026. Provisional ruling, Meta says it will appeal.',540,1275,'28px Q',INK,0,0,'center');x.globalAlpha=1;},
 5:t=>{frame(t,5,'Louis Vuitton goes cheaper','Louis Vuitton sales in mainland China, fourth quarter of 2026 against a year earlier. An analyst\u2019s estimate, not a company figure.','Source: JL Warren Capital estimate, reported by Bloomberg, 22 Dec 2026',true);
  const base=760,p=seg(t,.7,2.6),h=420*p;x.fillStyle='#ccc';x.fillRect(90,base,900,2);
  x.fillStyle=PINK;x.fillRect(190,base,300,h);
