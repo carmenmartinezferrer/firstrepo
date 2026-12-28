@@ -13,6 +13,7 @@ import sys
 
 def inline(s):
     s = html.escape(s, quote=False)
+    s = re.sub(r"\[([^\]]+)\]\((https?://[^\s)]+)\)", r'<a href="\2">\1</a>', s)
     return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
 
 
