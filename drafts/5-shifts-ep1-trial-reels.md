@@ -1,5 +1,31 @@
 # 5 Shifts, Ep. 1: Trial Reels for the week of 28 December 2026
 
+## Current version: v4, 28 December 2026 (replaces the scripts further down)
+
+No spoken numbers and no spoken sources (numbers are on the animated chart clips in `drafts/5-shifts-ep1-animations/`). Callbacks only where there is a real update: Louis Vuitton (shift 3) and Kering and Gucci, which is the update beat (shift 5). 235 words, about 83 seconds.
+
+I'm a fashion data analyst, I read the fashion business press every week so you don't have to, and these are the 5 shifts I'm seeing right now.
+
+One, Americans spent Christmas on tech, not clothes. Electronics sales grew far faster than clothing, I think because when money is tight the gift budget goes on one big thing, and a jumper was never going to beat a new phone.
+
+Two, British shoppers skipped Boxing Day, because most of them now say they wait for the January sales, and honestly I don't trust a red sticker either.
+
+Three, remember in November, when I told you the Chinese shopper had moved to a cheaper bag? Louis Vuitton is now following her down with cheaper bags of its own, because its sales there have dropped sharply. Who could have seen that coming?!
+
+Four, a Dutch court has banned the sale of Meta's Ray-Ban camera glasses in the Netherlands, because they look like normal glasses and nobody can tell they're being filmed, and I'd want to know too.
+
+And five is an update. Two weeks ago I showed you that fewer people were walking into Gucci's stores, and now its owner, Kering, has written off most of what it paid for Valentino three years ago, because the house is worth far less now, which is not the Christmas present I'd want.
+
+Which of these did you notice over Christmas?
+
+Trial B adds a cold open before the opener ("Gucci's owner has just written off most of what it paid for Valentino, and it's the next chapter of a story I've been telling you since November.") and shift 5 then starts "And five is that Gucci story." Trial C replaces the closing question with "The full breakdown of all five is in this week's 5 Shifts on my Substack, so comment NEWS and I'll send you the link."
+
+Callbacks checked against `.claude/skills/dfb-weekly-shifts/references/shift-tracker.md`: the Chinese shopper (#09/11) and Gucci store visits down 17% in 2026 (#14/12 shift 3).
+
+---
+
+Earlier drafts, kept for reference:
+
 Draft 2, 27 December 2026, text only, waiting for Carmen's corrections. Changes from draft 1: the Meta glasses ruling replaces BHV, to match the new post pack; the update beat is now Louis Vuitton; no source is named in the voiceover (sources stay small on screen and in the list at the end). Nothing visual has been built.
 
 Summary of the week, so you can check I understood it: Christmas money in the US went to tech and not to clothes (electronics +18%, clothing +3%), British shoppers skipped Boxing Day and wait for January, Kering wrote off €1.2 billion of the €1.7 billion it paid for 30% of Valentino, and a Dutch court banned the sale of Meta's Ray-Ban glasses after more than 7 million pairs sold in 2025. The update beat is Louis Vuitton adding cheaper bags in China after an estimated 23% fall in sales there, which follows up your 9 November shift about the Chinese shopper moving down the price ladder.
