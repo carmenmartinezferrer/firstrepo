@@ -67,6 +67,33 @@ Rules for adding a row:
 - Say what DFB's version needs that the original does not (its number, its source).
 - "Why it worked" in the sheet is Grok's hypothesis. Keep that wording here until the DFB ledger confirms it.
 
+### 2b-v2. Viral formula v2 (decoded from Grok's viral Reels study, 28 Dec 2026)
+
+Source: `Viral Reels study, December 2026` (DFB > Inbox, https://docs.google.com/document/d/1TGLT7SBkh9CjfcYy4NWG_ZVyAM7okTy_SIIbNQFXbFY/edit), transcripts doc (https://docs.google.com/document/d/1GupMa76oUv94qjCbNCeYXKUsBFvxybtv9CELbrbDw_E/edit) and the 50 swipe-file rows with Study = "Viral study Dec 2026". 10 creators (@blondejemima, @mirandadoesbrands, @bengallagher09, @fashionroadman, @hautelemode, @tanner.leatherstein, @dressing.history, @blissfoster, @ryanyipfashion, @style.analytics), 3 Viral Reels (highest multiple of the creator's median) and 2 Typical Reels (closest to the median) each, posted 28 Jun to 28 Dec 2026. Counts are Grok's; the ranking and the DFB rules are Claude's decode. Everything here stays a hypothesis until DFB's own ledger (section 3) confirms it, and DFB's follows per 1,000 reached decide what is kept (2d).
+
+**Ranked by how much more often the Viral Reels do it than the Typical ones:**
+
+| Rank | What separates viral from typical | Viral | Typical | Gap | Example links | DFB rule |
+|---|---|---|---|---|---|---|
+| 1 | 60 seconds or shorter (median 52 s viral vs 74 s typical) | 19 of 30 (63%), 8 creators | 6 of 20 (30%) | 33 points | [DgLMVXAokfo](https://www.instagram.com/reel/DgLMVXAokfo/) 60 s, 19x; [Df-Mj56k23E](https://www.instagram.com/reel/Df-Mj56k23E/) 60 s, 5x; [Dg4mojniJNO](https://www.instagram.com/reel/Dg4mojniJNO/) 65 s, 11x | Default length 40 to 60 s. Over 60 s only for a series episode that has earned it (and test it as a Trial Reel against a cut-down) |
+| 2 | A clear reveal or pay-off at all | 21 of 30 (70%), 10 creators | 9 of 20 (45%) | 25 points | [DgP4VSpR1sH](https://www.instagram.com/reel/DgP4VSpR1sH/) 7x; [Dgvbx7hgdIM](https://www.instagram.com/reel/Dgvbx7hgdIM/) 8x | Every DFB Reel resolves: one number or one answer the viewer gets. Opinion-only and list Reels that never land are the typical pattern, so avoid them |
+| 3 | The main reveal lands in the first 20 seconds | 10 of 30 (33%), 7 creators | 2 of 20 (10%) | 23 points | [DhN28noBOIV](https://www.instagram.com/reel/DhN28noBOIV/) reveal at 16 s; [Df5kvxWNswG](https://www.instagram.com/reel/Df5kvxWNswG/) proof at 11 and 19 s | Put the headline number by second 20, then spend the rest on the why (2f). This matches DFB's own Ozempic ledger lesson: the drop came at the backstory line before the next number |
+| 4 | First cut within 5 seconds | 23 of 30 (77%), 9 creators | 11 of 20 (55%) | 22 points | most viral rows | First visual change (cut, chart, B-roll, text card) by second 5. Cutting within 3 s did NOT separate the groups (53% vs 50%), so no need to be frantic |
+| 5 | Verdict hook (strong opinion as fact in line one) | 7 of 30 (23%), 5 creators | 3 of 20 (15%) | 8 points | [DgLMVXAokfo](https://www.instagram.com/reel/DgLMVXAokfo/); [DfSBNaCxRFX](https://www.instagram.com/reel/DfSBNaCxRFX/) 11x | Small gap: keep Verdict and receipts as one option, not the default |
+| 6 | Timeline story device | 4 of 30 (13%), 3 creators | 1 of 20 (5%) | 8 points | [DfxRKg3BTMB](https://www.instagram.com/reel/DfxRKg3BTMB/) 25x; [Df48bJAsy2R](https://www.instagram.com/reel/Df48bJAsy2R/) 165x | Too few Reels to call; try once with a DFB search timeline |
+
+**Did not separate viral from typical (so don't treat them as the secret):** cover text (73% vs 80%), hook both spoken and on screen (57% vs 65%), ending on a comment question (20% vs 20%), named examples as evidence (50% vs 55%), news-peg hooks (10% vs 15%), insider-look device (10% vs 10%). DFB still uses cover text, an on-screen hook and sources for its own reasons (silent viewing, credibility), but they are hygiene, not the viral lever. No Reel looped back to its start (0 of 50), so loops are untested, not disproven.
+
+**Caveats Claude applied when ranking:**
+- Some Viral Reels are 10-second memes or music edits (@hautelemode, @blissfoster, @style.analytics), which pull "short" and "no evidence" up. The length gap still holds with them in mind (8 of 10 creators have short viral Reels), but "no evidence" (37% vs 25%) is read as a format effect and NOT adopted: DFB always shows its number.
+- The biggest Reel, @style.analytics Df48bJAsy2R (7.7M, 165x), credits Lyst throughout and ends by pointing to Lyst; no paid-partnership label was seen, but it may be one. Don't build on it alone.
+- Shares and saves were not visible for any Reel, and medians rest on 15 to 20 grid tiles, so "viral" means views only.
+
+**What changes for the 2b patterns:**
+- Backstory with a late twist (90 to 160 s, twist near the end) runs against ranks 1 and 3. Keep it only as a Trial Reel against a 60-second version with the twist moved before second 20.
+- Verdict and receipts, Before and after and the Withheld answer fit v2 if they stay under 60 s and reveal early. In the Withheld answer, "reveal mid-Reel" means by second 20 to 25 in a 40-second Reel.
+- The 5 shifts mini series (dfb-weekly-shifts section 3.3): five stories rarely fit 60 s, so test a 60-second version (one line per shift plus one headline number) against the longer one.
+
 ### 2c. Hook bank
 
 Hooks that came out of the swipe file, sorted by hook type, with the Reel link. Hook words are kept to the first line only. Used as a prompt for new hooks, never pasted into a script.
@@ -113,7 +140,7 @@ From **14 Dec 2026 to 10 Jan 2027** every DFB Reel uses one of the six patterns 
 - **Fair comparison:** note each Reel's topic (decode, colour, season trend, brand, career), because the Analyst found season indexes and decodes bring most of DFB's follows and brand posts convert poorly. Compare patterns within a topic where possible.
 - **Small samples:** one Reel is an example, two the minimum for a read. Say how many Reels each pattern had.
 - **Outcome:** Carmen keeps the patterns that beat DFB's median Reel and drops the ones that don't. Record the decision here with the date.
-- **Viral Reels study (Carmen, 23 Dec 2026):** the six patterns came from only three creators, so Grok's Reels Scout is running a one-off study of 10 fashion creators and decoders, 3 Viral and 2 Typical Reels each (prompt: `prompts/grok-reels-viral-study.md`; output in DFB > Inbox: `Viral Reels study, December 2026`, `Reels transcripts, viral study December 2026`, and rows in the Reel swipe file with Study = "Viral study Dec 2026"), due 7 Jan 2027. At the 11 Jan review, Claude decodes it: for each candidate pattern, count how often it appears in the Viral Reels against the Typical ones (only what the Viral ones do clearly more often counts), then rank the patterns and write them as **viral formula v2** in 2b, with example links. DFB's own test results decide which ones DFB keeps: a pattern that is viral elsewhere but loses on DFB's follows per 1,000 reached is noted, not adopted. Structures only, never wording.
+- **Viral Reels study (Carmen, 23 Dec 2026):** the six patterns came from only three creators, so Grok's Reels Scout is running a one-off study of 10 fashion creators and decoders, 3 Viral and 2 Typical Reels each (prompt: `prompts/grok-reels-viral-study.md`; output in DFB > Inbox: `Viral Reels study, December 2026`, `Reels transcripts, viral study December 2026`, and rows in the Reel swipe file with Study = "Viral study Dec 2026"), delivered early on 28 Dec 2026 and decoded the same day as **viral formula v2** (section 2b-v2). At the 11 Jan review, Claude checks v2 against DFB's own results. Original plan: due 7 Jan 2027, and Claude decodes it: for each candidate pattern, count how often it appears in the Viral Reels against the Typical ones (only what the Viral ones do clearly more often counts), then rank the patterns and write them as **viral formula v2** in 2b, with example links. DFB's own test results decide which ones DFB keeps: a pattern that is viral elsewhere but loses on DFB's follows per 1,000 reached is noted, not adopted. Structures only, never wording.
 
 ## 3. DFB ledger (own results)
 
