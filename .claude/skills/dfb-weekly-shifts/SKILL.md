@@ -36,6 +36,10 @@ The eight outlets miss things. Run a second sweep of the past 7 days across: Blo
 
 Also use this sweep to **check earlier shifts**: if new data contradicts something a previous pack said (a premium that was "stable" is now falling), that correction is itself a shift candidate, and say so in the copy.
 
+### Check the shift tracker (Carmen, 28 Dec 2026)
+
+`references/shift-tracker.md` lists every published shift by week (shift line, brands and themes, key numbers with sources, closing question, links between weeks), the "nearly made it" stories still waiting for data, and the recurring threads (Gucci and Kering, the Chinese shopper, resale and Vinted, AI shopping agents, department stores and so on). Readers asked for updates, and the Reel is a mini series, so before picking shifts read the tracker and, for every candidate, check whether it continues a thread: if it does, say so in the copy ("three weeks ago I showed you...", with the link in the Substack) and use the strongest one as the Reel's update beat. A "nearly made it" story that now has its number is a strong candidate. **After every run, add the new week at the top of the tracker and append it to the threads**, and commit it to `main`. Weeks of 9, 16 and 23 Nov 2026 are only partly in the tracker (their docs are not in Drive).
+
 ### Don't repeat last week
 
 Find last week's doc in the Drive folder (section 4) and read it with `read_file_content`. Don't reuse a shift unless there is genuinely new data, and if there is, lead with what's new.
