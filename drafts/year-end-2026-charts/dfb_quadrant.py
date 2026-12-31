@@ -13,7 +13,7 @@ FS = 17
 def _tw(s, fs=FS): return len(s) * fs * 0.54
 
 def chart(title, subtitles, pts, qlabels, xends, yends, source, xdiv=0.0, ydiv=0.0,
-          xticks=(), yticks=(), legend=None, notes=(), plot_h=640, overrides=None, focus=None, title_size=60, explain=(), qdefs=None):
+          xticks=(), yticks=(), legend=None, notes=(), plot_h=640, overrides=None, focus=None, title_size=60, explain=(), qdefs=None, bare=False):
     """pts: list of dict(name, x, y, hollow=False). xdiv/ydiv: divider values in data units."""
     overrides = overrides or {}
     titles = [title] if isinstance(title, str) else list(title)
@@ -21,6 +21,7 @@ def chart(title, subtitles, pts, qlabels, xends, yends, source, xdiv=0.0, ydiv=0
     toff = lh * (len(titles) - 1) + (title_size - 56)
     eoff = (30 * len(explain) + 14) if explain else 0
     top = 150 + toff + 34 * (len(subtitles) - 1) + eoff
+    if bare: top = eoff + 6
     L, R = 150, 930
     T, B = top + 40, top + 40 + plot_h
     xs = [p['x'] for p in pts] + [xdiv]; ys = [p['y'] for p in pts] + [ydiv]
@@ -29,15 +30,16 @@ def chart(title, subtitles, pts, qlabels, xends, yends, source, xdiv=0.0, ydiv=0
     def X(v): return L + padx + (v - xmin) / (xmax - xmin) * (R - L - 2 * padx)
     def Y(v): return B - pady - (v - ymin) / (ymax - ymin) * (B - T - 2 * pady)
     dx_, dy_ = X(xdiv), Y(ydiv)
-    H = B + 70 + (0 if (xticks or yticks) else 50) + (34 if legend else 0) + 26 * len(notes) + 66
+    H = B + 70 + (0 if (xticks or yticks) else 50) + (34 if legend else 0) + (-6 if bare else 26 * len(notes) + 66)
     p = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">',
          f'<rect width="{W}" height="{H}" fill="#FFFFFF"/>',
          ]
-    for i, t in enumerate(titles):
+    for i, t in enumerate([] if bare else titles):
         p.append(f'<text x="50" y="{64 + title_size // 4 + (title_size - 56) // 2 + lh * i}" font-family="{SERIF}" font-weight="700" font-size="{title_size}" fill="{INK}">{html.escape(t)}</text>')
-    for i, s in enumerate(subtitles):
+    for i, s in enumerate([] if bare else subtitles):
         p.append(f'<text x="50" y="{124 + toff + 34 * i}" font-family="{SANS}" font-size="25" fill="{MUTED}">{html.escape(s)}</text>')
     ey0 = 124 + toff + 34 * len(subtitles) + 10
+    if bare: ey0 = 30
     for i, (lab, txt) in enumerate(explain):
         lab_t = f'<tspan font-weight="700" fill="{PINK}">{html.escape(lab)}</tspan> ' if lab else ''
         p.append(f'<text x="{50 if lab else 74}" y="{ey0 + 30 * i}" font-family="{SANS}" font-size="19" fill="#333">{lab_t}{html.escape(txt)}</text>')
@@ -116,9 +118,9 @@ def chart(title, subtitles, pts, qlabels, xends, yends, source, xdiv=0.0, ydiv=0
         lx = 74 + _tw(legend[0]) + 40
         p.append(f'<circle cx="{lx}" cy="{yy - 6}" r="6" fill="#FFFFFF" stroke="{INK}" stroke-width="3"/><text x="{lx + 16}" y="{yy}" font-family="{SANS}" font-size="17" fill="{INK}">{html.escape(legend[1])}</text>')
         yy += 34
-    for n in notes:
+    for n in ([] if bare else notes):
         p.append(f'<text x="50" y="{yy}" font-family="{SANS}" font-size="17" fill="{MUTED}">{html.escape(n)}</text>'); yy += 26
-    p.append(f'<text x="40" y="{H - 24}" font-family="{SANS}" font-size="20" fill="{INK}">{html.escape(source)}</text>')
+    if not bare: p.append(f'<text x="40" y="{H - 24}" font-family="{SANS}" font-size="20" fill="{INK}">{html.escape(source)}</text>')
     p.append('</svg>')
     return '\n'.join(p), groups
 
