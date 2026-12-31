@@ -13,12 +13,14 @@ FS = 17
 def _tw(s, fs=FS): return len(s) * fs * 0.54
 
 def chart(title, subtitles, pts, qlabels, xends, yends, source, xdiv=0.0, ydiv=0.0,
-          xticks=(), yticks=(), legend=None, notes=(), plot_h=640, overrides=None, focus=None):
+          xticks=(), yticks=(), legend=None, notes=(), plot_h=640, overrides=None, focus=None, title_size=70, explain=()):
     """pts: list of dict(name, x, y, hollow=False). xdiv/ydiv: divider values in data units."""
     overrides = overrides or {}
     titles = [title] if isinstance(title, str) else list(title)
-    toff = 62 * (len(titles) - 1)
-    top = 150 + toff + 34 * (len(subtitles) - 1)
+    lh = round(title_size * 1.1)
+    toff = lh * (len(titles) - 1) + (title_size - 56)
+    eoff = (30 * len(explain) + 14) if explain else 0
+    top = 150 + toff + 34 * (len(subtitles) - 1) + eoff
     L, R = 150, 930
     T, B = top + 40, top + 40 + plot_h
     xs = [p['x'] for p in pts] + [xdiv]; ys = [p['y'] for p in pts] + [ydiv]
@@ -32,9 +34,13 @@ def chart(title, subtitles, pts, qlabels, xends, yends, source, xdiv=0.0, ydiv=0
          f'<rect width="{W}" height="{H}" fill="#FFFFFF"/>',
          ]
     for i, t in enumerate(titles):
-        p.append(f'<text x="50" y="{78 + 62 * i}" font-family="{SERIF}" font-weight="700" font-size="56" fill="{INK}">{html.escape(t)}</text>')
+        p.append(f'<text x="50" y="{64 + title_size // 4 + (title_size - 56) // 2 + lh * i}" font-family="{SERIF}" font-weight="700" font-size="{title_size}" fill="{INK}">{html.escape(t)}</text>')
     for i, s in enumerate(subtitles):
         p.append(f'<text x="50" y="{124 + toff + 34 * i}" font-family="{SANS}" font-size="25" fill="{MUTED}">{html.escape(s)}</text>')
+    ey0 = 124 + toff + 34 * len(subtitles) + 10
+    for i, (lab, txt) in enumerate(explain):
+        lab_t = f'<tspan font-weight="700" fill="{PINK}">{html.escape(lab)}</tspan> ' if lab else ''
+        p.append(f'<text x="{50 if lab else 74}" y="{ey0 + 30 * i}" font-family="{SANS}" font-size="19" fill="#333">{lab_t}{html.escape(txt)}</text>')
     for (x, y, w, h, c, o) in [(dx_, T, R - dx_, dy_ - T, PINK, .07), (L, T, dx_ - L, dy_ - T, "#B8963E", .08),
                                (dx_, dy_, R - dx_, B - dy_, "#111114", .05), (L, dy_, dx_ - L, B - dy_, "#1B2A4A", .08)]:
         p.append(f'<rect x="{x:.0f}" y="{y:.0f}" width="{w:.0f}" height="{h:.0f}" fill="{c}" opacity="{o}"/>')
