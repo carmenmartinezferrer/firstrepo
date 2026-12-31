@@ -13,10 +13,12 @@ FS = 17
 def _tw(s, fs=FS): return len(s) * fs * 0.54
 
 def chart(title, subtitles, pts, qlabels, xends, yends, source, xdiv=0.0, ydiv=0.0,
-          xticks=(), yticks=(), legend=None, notes=(), plot_h=640, overrides=None):
+          xticks=(), yticks=(), legend=None, notes=(), plot_h=640, overrides=None, focus=None):
     """pts: list of dict(name, x, y, hollow=False). xdiv/ydiv: divider values in data units."""
     overrides = overrides or {}
-    top = 150 + 34 * (len(subtitles) - 1)
+    titles = [title] if isinstance(title, str) else list(title)
+    toff = 62 * (len(titles) - 1)
+    top = 150 + toff + 34 * (len(subtitles) - 1)
     L, R = 150, 930
     T, B = top + 40, top + 40 + plot_h
     xs = [p['x'] for p in pts] + [xdiv]; ys = [p['y'] for p in pts] + [ydiv]
@@ -28,9 +30,11 @@ def chart(title, subtitles, pts, qlabels, xends, yends, source, xdiv=0.0, ydiv=0
     H = B + 70 + (34 if legend else 0) + 26 * len(notes) + 50
     p = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">',
          f'<rect width="{W}" height="{H}" fill="#FFFFFF"/>',
-         f'<text x="50" y="78" font-family="{SERIF}" font-weight="700" font-size="56" fill="{INK}">{html.escape(title)}</text>']
+         ]
+    for i, t in enumerate(titles):
+        p.append(f'<text x="50" y="{78 + 62 * i}" font-family="{SERIF}" font-weight="700" font-size="56" fill="{INK}">{html.escape(t)}</text>')
     for i, s in enumerate(subtitles):
-        p.append(f'<text x="50" y="{124 + 34 * i}" font-family="{SANS}" font-size="25" fill="{MUTED}">{html.escape(s)}</text>')
+        p.append(f'<text x="50" y="{124 + toff + 34 * i}" font-family="{SANS}" font-size="25" fill="{MUTED}">{html.escape(s)}</text>')
     for (x, y, w, h, c, o) in [(dx_, T, R - dx_, dy_ - T, PINK, .07), (L, T, dx_ - L, dy_ - T, "#B8963E", .08),
                                (dx_, dy_, R - dx_, B - dy_, "#111114", .05), (L, dy_, dx_ - L, B - dy_, "#1B2A4A", .08)]:
         p.append(f'<rect x="{x:.0f}" y="{y:.0f}" width="{w:.0f}" height="{h:.0f}" fill="{c}" opacity="{o}"/>')
@@ -40,7 +44,8 @@ def chart(title, subtitles, pts, qlabels, xends, yends, source, xdiv=0.0, ydiv=0
     for key, (x, y, anchor) in {"LH": (L + 10, T + 26, "start"), "HH": (R - 10, T + 26, "end"),
                                 "LL": (L + 10, B - 14, "start"), "HL": (R - 10, B - 14, "end")}.items():
         t = qlabels[key]
-        p.append(f'<text x="{x:.0f}" y="{y}" text-anchor="{anchor}" font-family="{SANS}" font-size="16" font-weight="700" fill="{LABCOL[key]}">{html.escape(t)}</text>')
+        lc = LABCOL[key] if focus in (None, key) else "#B5B5B5"
+        p.append(f'<text x="{x:.0f}" y="{y}" text-anchor="{anchor}" font-family="{SANS}" font-size="16" font-weight="700" fill="{lc}">{html.escape(t)}</text>')
         w = _tw(t, 16) * 1.12
         boxes.append((x if anchor == "start" else x - w, y - 16, x + w if anchor == "start" else x, y + 4))
     for v, lab in xticks:
@@ -60,6 +65,10 @@ def chart(title, subtitles, pts, qlabels, xends, yends, source, xdiv=0.0, ydiv=0
         x, y = X(q['x']), Y(q['y'])
         g = ("HH" if q['x'] >= xdiv and q['y'] >= ydiv else "HL" if q['x'] >= xdiv else "LH" if q['y'] >= ydiv else "LL")
         groups[g].append(q['name']); c = COL[g]
+        if focus and g != focus:
+            if q.get('hollow'): p.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="6" fill="#FFFFFF" stroke="#C9C9C9" stroke-width="3"/>')
+            else: p.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="7.5" fill="#C9C9C9"/>')
+            continue
         if q.get('hollow'): p.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="6" fill="#FFFFFF" stroke="{c}" stroke-width="3"/>')
         else: p.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="7.5" fill="{c}"/>')
         w = _tw(q['name'])
