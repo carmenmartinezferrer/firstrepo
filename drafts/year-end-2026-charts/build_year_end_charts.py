@@ -25,7 +25,7 @@ def house(name, title, subs, focus=None, explain=()):
                    legend=("New York", "Paris"), focus=focus, explain=explain, qdefs=QD, notes=NOTES)
     write(name, svg)
     svg2, _ = chart(title, subs, pts, QL, ("fewer of the big trends", "more of the big trends"), ("less colour", "more colour"), SRC,
-                    legend=("New York", "Paris"), focus=focus, explain=explain, qdefs=QD, notes=NOTES, bare=True)
+                    legend=("New York", "Paris"), focus=focus, explain=(), qdefs=QD, notes=NOTES, bare=True)
     os.makedirs("canva", exist_ok=True); write("canva/" + name + "-chart-only", svg2)
     return g
 g = house("01-house-matrix-all", ["how trendy and how colourful", "each designer was this season"], [], explain=EXPLAIN)
